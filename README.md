@@ -14,14 +14,12 @@ Repo 0000-indice — Guía. Empezá acá.
 | 0001 | [0001-bitly](https://github.com/patricioarmesto/0001-bitly) | [ficha](ejercicios/0001-bitly.md) | Terminado |
 | 0002 | [0002-notebooklm](https://github.com/patricioarmesto/0002-notebooklm) | [ficha](ejercicios/0002-notebooklm.md) | Terminado |
 | 0003 | [0003-shopify](https://github.com/patricioarmesto/0003-shopify) | [ficha](ejercicios/0003-shopify.md) | Terminado |
-| 0004 | [0004-three-buckets](https://github.com/patricioarmesto/0004-three-buckets) | — | En curso |
+| 0004 | [0004-three-buckets](https://github.com/patricioarmesto/0004-three-buckets) | [ficha](ejercicios/0004-three-buckets.md) | Terminado |
 | 0005 | [0005-cloudflare](https://github.com/patricioarmesto/0005-cloudflare) | [ficha](ejercicios/0005-cloudflare.md) | Terminado |
 | 0006 | [0006-google-analytics](https://github.com/patricioarmesto/0006-google-analytics) | [ficha](ejercicios/0006-google-analytics.md) | Terminado |
 | 0007 | [0007-stripe](https://github.com/patricioarmesto/0007-stripe) | [ficha](ejercicios/0007-stripe.md) | Terminado |
 
 El resto de los ejercicios todavía no tiene repo.
-
-> 0004 no coincide con su ficha: `ejercicios/0004-comunidad.md` es la semana de comunidad, mientras que el repo publicado es un simulador de retiro.
 
 ## Cómo correr cualquier ejercicio
 
