@@ -1,17 +1,17 @@
-# ¿Cómo funciona WhatsApp?
+# ¿Cómo funciona Slack?
 
 > Ejercicio 0010 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Mensajería** | Fecha: **09 Mar 2027 — 13:00 ART** | Repo: `como-funciona/0010-whatsapp`
+> Nivel: **Medio** | Track: **Comunicaciones** | Repo: `como-funciona/0010-slack`
 
 ## Aprende construyendo
 
-En este ejercicio no leés sobre WhatsApp. Lo construís en chiquito, corriendo en `localhost:3000`, y lo rompés a propósito para entender por qué está diseñado así.
+En este ejercicio no leés sobre Slack. Lo construís en chiquito, corriendo en `localhost:3000`, y lo rompés a propósito para entender por qué está diseñado así.
 
-Si terminás este ejercicio, entendés cómo funciona WhatsApp por dentro, no solo cómo se usa.
+Si terminás este ejercicio, entendés cómo funciona Slack por dentro, no solo cómo se usa.
 
 ## Qué vas a construir
 
-Un prototipo funcional de WhatsApp, con backend + frontend + infra, que puedas correr con un solo comando:
+Un prototipo funcional de Slack, con backend + frontend + infra, que puedas correr con un solo comando:
 
 ```bash
 docker compose up
@@ -29,17 +29,17 @@ El caso que lo vende: el ejercicio está diseñado para que el caso difícil ocu
 
 ## Conceptos que ejercitás
 
-- Realtime
 - WebSocket
-- Presencia
-- E2E
-- Sincronización offline
+- Presencia con TTL
+- Fan-out con Kafka
+- Fuente de verdad
+- Búsqueda y reportes
 
 Cada concepto tiene un comentario didáctico en el código que explica **por qué** está hecho así, no solo **qué** hace.
 
-## Qué resuelve WhatsApp
+## Qué resuelve Slack
 
-WhatsApp resuelve un problema de escala, de concurrencia o de datos que no se ve en un tutorial simple.
+Slack resuelve un problema de escala, de concurrencia o de datos que no se ve en un tutorial simple.
 
 En este ejercicio, ese problema está aislado: un solo flujo, una sola decisión difícil, un prototipo que lo muestra.
 
@@ -52,7 +52,7 @@ En este ejercicio, ese problema está aislado: un solo flujo, una sola decisión
 5. Se publica evento si el track lo usa
 6. Frontend muestra el resultado en vivo
 
-> Flujo detallado, arquitectura y prompt completo para Claude en el repo `0010-whatsapp`.
+> Flujo detallado, arquitectura y prompt completo para Claude en el repo `0010-slack`.
 > Este archivo es la definición del ejercicio en formato Portfolio. El código completo vive en su repo.
 
 ## Arquitectura
@@ -65,7 +65,7 @@ API (Go)
 Postgres + Redis + Kafka + ClickHouse / Qdrant según track
 ```
 
-Ver `README.md` del repo `0010-whatsapp` para el diagrama en texto completo de este ejercicio.
+Ver `README.md` del repo `0010-slack` para el diagrama en texto completo de este ejercicio.
 
 ## Stack
 
@@ -101,17 +101,17 @@ Si el ejercicio es sobre uno de esos patrones, ahí sí se implementa y se expli
 
 ## ADRs
 
-En el repo `0010-whatsapp`:
+En el repo `0010-slack`:
 
-- `docs/adr/0001-decision-principal.md`
-- `docs/adr/0002-decision-de-datos.md`
-- `docs/adr/0003-decision-de-flujo.md`
-- `docs/adr/0004-que-queda-fuera.md`
+- `docs/adr/ADR-001-websocket-tiempo-real.md`
+- `docs/adr/ADR-002-presencia-redis-ttl.md`
+- `docs/adr/ADR-003-fan-out-con-kafka.md`
+- `docs/adr/ADR-004-busqueda-clickhouse.md`
 
 Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0010-whatsapp`
+- **Repo:** `como-funciona/0010-slack`
 - **Índice general:** `../README.md`
-- **Estado:** Por hacer
+- **Estado:** Terminado

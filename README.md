@@ -19,6 +19,7 @@ Repo 0000-indice — Guía. Empezá acá.
 | 0006 | [0006-google-analytics](https://github.com/patricioarmesto/0006-google-analytics) | [ficha](ejercicios/0006-google-analytics.md) | Terminado |
 | 0007 | [0007-stripe](https://github.com/patricioarmesto/0007-stripe) | [ficha](ejercicios/0007-stripe.md) | Terminado |
 | 0009 | [0009-twilio](https://github.com/patricioarmesto/0009-twilio) | [ficha](ejercicios/0009-twilio.md) | Terminado |
+| 0010 | [0010-slack](https://github.com/patricioarmesto/0010-slack) | [ficha](ejercicios/0010-slack.md) | Terminado |
 
 El resto de los ejercicios todavía no tiene repo.
 
