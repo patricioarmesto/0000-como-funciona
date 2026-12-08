@@ -29,11 +29,11 @@ El caso que lo vende: el ejercicio está diseñado para que el caso difícil ocu
 
 ## Conceptos que ejercitás
 
-- Tracking en vivo
-- Optimización de rutas
-- Geolocalización
-- Colas
-- Eventos
+- Asignación del dron más cercano con batería suficiente
+- Ruta y geofencing
+- Telemetría en vivo con Kafka + WebSocket
+- Máquina de estados de la entrega
+- Fuente de verdad y reportes
 
 Cada concepto tiene un comentario didáctico en el código que explica **por qué** está hecho así, no solo **qué** hace.
 
@@ -103,10 +103,10 @@ Si el ejercicio es sobre uno de esos patrones, ahí sí se implementa y se expli
 
 En el repo `0011-zipline`:
 
-- `docs/adr/0001-decision-principal.md`
-- `docs/adr/0002-decision-de-datos.md`
-- `docs/adr/0003-decision-de-flujo.md`
-- `docs/adr/0004-que-queda-fuera.md`
+- `docs/adr/ADR-001-asignacion-por-bateria.md`
+- `docs/adr/ADR-002-telemetria-con-kafka.md`
+- `docs/adr/ADR-003-geofencing-simple.md`
+- `docs/adr/ADR-004-fuera-de-alcance.md`
 
 Formato estándar de ADR en todos los ejercicios.
 
@@ -114,4 +114,4 @@ Formato estándar de ADR en todos los ejercicios.
 
 - **Repo:** `como-funciona/0011-zipline`
 - **Índice general:** `../README.md`
-- **Estado:** Por hacer
+- **Estado:** Terminado
