@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Typeform** (`0393-typeform`)
+- **Detección de Anomalías** (`0393-patron-042-detección-de-anomalías`)
 - **Predicción de Churn** (`0394-patron-043-predicción-de-churn`)
 - **Airtable** (`0395-airtable`)
 
