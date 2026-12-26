@@ -1,6 +1,6 @@
 # El ciclo de 4 semanas
 
-El curso avanza en bloques de cuatro semanas. Cada bloque se llama **ciclo** y tiene una estructura fija: tres semanas de ejercicio, una semana de comunidad. Con 1024 ejercicios semanales, el calendario completo contiene 256 ciclos.
+El curso avanza en bloques de cuatro semanas. Cada bloque se llama **ciclo** y tiene una estructura fija: tres semanas de nivel creciente y una cuarta con una marca de dificultad variable. Con 1024 ejercicios semanales, el calendario completo contiene 256 ciclos.
 
 La estructura no es decorativa. Está diseñada para que cada ejercicio tenga un momento de cierre antes de pasar al siguiente.
 
@@ -47,28 +47,18 @@ Se abren explícitamente:
 
 Alcance y decisiones de diseño: en Avanzado se documentan los límites con la misma importancia que las soluciones. Un ejercicio que no puede decir dónde se rompe no está terminado.
 
-## Semana 4: Comunidad
+## Semana 4: una marca más
 
-No hay marca nueva. La semana se usa para cerrar el ciclo anterior en conjunto.
+La cuarta semana también construye un ejercicio, con una marca distinta de las tres anteriores. Su nivel no sale de la posición en el ciclo: es Inicial, Medio o Avanzado según la dificultad real, y figura en la ficha.
 
-Qué se hace:
+## Cierre
 
-- Comparar los tres ejercicios del ciclo y buscar patrones repetidos.
-- Revisar los ADRs escritos y corregir los que quedaron ambiguos.
-- Discutir decisiones que se tomaron por intuición y nunca se documentaron.
+La revisión no tiene una semana propia: es parte de terminar cada ejercicio. Antes de darlo por terminado:
+
+- Revisar los ADRs y corregir los que quedaron ambiguos.
+- Documentar las decisiones que se tomaron por intuición.
 - Analizar qué partes del stack se usaron de más y cuáles faltaron.
 - Ajustar los comentarios didácticos para que expliquen mejor el porqué.
-
-## Por qué existe la semana de Comunidad
-
-Si los ejercicios se encadenaran sin pausa, el curso acumularía deuda didáctica: decisiones sin explicar, ADRs desactualizados y soluciones que funcionan pero nadie puede defender. La semana de Comunidad existe para impedirlo.
-
-Cumple cuatro funciones concretas:
-
-1. **Cierre.** Cada ciclo termina con una revisión, no con un `git push`.
-2. **Contraste.** Ver tres problemas distintos seguidos permite reconocer qué es específico de una marca y qué es un patrón de System Design.
-3. **Corrección.** Los ADRs se escriben en el momento, pero se entienden mejor una semana después. Ese es el momento de arreglarlos.
-4. **Continuidad.** Lo que se aprende en la revisión se aplica al ciclo siguiente. El curso se mejora a sí mismo en lugar de repetirse.
 
 ## Estructura resumida
 
@@ -77,4 +67,4 @@ Cumple cuatro funciones concretas:
 | 1 | Inicial | ¿Qué hace el sistema? | Flujo principal funcionando. |
 | 2 | Medio | ¿Qué pasa cuando crece? | Decisiones de escala con ADRs. |
 | 3 | Avanzado | ¿Dónde se rompe? | Límites documentados. |
-| 4 | Comunidad | ¿Qué aprendimos? | ADRs revisados y criterio compartido. |
+| 4 | Según la ficha | La que corresponda a su nivel | El que corresponda a su nivel. |

@@ -3,7 +3,7 @@
 Repo 0000-indice — Guía. Empezá acá.
 
 - Total: 1024 ejercicios, 1 por semana, martes 13:00 ART
-- Ciclo: Inicial / Medio / Avanzado / Comunidad
+- Ciclo: Inicial / Medio / Avanzado / una marca más, con el nivel que le corresponda
 - Estructura: 1 archivo por ejercicio en ejercicios/ (1024 archivos)
 
 ## Repositorios publicados

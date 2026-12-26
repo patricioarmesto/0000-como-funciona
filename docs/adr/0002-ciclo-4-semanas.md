@@ -4,16 +4,19 @@ status: accepted
 
 # Ciclo de 4 semanas
 
-El calendario se organiza en bloques de cuatro semanas: Inicial, Medio, Avanzado y Comunidad. Se eligió este ritmo porque tres semanas alcanzan para construir, tensionar y documentar un diseño, y la cuarta permite cerrarlo antes de empezar el siguiente. La semana de Comunidad no tiene marca nueva: se usa para revisar ADRs, comparar enfoques y corregir lo que quedó sin explicar.
+El calendario se organiza en bloques de cuatro semanas: Inicial, Medio, Avanzado y una cuarta con otra marca, cuyo nivel depende de su dificultad real. Las tres primeras construyen, tensionan y documentan diseños de exigencia creciente; la cuarta suma variedad.
+
+Originalmente la cuarta semana era de Comunidad, sin marca nueva y dedicada a revisar lo anterior. Se reemplazó por ejercicios para cubrir más marcas, y la revisión pasó a ser parte del cierre de cada ejercicio.
 
 **Considered Options**
 
 - **Ciclo de 3 semanas.** Más ritmo, pero los ejercicios se encadenaban sin revisión y acumulaban decisiones sin documentar.
 - **Ciclo de 6 semanas.** Más profundidad por ejercicio, pero reduce la cantidad de marcas cubiertas y alarga demasiado el feedback.
-- **Ciclo de 4 semanas (elegido).** Equilibra profundidad y cierre: 256 ciclos completos en las 1024 semanas del curso.
+- **Ciclo de 4 semanas con semana de Comunidad.** Fue la decisión original: daba un respiro y un cierre conjunto, pero dejaba 256 semanas sin ejercicio.
+- **Ciclo de 4 semanas con cuatro ejercicios (elegido).** Equilibra progresión y variedad: 256 ciclos completos en las 1024 semanas del curso.
 
 **Consequences**
 
-- Cada ejercicio tiene un nivel asignado por su posición en el ciclo; el nivel no es optativo.
-- Los ejercicios 0004, 0008 y 0012 son de Comunidad y no siguen el formato de marca.
-- Un ciclo que se atrasa se corrige en la semana de Comunidad, no saltando ni reordenando números.
+- En las tres primeras semanas el nivel sale de la posición en el ciclo; en la cuarta, de la dificultad del ejercicio.
+- Todos los ejercicios siguen el formato de marca.
+- Ya no hay una semana libre para ponerse al día. Un atraso no se corrige saltando ni reordenando números.
