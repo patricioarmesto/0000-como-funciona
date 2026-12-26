@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cloudflare R2?
 
 > Ejercicio 0317 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Almacenamiento** | Fecha: **25 Jan 2033 — 13:00 ART** | Repo: `como-funciona/0317-cloudflare-r2`
+> Nivel: **Inicial** | Track: **Almacenamiento** | Repo: `como-funciona/0317-cloudflare-r2`
 
 ## Aprende construyendo
 

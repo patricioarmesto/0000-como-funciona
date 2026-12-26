@@ -1,7 +1,7 @@
 # ¿Cómo funciona CDN de Imágenes?
 
 > Ejercicio 0315 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **CDN / Edge** | Fecha: **11 Jan 2033 — 13:00 ART** | Repo: `como-funciona/0315-cdn-images`
+> Nivel: **Avanzado** | Track: **CDN / Edge** | Repo: `como-funciona/0315-cdn-images`
 
 ## Aprende construyendo
 

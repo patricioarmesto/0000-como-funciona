@@ -1,7 +1,7 @@
 # ¿Cómo funciona Monitoreo de Uptime?
 
 > Ejercicio 0935 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Fecha: **29 Nov 2044 — 13:00 ART** | Repo: `como-funciona/0935-patron-449-monitoreo-de-uptime`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0935-patron-449-monitoreo-de-uptime`
 
 ## Aprende construyendo
 

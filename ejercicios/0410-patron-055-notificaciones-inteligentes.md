@@ -1,7 +1,7 @@
 # ¿Cómo funciona Notificaciones Inteligentes?
 
 > Ejercicio 0410 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Patrones** | Fecha: **07 Nov 2034 — 13:00 ART** | Repo: `como-funciona/0410-patron-055-notificaciones-inteligentes`
+> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `como-funciona/0410-patron-055-notificaciones-inteligentes`
 
 ## Aprende construyendo
 

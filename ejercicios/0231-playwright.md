@@ -1,7 +1,7 @@
 # ¿Cómo funciona Playwright E2E?
 
 > Ejercicio 0231 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Testing / E2E** | Fecha: **03 Jun 2031 — 13:00 ART** | Repo: `como-funciona/0231-playwright`
+> Nivel: **Avanzado** | Track: **Testing / E2E** | Repo: `como-funciona/0231-playwright`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Rate Limiter Avanzado?
 
 > Ejercicio 0618 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Patrones** | Fecha: **02 Nov 2038 — 13:00 ART** | Repo: `como-funciona/0618-patron-211-rate-limiter-avanzado`
+> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `como-funciona/0618-patron-211-rate-limiter-avanzado`
 
 ## Aprende construyendo
 

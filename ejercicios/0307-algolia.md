@@ -1,7 +1,7 @@
 # ¿Cómo funciona Algolia?
 
 > Ejercicio 0307 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Búsqueda** | Fecha: **16 Nov 2032 — 13:00 ART** | Repo: `como-funciona/0307-algolia`
+> Nivel: **Avanzado** | Track: **Búsqueda** | Repo: `como-funciona/0307-algolia`
 
 ## Aprende construyendo
 

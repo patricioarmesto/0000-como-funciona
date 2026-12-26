@@ -1,7 +1,7 @@
 # ¿Cómo funciona Funnels con ClickHouse?
 
 > Ejercicio 0089 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Analytics / ClickHouse** | Fecha: **12 Sep 2028 — 13:00 ART** | Repo: `como-funciona/0089-clickhouse-funnels`
+> Nivel: **Inicial** | Track: **Analytics / ClickHouse** | Repo: `como-funciona/0089-clickhouse-funnels`
 
 ## Aprende construyendo
 

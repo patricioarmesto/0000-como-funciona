@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cache Móvil?
 
 > Ejercicio 0254 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Mobile / Offline / Edge** | Fecha: **11 Nov 2031 — 13:00 ART** | Repo: `como-funciona/0254-edge-cache-mobile`
+> Nivel: **Medio** | Track: **Mobile / Offline / Edge** | Repo: `como-funciona/0254-edge-cache-mobile`
 
 ## Aprende construyendo
 

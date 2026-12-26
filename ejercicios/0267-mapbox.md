@@ -1,7 +1,7 @@
 # ¿Cómo funciona Mapbox?
 
 > Ejercicio 0267 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Mapas** | Fecha: **10 Feb 2032 — 13:00 ART** | Repo: `como-funciona/0267-mapbox`
+> Nivel: **Avanzado** | Track: **Mapas** | Repo: `como-funciona/0267-mapbox`
 
 ## Aprende construyendo
 

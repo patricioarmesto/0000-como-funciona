@@ -1,7 +1,7 @@
 # ¿Cómo funciona Uber Eats?
 
 > Ejercicio 0023 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Delivery** | Fecha: **08 Jun 2027 — 13:00 ART** | Repo: `como-funciona/0023-uber-eats`
+> Nivel: **Avanzado** | Track: **Delivery** | Repo: `como-funciona/0023-uber-eats`
 
 ## Aprende construyendo
 

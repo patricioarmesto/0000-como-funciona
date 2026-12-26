@@ -1,7 +1,7 @@
 # ¿Cómo funciona Alertas Inteligentes?
 
 > Ejercicio 0374 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Datos** | Fecha: **28 Feb 2034 — 13:00 ART** | Repo: `como-funciona/0374-patron-028-alertas-inteligentes`
+> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `como-funciona/0374-patron-028-alertas-inteligentes`
 
 ## Aprende construyendo
 

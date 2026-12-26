@@ -1,7 +1,7 @@
 # ¿Cómo funciona CrewAI?
 
 > Ejercicio 0053 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **IA / Agentes** | Fecha: **04 Jan 2028 — 13:00 ART** | Repo: `como-funciona/0053-crewai`
+> Nivel: **Inicial** | Track: **IA / Agentes** | Repo: `como-funciona/0053-crewai`
 
 ## Aprende construyendo
 

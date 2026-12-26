@@ -1,7 +1,7 @@
 # ¿Cómo funciona Subastas en Tiempo Real?
 
 > Ejercicio 0523 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Fecha: **06 Jan 2037 — 13:00 ART** | Repo: `como-funciona/0523-patron-140-subastas-en-tiempo-real`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/0523-patron-140-subastas-en-tiempo-real`
 
 ## Aprende construyendo
 

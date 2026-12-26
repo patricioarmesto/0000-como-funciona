@@ -1,7 +1,7 @@
 # ¿Cómo funciona Microsoft Teams?
 
 > Ejercicio 0133 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Comunicaciones** | Fecha: **17 Jul 2029 — 13:00 ART** | Repo: `como-funciona/0133-teams`
+> Nivel: **Inicial** | Track: **Comunicaciones** | Repo: `como-funciona/0133-teams`
 
 ## Aprende construyendo
 

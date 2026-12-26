@@ -1,7 +1,7 @@
 # ¿Cómo funciona Discord?
 
 > Ejercicio 0126 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Comunicaciones** | Fecha: **29 May 2029 — 13:00 ART** | Repo: `como-funciona/0126-discord`
+> Nivel: **Medio** | Track: **Comunicaciones** | Repo: `como-funciona/0126-discord`
 
 ## Aprende construyendo
 

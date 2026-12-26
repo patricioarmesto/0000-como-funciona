@@ -1,7 +1,7 @@
 # Semana de Comunidad
 
 > Ejercicio 0328 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Comunidad** | Track: **Comunidad** | Fecha: **12 Apr 2033 — 13:00 ART** | Repo: `como-funciona/0328-comunidad`
+> Nivel: **Comunidad** | Track: **Comunidad** | Repo: `como-funciona/0328-comunidad`
 
 ## Aprende construyendo
 

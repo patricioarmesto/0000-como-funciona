@@ -1,7 +1,7 @@
 # ¿Cómo funciona Exactly-Once con Kafka?
 
 > Ejercicio 0102 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Streams / Eventos** | Fecha: **12 Dec 2028 — 13:00 ART** | Repo: `como-funciona/0102-kafka-exactly-once`
+> Nivel: **Medio** | Track: **Streams / Eventos** | Repo: `como-funciona/0102-kafka-exactly-once`
 
 ## Aprende construyendo
 

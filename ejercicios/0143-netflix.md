@@ -1,7 +1,7 @@
 # ¿Cómo funciona Netflix?
 
 > Ejercicio 0143 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Video / Streaming** | Fecha: **25 Sep 2029 — 13:00 ART** | Repo: `como-funciona/0143-netflix`
+> Nivel: **Avanzado** | Track: **Video / Streaming** | Repo: `como-funciona/0143-netflix`
 
 ## Aprende construyendo
 

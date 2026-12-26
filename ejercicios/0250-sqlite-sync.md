@@ -1,7 +1,7 @@
 # ¿Cómo funciona Sync con SQLite?
 
 > Ejercicio 0250 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Mobile / Offline / Edge** | Fecha: **14 Oct 2031 — 13:00 ART** | Repo: `como-funciona/0250-sqlite-sync`
+> Nivel: **Medio** | Track: **Mobile / Offline / Edge** | Repo: `como-funciona/0250-sqlite-sync`
 
 ## Aprende construyendo
 

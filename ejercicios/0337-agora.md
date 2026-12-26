@@ -1,7 +1,7 @@
 # ¿Cómo funciona Agora?
 
 > Ejercicio 0337 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Realtime** | Fecha: **14 Jun 2033 — 13:00 ART** | Repo: `como-funciona/0337-agora`
+> Nivel: **Inicial** | Track: **Realtime** | Repo: `como-funciona/0337-agora`
 
 ## Aprende construyendo
 

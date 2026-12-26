@@ -1,7 +1,7 @@
 # ¿Cómo funciona Turso?
 
 > Ejercicio 0327 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Bases de Datos** | Fecha: **05 Apr 2033 — 13:00 ART** | Repo: `como-funciona/0327-turso`
+> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `como-funciona/0327-turso`
 
 ## Aprende construyendo
 

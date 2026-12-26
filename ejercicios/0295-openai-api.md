@@ -1,7 +1,7 @@
 # ¿Cómo funciona OpenAI API Gateway?
 
 > Ejercicio 0295 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **IA / Infra** | Fecha: **24 Aug 2032 — 13:00 ART** | Repo: `como-funciona/0295-openai-api`
+> Nivel: **Avanzado** | Track: **IA / Infra** | Repo: `como-funciona/0295-openai-api`
 
 ## Aprende construyendo
 

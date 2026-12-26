@@ -1,7 +1,7 @@
 # ¿Cómo funciona Ollama Cloud?
 
 > Ejercicio 0298 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / Infra** | Fecha: **14 Sep 2032 — 13:00 ART** | Repo: `como-funciona/0298-ollama-cloud`
+> Nivel: **Medio** | Track: **IA / Infra** | Repo: `como-funciona/0298-ollama-cloud`
 
 ## Aprende construyendo
 

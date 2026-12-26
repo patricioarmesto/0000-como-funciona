@@ -1,7 +1,7 @@
 # ¿Cómo funciona Vercel?
 
 > Ejercicio 0179 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / Deploy** | Fecha: **04 Jun 2030 — 13:00 ART** | Repo: `como-funciona/0179-vercel`
+> Nivel: **Avanzado** | Track: **Platform / Deploy** | Repo: `como-funciona/0179-vercel`
 
 ## Aprende construyendo
 

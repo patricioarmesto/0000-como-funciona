@@ -1,7 +1,7 @@
 # ¿Cómo funciona OpenAI Gym?
 
 > Ejercicio 0058 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / Harness Engineering** | Fecha: **08 Feb 2028 — 13:00 ART** | Repo: `como-funciona/0058-openai-gym`
+> Nivel: **Medio** | Track: **IA / Harness Engineering** | Repo: `como-funciona/0058-openai-gym`
 
 ## Aprende construyendo
 

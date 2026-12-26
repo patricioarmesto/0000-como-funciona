@@ -1,7 +1,7 @@
 # ¿Cómo funciona Socket.io?
 
 > Ejercicio 0333 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Realtime** | Fecha: **17 May 2033 — 13:00 ART** | Repo: `como-funciona/0333-socket-io`
+> Nivel: **Inicial** | Track: **Realtime** | Repo: `como-funciona/0333-socket-io`
 
 ## Aprende construyendo
 

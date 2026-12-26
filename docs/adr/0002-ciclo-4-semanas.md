@@ -16,4 +16,4 @@ El calendario se organiza en bloques de cuatro semanas: Inicial, Medio, Avanzado
 
 - Cada ejercicio tiene un nivel asignado por su posición en el ciclo; el nivel no es optativo.
 - Los ejercicios 0004, 0008 y 0012 son de Comunidad y no siguen el formato de marca.
-- Un ciclo que se atrasa se corrige en la semana de Comunidad, no moviendo las fechas del calendario.
+- Un ciclo que se atrasa se corrige en la semana de Comunidad, no saltando ni reordenando números.

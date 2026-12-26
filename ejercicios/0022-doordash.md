@@ -1,7 +1,7 @@
 # ¿Cómo funciona DoorDash?
 
 > Ejercicio 0022 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Delivery** | Fecha: **01 Jun 2027 — 13:00 ART** | Repo: `como-funciona/0022-doordash`
+> Nivel: **Medio** | Track: **Delivery** | Repo: `como-funciona/0022-doordash`
 
 ## Aprende construyendo
 

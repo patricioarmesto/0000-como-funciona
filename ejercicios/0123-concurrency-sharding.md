@@ -1,7 +1,7 @@
 # ¿Cómo funciona Sharding?
 
 > Ejercicio 0123 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Paralelismo / Concurrencia** | Fecha: **08 May 2029 — 13:00 ART** | Repo: `como-funciona/0123-concurrency-sharding`
+> Nivel: **Avanzado** | Track: **Paralelismo / Concurrencia** | Repo: `como-funciona/0123-concurrency-sharding`
 
 ## Aprende construyendo
 

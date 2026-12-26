@@ -1,7 +1,7 @@
 # ¿Cómo funciona Alibaba?
 
 > Ejercicio 0018 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **E-commerce / Pagos** | Fecha: **04 May 2027 — 13:00 ART** | Repo: `como-funciona/0018-alibaba`
+> Nivel: **Medio** | Track: **E-commerce / Pagos** | Repo: `como-funciona/0018-alibaba`
 
 ## Aprende construyendo
 

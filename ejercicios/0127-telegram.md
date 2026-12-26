@@ -1,7 +1,7 @@
 # ¿Cómo funciona Telegram?
 
 > Ejercicio 0127 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Mensajería** | Fecha: **05 Jun 2029 — 13:00 ART** | Repo: `como-funciona/0127-telegram`
+> Nivel: **Avanzado** | Track: **Mensajería** | Repo: `como-funciona/0127-telegram`
 
 ## Aprende construyendo
 

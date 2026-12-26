@@ -1,7 +1,7 @@
 # ¿Cómo funciona Consentimiento GDPR?
 
 > Ejercicio 0222 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Privacidad / GDPR** | Fecha: **01 Apr 2031 — 13:00 ART** | Repo: `como-funciona/0222-gdpr-consent`
+> Nivel: **Medio** | Track: **Privacidad / GDPR** | Repo: `como-funciona/0222-gdpr-consent`
 
 ## Aprende construyendo
 

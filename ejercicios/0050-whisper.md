@@ -1,7 +1,7 @@
 # ¿Cómo funciona Whisper?
 
 > Ejercicio 0050 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / Voz** | Fecha: **14 Dec 2027 — 13:00 ART** | Repo: `como-funciona/0050-whisper`
+> Nivel: **Medio** | Track: **IA / Voz** | Repo: `como-funciona/0050-whisper`
 
 ## Aprende construyendo
 

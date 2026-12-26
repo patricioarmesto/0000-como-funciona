@@ -1,7 +1,7 @@
 # ¿Cómo funciona PayPal?
 
 > Ejercicio 0026 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Pagos** | Fecha: **29 Jun 2027 — 13:00 ART** | Repo: `como-funciona/0026-paypal`
+> Nivel: **Medio** | Track: **Pagos** | Repo: `como-funciona/0026-paypal`
 
 ## Aprende construyendo
 

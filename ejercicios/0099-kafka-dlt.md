@@ -1,7 +1,7 @@
 # ¿Cómo funciona Dead Letter Topic con Kafka?
 
 > Ejercicio 0099 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Streams / Eventos** | Fecha: **21 Nov 2028 — 13:00 ART** | Repo: `como-funciona/0099-kafka-dlt`
+> Nivel: **Avanzado** | Track: **Streams / Eventos** | Repo: `como-funciona/0099-kafka-dlt`
 
 ## Aprende construyendo
 

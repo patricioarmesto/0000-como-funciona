@@ -1,7 +1,7 @@
 # ¿Cómo funciona Obsidian?
 
 > Ejercicio 0175 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Productividad** | Fecha: **07 May 2030 — 13:00 ART** | Repo: `como-funciona/0175-obsidian`
+> Nivel: **Avanzado** | Track: **Productividad** | Repo: `como-funciona/0175-obsidian`
 
 ## Aprende construyendo
 

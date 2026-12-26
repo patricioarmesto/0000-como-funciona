@@ -1,7 +1,7 @@
 # ¿Cómo funciona Status Page?
 
 > Ejercicio 0239 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Observabilidad** | Fecha: **29 Jul 2031 — 13:00 ART** | Repo: `como-funciona/0239-status-page`
+> Nivel: **Avanzado** | Track: **Observabilidad** | Repo: `como-funciona/0239-status-page`
 
 ## Aprende construyendo
 

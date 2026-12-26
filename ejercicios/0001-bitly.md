@@ -1,7 +1,7 @@
 # ¿Cómo funciona Bitly?
 
 > Ejercicio 0001 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Links / Acortadores** | Fecha: **05 Jan 2027 — 13:00 ART** | Repo: `como-funciona/0001-bitly`
+> Nivel: **Inicial** | Track: **Links / Acortadores** | Repo: `como-funciona/0001-bitly`
 
 ## Aprende construyendo
 

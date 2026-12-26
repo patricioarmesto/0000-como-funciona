@@ -1,7 +1,7 @@
 # Semana de Comunidad
 
 > Ejercicio 0652 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Comunidad** | Track: **Comunidad** | Fecha: **28 Jun 2039 — 13:00 ART** | Repo: `como-funciona/0652-comunidad`
+> Nivel: **Comunidad** | Track: **Comunidad** | Repo: `como-funciona/0652-comunidad`
 
 ## Aprende construyendo
 

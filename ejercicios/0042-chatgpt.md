@@ -1,7 +1,7 @@
 # ¿Cómo funciona ChatGPT?
 
 > Ejercicio 0042 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / Agentes** | Fecha: **19 Oct 2027 — 13:00 ART** | Repo: `como-funciona/0042-chatgpt`
+> Nivel: **Medio** | Track: **IA / Agentes** | Repo: `como-funciona/0042-chatgpt`
 
 ## Aprende construyendo
 

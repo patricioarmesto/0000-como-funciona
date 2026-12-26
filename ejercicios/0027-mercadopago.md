@@ -1,7 +1,7 @@
 # ¿Cómo funciona Mercado Pago?
 
 > Ejercicio 0027 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Pagos** | Fecha: **06 Jul 2027 — 13:00 ART** | Repo: `como-funciona/0027-mercadopago`
+> Nivel: **Avanzado** | Track: **Pagos** | Repo: `como-funciona/0027-mercadopago`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Typefully?
 
 > Ejercicio 0151 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Social / Herramientas** | Fecha: **20 Nov 2029 — 13:00 ART** | Repo: `como-funciona/0151-typefully`
+> Nivel: **Avanzado** | Track: **Social / Herramientas** | Repo: `como-funciona/0151-typefully`
 
 ## Aprende construyendo
 

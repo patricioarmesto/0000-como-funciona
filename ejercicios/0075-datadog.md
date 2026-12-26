@@ -1,7 +1,7 @@
 # ¿Cómo funciona Datadog?
 
 > Ejercicio 0075 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Observabilidad** | Fecha: **06 Jun 2028 — 13:00 ART** | Repo: `como-funciona/0075-datadog`
+> Nivel: **Avanzado** | Track: **Observabilidad** | Repo: `como-funciona/0075-datadog`
 
 ## Aprende construyendo
 

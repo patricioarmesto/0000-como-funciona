@@ -1,7 +1,7 @@
 # ¿Cómo funciona Optimización de Rutas?
 
 > Ejercicio 0479 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Fecha: **04 Mar 2036 — 13:00 ART** | Repo: `como-funciona/0479-patron-107-optimización-de-rutas`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0479-patron-107-optimización-de-rutas`
 
 ## Aprende construyendo
 

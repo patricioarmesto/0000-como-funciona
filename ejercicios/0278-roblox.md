@@ -1,7 +1,7 @@
 # ¿Cómo funciona Roblox?
 
 > Ejercicio 0278 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Juegos** | Fecha: **27 Apr 2032 — 13:00 ART** | Repo: `como-funciona/0278-roblox`
+> Nivel: **Medio** | Track: **Juegos** | Repo: `como-funciona/0278-roblox`
 
 ## Aprende construyendo
 

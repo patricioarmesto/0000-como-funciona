@@ -1,7 +1,7 @@
 # ¿Cómo funciona CDC con Kafka?
 
 > Ejercicio 0095 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Streams / Eventos** | Fecha: **24 Oct 2028 — 13:00 ART** | Repo: `como-funciona/0095-kafka-cdc`
+> Nivel: **Avanzado** | Track: **Streams / Eventos** | Repo: `como-funciona/0095-kafka-cdc`
 
 ## Aprende construyendo
 

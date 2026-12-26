@@ -1,7 +1,7 @@
 # ¿Cómo funciona PostHog?
 
 > Ejercicio 0071 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Analytics** | Fecha: **09 May 2028 — 13:00 ART** | Repo: `como-funciona/0071-posthog`
+> Nivel: **Avanzado** | Track: **Analytics** | Repo: `como-funciona/0071-posthog`
 
 ## Aprende construyendo
 

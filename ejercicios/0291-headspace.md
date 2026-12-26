@@ -1,7 +1,7 @@
 # ¿Cómo funciona Headspace?
 
 > Ejercicio 0291 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Salud / Meditación** | Fecha: **27 Jul 2032 — 13:00 ART** | Repo: `como-funciona/0291-headspace`
+> Nivel: **Avanzado** | Track: **Salud / Meditación** | Repo: `como-funciona/0291-headspace`
 
 ## Aprende construyendo
 

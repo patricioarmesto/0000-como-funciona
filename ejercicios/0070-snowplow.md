@@ -1,7 +1,7 @@
 # ¿Cómo funciona Snowplow?
 
 > Ejercicio 0070 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Analytics** | Fecha: **02 May 2028 — 13:00 ART** | Repo: `como-funciona/0070-snowplow`
+> Nivel: **Medio** | Track: **Analytics** | Repo: `como-funciona/0070-snowplow`
 
 ## Aprende construyendo
 

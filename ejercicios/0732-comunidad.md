@@ -1,7 +1,7 @@
 # Semana de Comunidad
 
 > Ejercicio 0732 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Comunidad** | Track: **Comunidad** | Fecha: **08 Jan 2041 — 13:00 ART** | Repo: `como-funciona/0732-comunidad`
+> Nivel: **Comunidad** | Track: **Comunidad** | Repo: `como-funciona/0732-comunidad`
 
 ## Aprende construyendo
 

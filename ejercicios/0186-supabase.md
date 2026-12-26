@@ -1,7 +1,7 @@
 # ¿Cómo funciona Supabase?
 
 > Ejercicio 0186 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / Backend** | Fecha: **23 Jul 2030 — 13:00 ART** | Repo: `como-funciona/0186-supabase`
+> Nivel: **Medio** | Track: **Platform / Backend** | Repo: `como-funciona/0186-supabase`
 
 ## Aprende construyendo
 

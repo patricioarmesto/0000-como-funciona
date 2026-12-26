@@ -1,7 +1,7 @@
 # ¿Cómo funciona Ads Analytics con ClickHouse?
 
 > Ejercicio 0091 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Analytics / ClickHouse** | Fecha: **26 Sep 2028 — 13:00 ART** | Repo: `como-funciona/0091-clickhouse-ads`
+> Nivel: **Avanzado** | Track: **Analytics / ClickHouse** | Repo: `como-funciona/0091-clickhouse-ads`
 
 ## Aprende construyendo
 

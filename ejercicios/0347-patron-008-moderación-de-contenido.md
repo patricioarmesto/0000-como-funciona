@@ -1,7 +1,7 @@
 # ¿Cómo funciona Moderación de Contenido?
 
 > Ejercicio 0347 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Fecha: **23 Aug 2033 — 13:00 ART** | Repo: `como-funciona/0347-patron-008-moderación-de-contenido`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/0347-patron-008-moderación-de-contenido`
 
 ## Aprende construyendo
 

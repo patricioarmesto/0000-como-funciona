@@ -1,7 +1,7 @@
 # ¿Cómo funciona Búsqueda con Filtros?
 
 > Ejercicio 0822 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Datos** | Fecha: **30 Sep 2042 — 13:00 ART** | Repo: `como-funciona/0822-patron-364-búsqueda-con-filtros`
+> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `como-funciona/0822-patron-364-búsqueda-con-filtros`
 
 ## Aprende construyendo
 

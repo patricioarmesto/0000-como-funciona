@@ -1,7 +1,7 @@
 # ¿Cómo funciona GitHub Copilot?
 
 > Ejercicio 0061 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **IA / DevTools** | Fecha: **29 Feb 2028 — 13:00 ART** | Repo: `como-funciona/0061-copilot`
+> Nivel: **Inicial** | Track: **IA / DevTools** | Repo: `como-funciona/0061-copilot`
 
 ## Aprende construyendo
 

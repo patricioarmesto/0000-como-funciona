@@ -1,7 +1,7 @@
 # ¿Cómo funciona Flagsmith?
 
 > Ejercicio 0205 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Platform / Feature Flags** | Fecha: **03 Dec 2030 — 13:00 ART** | Repo: `como-funciona/0205-flagsmith`
+> Nivel: **Inicial** | Track: **Platform / Feature Flags** | Repo: `como-funciona/0205-flagsmith`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Feature Flags con LaunchDarkly?
 
 > Ejercicio 0201 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Platform / Feature Flags** | Fecha: **05 Nov 2030 — 13:00 ART** | Repo: `como-funciona/0201-feature-flags`
+> Nivel: **Inicial** | Track: **Platform / Feature Flags** | Repo: `como-funciona/0201-feature-flags`
 
 ## Aprende construyendo
 

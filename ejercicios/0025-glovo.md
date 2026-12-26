@@ -1,7 +1,7 @@
 # ¿Cómo funciona Glovo?
 
 > Ejercicio 0025 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Delivery** | Fecha: **22 Jun 2027 — 13:00 ART** | Repo: `como-funciona/0025-glovo`
+> Nivel: **Inicial** | Track: **Delivery** | Repo: `como-funciona/0025-glovo`
 
 ## Aprende construyendo
 

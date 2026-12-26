@@ -1,7 +1,7 @@
 # ¿Cómo funciona ElevenLabs?
 
 > Ejercicio 0049 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **IA / Voz** | Fecha: **07 Dec 2027 — 13:00 ART** | Repo: `como-funciona/0049-elevenlabs`
+> Nivel: **Inicial** | Track: **IA / Voz** | Repo: `como-funciona/0049-elevenlabs`
 
 ## Aprende construyendo
 

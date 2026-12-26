@@ -1,7 +1,7 @@
 # ¿Cómo funciona Instagram?
 
 > Ejercicio 0134 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Social** | Fecha: **24 Jul 2029 — 13:00 ART** | Repo: `como-funciona/0134-instagram`
+> Nivel: **Medio** | Track: **Social** | Repo: `como-funciona/0134-instagram`
 
 ## Aprende construyendo
 

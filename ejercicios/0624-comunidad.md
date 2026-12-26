@@ -1,7 +1,7 @@
 # Semana de Comunidad
 
 > Ejercicio 0624 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Comunidad** | Track: **Comunidad** | Fecha: **14 Dec 2038 — 13:00 ART** | Repo: `como-funciona/0624-comunidad`
+> Nivel: **Comunidad** | Track: **Comunidad** | Repo: `como-funciona/0624-comunidad`
 
 ## Aprende construyendo
 

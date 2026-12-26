@@ -1,7 +1,7 @@
 # ¿Cómo funciona Pinecone?
 
 > Ejercicio 0301 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **IA / Vectores** | Fecha: **05 Oct 2032 — 13:00 ART** | Repo: `como-funciona/0301-pinecone`
+> Nivel: **Inicial** | Track: **IA / Vectores** | Repo: `como-funciona/0301-pinecone`
 
 ## Aprende construyendo
 

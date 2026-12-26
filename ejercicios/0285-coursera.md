@@ -1,7 +1,7 @@
 # ¿Cómo funciona Coursera?
 
 > Ejercicio 0285 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Educación** | Fecha: **15 Jun 2032 — 13:00 ART** | Repo: `como-funciona/0285-coursera`
+> Nivel: **Inicial** | Track: **Educación** | Repo: `como-funciona/0285-coursera`
 
 ## Aprende construyendo
 

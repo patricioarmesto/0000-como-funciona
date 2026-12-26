@@ -1,7 +1,7 @@
 # ¿Cómo funciona New Relic?
 
 > Ejercicio 0081 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Observabilidad** | Fecha: **18 Jul 2028 — 13:00 ART** | Repo: `como-funciona/0081-new-relic`
+> Nivel: **Inicial** | Track: **Observabilidad** | Repo: `como-funciona/0081-new-relic`
 
 ## Aprende construyendo
 

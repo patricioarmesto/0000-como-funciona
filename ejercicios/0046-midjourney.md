@@ -1,7 +1,7 @@
 # ¿Cómo funciona Midjourney?
 
 > Ejercicio 0046 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / Imagen** | Fecha: **16 Nov 2027 — 13:00 ART** | Repo: `como-funciona/0046-midjourney`
+> Nivel: **Medio** | Track: **IA / Imagen** | Repo: `como-funciona/0046-midjourney`
 
 ## Aprende construyendo
 

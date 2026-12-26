@@ -1,7 +1,7 @@
 # ¿Cómo funciona Clasificación de Texto?
 
 > Ejercicio 0751 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Fecha: **21 May 2041 — 13:00 ART** | Repo: `como-funciona/0751-patron-311-clasificación-de-texto`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0751-patron-311-clasificación-de-texto`
 
 ## Aprende construyendo
 

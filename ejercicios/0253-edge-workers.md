@@ -1,7 +1,7 @@
 # ¿Cómo funciona Edge Workers?
 
 > Ejercicio 0253 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Mobile / Offline / Edge** | Fecha: **04 Nov 2031 — 13:00 ART** | Repo: `como-funciona/0253-edge-workers`
+> Nivel: **Inicial** | Track: **Mobile / Offline / Edge** | Repo: `como-funciona/0253-edge-workers`
 
 ## Aprende construyendo
 

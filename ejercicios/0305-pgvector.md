@@ -1,7 +1,7 @@
 # ¿Cómo funciona pgvector?
 
 > Ejercicio 0305 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **IA / Vectores** | Fecha: **02 Nov 2032 — 13:00 ART** | Repo: `como-funciona/0305-pgvector`
+> Nivel: **Inicial** | Track: **IA / Vectores** | Repo: `como-funciona/0305-pgvector`
 
 ## Aprende construyendo
 

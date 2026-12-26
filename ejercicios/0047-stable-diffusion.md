@@ -1,7 +1,7 @@
 # ¿Cómo funciona Stable Diffusion?
 
 > Ejercicio 0047 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **IA / Imagen** | Fecha: **23 Nov 2027 — 13:00 ART** | Repo: `como-funciona/0047-stable-diffusion`
+> Nivel: **Avanzado** | Track: **IA / Imagen** | Repo: `como-funciona/0047-stable-diffusion`
 
 ## Aprende construyendo
 

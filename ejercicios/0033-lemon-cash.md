@@ -1,7 +1,7 @@
 # ¿Cómo funciona Lemon Cash?
 
 > Ejercicio 0033 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Fintech** | Fecha: **17 Aug 2027 — 13:00 ART** | Repo: `como-funciona/0033-lemon-cash`
+> Nivel: **Inicial** | Track: **Fintech** | Repo: `como-funciona/0033-lemon-cash`
 
 ## Aprende construyendo
 

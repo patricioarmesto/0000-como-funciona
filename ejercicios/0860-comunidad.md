@@ -1,7 +1,7 @@
 # Semana de Comunidad
 
 > Ejercicio 0860 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Comunidad** | Track: **Comunidad** | Fecha: **23 Jun 2043 — 13:00 ART** | Repo: `como-funciona/0860-comunidad`
+> Nivel: **Comunidad** | Track: **Comunidad** | Repo: `como-funciona/0860-comunidad`
 
 ## Aprende construyendo
 

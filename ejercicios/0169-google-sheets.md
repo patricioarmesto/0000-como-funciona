@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google Sheets?
 
 > Ejercicio 0169 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Colaboración** | Fecha: **26 Mar 2030 — 13:00 ART** | Repo: `como-funciona/0169-google-sheets`
+> Nivel: **Inicial** | Track: **Colaboración** | Repo: `como-funciona/0169-google-sheets`
 
 ## Aprende construyendo
 

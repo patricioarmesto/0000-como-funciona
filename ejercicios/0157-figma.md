@@ -1,7 +1,7 @@
 # ¿Cómo funciona Figma?
 
 > Ejercicio 0157 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Diseño / Colaboración** | Fecha: **01 Jan 2030 — 13:00 ART** | Repo: `como-funciona/0157-figma`
+> Nivel: **Inicial** | Track: **Diseño / Colaboración** | Repo: `como-funciona/0157-figma`
 
 ## Aprende construyendo
 

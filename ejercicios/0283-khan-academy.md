@@ -1,7 +1,7 @@
 # ¿Cómo funciona Khan Academy?
 
 > Ejercicio 0283 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Educación** | Fecha: **01 Jun 2032 — 13:00 ART** | Repo: `como-funciona/0283-khan-academy`
+> Nivel: **Avanzado** | Track: **Educación** | Repo: `como-funciona/0283-khan-academy`
 
 ## Aprende construyendo
 

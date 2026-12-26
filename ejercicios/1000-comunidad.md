@@ -1,7 +1,7 @@
 # Semana de Comunidad
 
 > Ejercicio 1000 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Comunidad** | Track: **Comunidad** | Fecha: **27 Feb 2046 — 13:00 ART** | Repo: `como-funciona/1000-comunidad`
+> Nivel: **Comunidad** | Track: **Comunidad** | Repo: `como-funciona/1000-comunidad`
 
 ## Aprende construyendo
 

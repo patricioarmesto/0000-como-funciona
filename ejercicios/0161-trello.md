@@ -1,7 +1,7 @@
 # ¿Cómo funciona Trello?
 
 > Ejercicio 0161 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Productividad** | Fecha: **29 Jan 2030 — 13:00 ART** | Repo: `como-funciona/0161-trello`
+> Nivel: **Inicial** | Track: **Productividad** | Repo: `como-funciona/0161-trello`
 
 ## Aprende construyendo
 

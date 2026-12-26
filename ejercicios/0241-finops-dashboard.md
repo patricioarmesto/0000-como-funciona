@@ -1,7 +1,7 @@
 # ¿Cómo funciona Dashboard FinOps?
 
 > Ejercicio 0241 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Costos / FinOps** | Fecha: **12 Aug 2031 — 13:00 ART** | Repo: `como-funciona/0241-finops-dashboard`
+> Nivel: **Inicial** | Track: **Costos / FinOps** | Repo: `como-funciona/0241-finops-dashboard`
 
 ## Aprende construyendo
 

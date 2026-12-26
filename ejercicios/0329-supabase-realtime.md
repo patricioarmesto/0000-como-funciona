@@ -1,7 +1,7 @@
 # ¿Cómo funciona Realtime con Supabase?
 
 > Ejercicio 0329 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Realtime** | Fecha: **19 Apr 2033 — 13:00 ART** | Repo: `como-funciona/0329-supabase-realtime`
+> Nivel: **Inicial** | Track: **Realtime** | Repo: `como-funciona/0329-supabase-realtime`
 
 ## Aprende construyendo
 

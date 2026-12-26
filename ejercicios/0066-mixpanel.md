@@ -1,7 +1,7 @@
 # ¿Cómo funciona Mixpanel?
 
 > Ejercicio 0066 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Analytics** | Fecha: **04 Apr 2028 — 13:00 ART** | Repo: `como-funciona/0066-mixpanel`
+> Nivel: **Medio** | Track: **Analytics** | Repo: `como-funciona/0066-mixpanel`
 
 ## Aprende construyendo
 

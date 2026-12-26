@@ -1,7 +1,7 @@
 # ¿Cómo funciona Weaviate?
 
 > Ejercicio 0302 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / Vectores** | Fecha: **12 Oct 2032 — 13:00 ART** | Repo: `como-funciona/0302-weaviate`
+> Nivel: **Medio** | Track: **IA / Vectores** | Repo: `como-funciona/0302-weaviate`
 
 ## Aprende construyendo
 

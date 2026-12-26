@@ -1,7 +1,7 @@
 # ¿Cómo funciona Threads?
 
 > Ejercicio 0150 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Social** | Fecha: **13 Nov 2029 — 13:00 ART** | Repo: `como-funciona/0150-threads`
+> Nivel: **Medio** | Track: **Social** | Repo: `como-funciona/0150-threads`
 
 ## Aprende construyendo
 

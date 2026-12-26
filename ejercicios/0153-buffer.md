@@ -1,7 +1,7 @@
 # ¿Cómo funciona Buffer?
 
 > Ejercicio 0153 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Social / Herramientas** | Fecha: **04 Dec 2029 — 13:00 ART** | Repo: `como-funciona/0153-buffer`
+> Nivel: **Inicial** | Track: **Social / Herramientas** | Repo: `como-funciona/0153-buffer`
 
 ## Aprende construyendo
 

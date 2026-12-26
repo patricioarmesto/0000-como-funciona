@@ -1,7 +1,7 @@
 # ¿Cómo funciona Asana?
 
 > Ejercicio 0162 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Productividad** | Fecha: **05 Feb 2030 — 13:00 ART** | Repo: `como-funciona/0162-asana`
+> Nivel: **Medio** | Track: **Productividad** | Repo: `como-funciona/0162-asana`
 
 ## Aprende construyendo
 

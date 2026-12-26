@@ -1,7 +1,7 @@
 # ¿Cómo funciona Pricing Dinámico?
 
 > Ejercicio 0517 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Fecha: **25 Nov 2036 — 13:00 ART** | Repo: `como-funciona/0517-patron-135-pricing-dinámico`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0517-patron-135-pricing-dinámico`
 
 ## Aprende construyendo
 

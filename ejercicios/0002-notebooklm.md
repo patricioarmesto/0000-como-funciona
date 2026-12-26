@@ -1,7 +1,7 @@
 # ¿Cómo funciona NotebookLM?
 
 > Ejercicio 0002 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / RAG** | Fecha: **12 Jan 2027 — 13:00 ART** | Repo: `como-funciona/0002-notebooklm`
+> Nivel: **Medio** | Track: **IA / RAG** | Repo: `como-funciona/0002-notebooklm`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Twilio?
 
 > Ejercicio 0009 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Comunicaciones** | Fecha: **02 Mar 2027 — 13:00 ART** | Repo: `como-funciona/0009-twilio`
+> Nivel: **Inicial** | Track: **Comunicaciones** | Repo: `como-funciona/0009-twilio`
 
 ## Aprende construyendo
 

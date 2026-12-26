@@ -1,7 +1,7 @@
 # ¿Cómo funciona Appwrite?
 
 > Ejercicio 0189 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Platform / Backend** | Fecha: **13 Aug 2030 — 13:00 ART** | Repo: `como-funciona/0189-appwrite`
+> Nivel: **Inicial** | Track: **Platform / Backend** | Repo: `como-funciona/0189-appwrite`
 
 ## Aprende construyendo
 

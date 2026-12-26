@@ -1,7 +1,7 @@
 # ¿Cómo funciona Segment?
 
 > Ejercicio 0069 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Analytics** | Fecha: **25 Apr 2028 — 13:00 ART** | Repo: `como-funciona/0069-segment`
+> Nivel: **Inicial** | Track: **Analytics** | Repo: `como-funciona/0069-segment`
 
 ## Aprende construyendo
 

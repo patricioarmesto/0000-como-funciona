@@ -1,7 +1,7 @@
 # ¿Cómo funciona Worker Pool?
 
 > Ejercicio 0118 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Paralelismo / Concurrencia** | Fecha: **03 Apr 2029 — 13:00 ART** | Repo: `como-funciona/0118-concurrency-worker-pool`
+> Nivel: **Medio** | Track: **Paralelismo / Concurrencia** | Repo: `como-funciona/0118-concurrency-worker-pool`
 
 ## Aprende construyendo
 

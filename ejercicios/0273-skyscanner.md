@@ -1,7 +1,7 @@
 # ¿Cómo funciona Skyscanner?
 
 > Ejercicio 0273 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Viajes** | Fecha: **23 Mar 2032 — 13:00 ART** | Repo: `como-funciona/0273-skyscanner`
+> Nivel: **Inicial** | Track: **Viajes** | Repo: `como-funciona/0273-skyscanner`
 
 ## Aprende construyendo
 

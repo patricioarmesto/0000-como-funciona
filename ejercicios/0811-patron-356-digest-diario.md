@@ -1,7 +1,7 @@
 # ¿Cómo funciona Digest Diario?
 
 > Ejercicio 0811 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Fecha: **15 Jul 2042 — 13:00 ART** | Repo: `como-funciona/0811-patron-356-digest-diario`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/0811-patron-356-digest-diario`
 
 ## Aprende construyendo
 

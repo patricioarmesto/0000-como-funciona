@@ -1,7 +1,7 @@
 # ¿Cómo funciona Redpanda?
 
 > Ejercicio 0113 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Streams / Eventos** | Fecha: **27 Feb 2029 — 13:00 ART** | Repo: `como-funciona/0113-redpanda`
+> Nivel: **Inicial** | Track: **Streams / Eventos** | Repo: `como-funciona/0113-redpanda`
 
 ## Aprende construyendo
 

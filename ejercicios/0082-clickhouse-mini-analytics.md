@@ -1,7 +1,7 @@
 # ¿Cómo funciona Mini Google Analytics con ClickHouse?
 
 > Ejercicio 0082 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Analytics / ClickHouse** | Fecha: **25 Jul 2028 — 13:00 ART** | Repo: `como-funciona/0082-clickhouse-mini-analytics`
+> Nivel: **Medio** | Track: **Analytics / ClickHouse** | Repo: `como-funciona/0082-clickhouse-mini-analytics`
 
 ## Aprende construyendo
 

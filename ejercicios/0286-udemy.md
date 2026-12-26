@@ -1,7 +1,7 @@
 # ¿Cómo funciona Udemy?
 
 > Ejercicio 0286 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Educación** | Fecha: **22 Jun 2032 — 13:00 ART** | Repo: `como-funciona/0286-udemy`
+> Nivel: **Medio** | Track: **Educación** | Repo: `como-funciona/0286-udemy`
 
 ## Aprende construyendo
 

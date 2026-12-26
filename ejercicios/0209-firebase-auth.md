@@ -1,7 +1,7 @@
 # ¿Cómo funciona Firebase Auth?
 
 > Ejercicio 0209 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Seguridad / Auth** | Fecha: **31 Dec 2030 — 13:00 ART** | Repo: `como-funciona/0209-firebase-auth`
+> Nivel: **Inicial** | Track: **Seguridad / Auth** | Repo: `como-funciona/0209-firebase-auth`
 
 ## Aprende construyendo
 

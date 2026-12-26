@@ -1,7 +1,7 @@
 # ¿Cómo funciona Sentry?
 
 > Ejercicio 0079 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Observabilidad** | Fecha: **04 Jul 2028 — 13:00 ART** | Repo: `como-funciona/0079-sentry`
+> Nivel: **Avanzado** | Track: **Observabilidad** | Repo: `como-funciona/0079-sentry`
 
 ## Aprende construyendo
 

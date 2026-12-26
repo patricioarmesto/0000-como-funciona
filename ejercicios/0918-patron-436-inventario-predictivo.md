@@ -1,7 +1,7 @@
 # ¿Cómo funciona Inventario Predictivo?
 
 > Ejercicio 0918 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Datos** | Fecha: **02 Aug 2044 — 13:00 ART** | Repo: `como-funciona/0918-patron-436-inventario-predictivo`
+> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `como-funciona/0918-patron-436-inventario-predictivo`
 
 ## Aprende construyendo
 

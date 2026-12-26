@@ -1,7 +1,7 @@
 # ¿Cómo funciona Perplexity?
 
 > Ejercicio 0041 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **IA / RAG** | Fecha: **12 Oct 2027 — 13:00 ART** | Repo: `como-funciona/0041-perplexity`
+> Nivel: **Inicial** | Track: **IA / RAG** | Repo: `como-funciona/0041-perplexity`
 
 ## Aprende construyendo
 

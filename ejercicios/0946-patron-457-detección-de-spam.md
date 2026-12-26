@@ -1,7 +1,7 @@
 # ¿Cómo funciona Detección de Spam?
 
 > Ejercicio 0946 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Patrones** | Fecha: **14 Feb 2045 — 13:00 ART** | Repo: `como-funciona/0946-patron-457-detección-de-spam`
+> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `como-funciona/0946-patron-457-detección-de-spam`
 
 ## Aprende construyendo
 

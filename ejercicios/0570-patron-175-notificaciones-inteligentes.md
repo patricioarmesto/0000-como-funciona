@@ -1,7 +1,7 @@
 # ¿Cómo funciona Notificaciones Inteligentes?
 
 > Ejercicio 0570 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Patrones** | Fecha: **01 Dec 2037 — 13:00 ART** | Repo: `como-funciona/0570-patron-175-notificaciones-inteligentes`
+> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `como-funciona/0570-patron-175-notificaciones-inteligentes`
 
 ## Aprende construyendo
 

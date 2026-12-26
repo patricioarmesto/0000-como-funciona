@@ -1,7 +1,7 @@
 # ¿Cómo funciona Grafana?
 
 > Ejercicio 0077 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Observabilidad** | Fecha: **20 Jun 2028 — 13:00 ART** | Repo: `como-funciona/0077-grafana`
+> Nivel: **Inicial** | Track: **Observabilidad** | Repo: `como-funciona/0077-grafana`
 
 ## Aprende construyendo
 

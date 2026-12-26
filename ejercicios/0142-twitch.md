@@ -1,7 +1,7 @@
 # ¿Cómo funciona Twitch?
 
 > Ejercicio 0142 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Video / Streaming** | Fecha: **18 Sep 2029 — 13:00 ART** | Repo: `como-funciona/0142-twitch`
+> Nivel: **Medio** | Track: **Video / Streaming** | Repo: `como-funciona/0142-twitch`
 
 ## Aprende construyendo
 

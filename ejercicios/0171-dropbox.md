@@ -1,7 +1,7 @@
 # ¿Cómo funciona Dropbox?
 
 > Ejercicio 0171 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Almacenamiento** | Fecha: **09 Apr 2030 — 13:00 ART** | Repo: `como-funciona/0171-dropbox`
+> Nivel: **Avanzado** | Track: **Almacenamiento** | Repo: `como-funciona/0171-dropbox`
 
 ## Aprende construyendo
 

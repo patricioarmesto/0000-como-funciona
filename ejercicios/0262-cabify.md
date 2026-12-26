@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cabify?
 
 > Ejercicio 0262 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Transporte** | Fecha: **06 Jan 2032 — 13:00 ART** | Repo: `como-funciona/0262-cabify`
+> Nivel: **Medio** | Track: **Transporte** | Repo: `como-funciona/0262-cabify`
 
 ## Aprende construyendo
 

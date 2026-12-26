@@ -1,7 +1,7 @@
 # ¿Cómo funciona Health Check Distribuido?
 
 > Ejercicio 0577 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Seguridad** | Fecha: **19 Jan 2038 — 13:00 ART** | Repo: `como-funciona/0577-patron-180-health-check-distribuido`
+> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `como-funciona/0577-patron-180-health-check-distribuido`
 
 ## Aprende construyendo
 

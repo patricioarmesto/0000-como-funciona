@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google Analytics?
 
 > Ejercicio 0006 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Analytics** | Fecha: **09 Feb 2027 — 13:00 ART** | Repo: `como-funciona/0006-google-analytics`
+> Nivel: **Medio** | Track: **Analytics** | Repo: `como-funciona/0006-google-analytics`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Nubank?
 
 > Ejercicio 0034 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Fintech** | Fecha: **24 Aug 2027 — 13:00 ART** | Repo: `como-funciona/0034-nubank`
+> Nivel: **Medio** | Track: **Fintech** | Repo: `como-funciona/0034-nubank`
 
 ## Aprende construyendo
 

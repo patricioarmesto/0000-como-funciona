@@ -1,7 +1,7 @@
 # ¿Cómo funciona Resumen Semanal?
 
 > Ejercicio 0613 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Fecha: **28 Sep 2038 — 13:00 ART** | Repo: `como-funciona/0613-patron-207-resumen-semanal`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0613-patron-207-resumen-semanal`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # Semana de Comunidad
 
 > Ejercicio 0272 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Comunidad** | Track: **Comunidad** | Fecha: **16 Mar 2032 — 13:00 ART** | Repo: `como-funciona/0272-comunidad`
+> Nivel: **Comunidad** | Track: **Comunidad** | Repo: `como-funciona/0272-comunidad`
 
 ## Aprende construyendo
 

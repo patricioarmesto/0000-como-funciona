@@ -1,7 +1,7 @@
 # ¿Cómo funciona Harness?
 
 > Ejercicio 0055 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **IA / Harness Engineering** | Fecha: **18 Jan 2028 — 13:00 ART** | Repo: `como-funciona/0055-harness`
+> Nivel: **Avanzado** | Track: **IA / Harness Engineering** | Repo: `como-funciona/0055-harness`
 
 ## Aprende construyendo
 

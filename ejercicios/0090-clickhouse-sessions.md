@@ -1,7 +1,7 @@
 # ¿Cómo funciona Sesiones con ClickHouse?
 
 > Ejercicio 0090 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Analytics / ClickHouse** | Fecha: **19 Sep 2028 — 13:00 ART** | Repo: `como-funciona/0090-clickhouse-sessions`
+> Nivel: **Medio** | Track: **Analytics / ClickHouse** | Repo: `como-funciona/0090-clickhouse-sessions`
 
 ## Aprende construyendo
 

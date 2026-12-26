@@ -1,7 +1,7 @@
 # ¿Cómo funciona Gemini?
 
 > Ejercicio 0045 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **IA / Agentes** | Fecha: **09 Nov 2027 — 13:00 ART** | Repo: `como-funciona/0045-gemini`
+> Nivel: **Inicial** | Track: **IA / Agentes** | Repo: `como-funciona/0045-gemini`
 
 ## Aprende construyendo
 

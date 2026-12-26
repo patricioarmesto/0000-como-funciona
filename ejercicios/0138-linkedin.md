@@ -1,7 +1,7 @@
 # ¿Cómo funciona LinkedIn?
 
 > Ejercicio 0138 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Social** | Fecha: **21 Aug 2029 — 13:00 ART** | Repo: `como-funciona/0138-linkedin`
+> Nivel: **Medio** | Track: **Social** | Repo: `como-funciona/0138-linkedin`
 
 ## Aprende construyendo
 

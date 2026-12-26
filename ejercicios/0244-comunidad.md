@@ -1,7 +1,7 @@
 # Semana de Comunidad
 
 > Ejercicio 0244 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Comunidad** | Track: **Comunidad** | Fecha: **02 Sep 2031 — 13:00 ART** | Repo: `como-funciona/0244-comunidad`
+> Nivel: **Comunidad** | Track: **Comunidad** | Repo: `como-funciona/0244-comunidad`
 
 ## Aprende construyendo
 

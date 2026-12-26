@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cache con Redis?
 
 > Ejercicio 0313 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Cache** | Fecha: **28 Dec 2032 — 13:00 ART** | Repo: `como-funciona/0313-redis-cache`
+> Nivel: **Inicial** | Track: **Cache** | Repo: `como-funciona/0313-redis-cache`
 
 ## Aprende construyendo
 

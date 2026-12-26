@@ -1,7 +1,7 @@
 # ¿Cómo funciona Calendario con Timezones?
 
 > Ejercicio 0178 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Productividad** | Fecha: **28 May 2030 — 13:00 ART** | Repo: `como-funciona/0178-zoom-scheduler`
+> Nivel: **Medio** | Track: **Productividad** | Repo: `como-funciona/0178-zoom-scheduler`
 
 ## Aprende construyendo
 

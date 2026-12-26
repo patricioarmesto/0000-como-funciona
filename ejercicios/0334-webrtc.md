@@ -1,7 +1,7 @@
 # ¿Cómo funciona WebRTC?
 
 > Ejercicio 0334 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Realtime** | Fecha: **24 May 2033 — 13:00 ART** | Repo: `como-funciona/0334-webrtc`
+> Nivel: **Medio** | Track: **Realtime** | Repo: `como-funciona/0334-webrtc`
 
 ## Aprende construyendo
 

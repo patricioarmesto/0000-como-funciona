@@ -1,7 +1,7 @@
 # ¿Cómo funciona Calendly?
 
 > Ejercicio 0177 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Productividad** | Fecha: **21 May 2030 — 13:00 ART** | Repo: `como-funciona/0177-calendly`
+> Nivel: **Inicial** | Track: **Productividad** | Repo: `como-funciona/0177-calendly`
 
 ## Aprende construyendo
 

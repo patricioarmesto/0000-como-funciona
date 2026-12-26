@@ -1,7 +1,7 @@
 # ¿Cómo funciona SoundCloud?
 
 > Ejercicio 0146 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Música** | Fecha: **16 Oct 2029 — 13:00 ART** | Repo: `como-funciona/0146-soundcloud`
+> Nivel: **Medio** | Track: **Música** | Repo: `como-funciona/0146-soundcloud`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona IoT con ClickHouse?
 
 > Ejercicio 0093 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Analytics / ClickHouse** | Fecha: **10 Oct 2028 — 13:00 ART** | Repo: `como-funciona/0093-clickhouse-iot`
+> Nivel: **Inicial** | Track: **Analytics / ClickHouse** | Repo: `como-funciona/0093-clickhouse-iot`
 
 ## Aprende construyendo
 

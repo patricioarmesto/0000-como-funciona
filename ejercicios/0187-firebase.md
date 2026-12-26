@@ -1,7 +1,7 @@
 # ¿Cómo funciona Firebase?
 
 > Ejercicio 0187 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / Backend** | Fecha: **30 Jul 2030 — 13:00 ART** | Repo: `como-funciona/0187-firebase`
+> Nivel: **Avanzado** | Track: **Platform / Backend** | Repo: `como-funciona/0187-firebase`
 
 ## Aprende construyendo
 

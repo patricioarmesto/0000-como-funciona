@@ -1,7 +1,7 @@
 # ¿Cómo funciona Push Notifications?
 
 > Ejercicio 0255 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Mobile / Offline / Edge** | Fecha: **18 Nov 2031 — 13:00 ART** | Repo: `como-funciona/0255-push-notifications`
+> Nivel: **Avanzado** | Track: **Mobile / Offline / Edge** | Repo: `como-funciona/0255-push-notifications`
 
 ## Aprende construyendo
 

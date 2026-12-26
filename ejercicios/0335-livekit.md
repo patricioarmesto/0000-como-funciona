@@ -1,7 +1,7 @@
 # ¿Cómo funciona LiveKit?
 
 > Ejercicio 0335 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Realtime** | Fecha: **31 May 2033 — 13:00 ART** | Repo: `como-funciona/0335-livekit`
+> Nivel: **Avanzado** | Track: **Realtime** | Repo: `como-funciona/0335-livekit`
 
 ## Aprende construyendo
 

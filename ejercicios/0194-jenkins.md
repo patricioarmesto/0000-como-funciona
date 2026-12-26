@@ -1,7 +1,7 @@
 # ¿Cómo funciona Jenkins?
 
 > Ejercicio 0194 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / CI-CD** | Fecha: **17 Sep 2030 — 13:00 ART** | Repo: `como-funciona/0194-jenkins`
+> Nivel: **Medio** | Track: **Platform / CI-CD** | Repo: `como-funciona/0194-jenkins`
 
 ## Aprende construyendo
 

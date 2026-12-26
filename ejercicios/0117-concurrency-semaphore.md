@@ -1,7 +1,7 @@
 # ¿Cómo funciona Semáforo Distribuido?
 
 > Ejercicio 0117 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Paralelismo / Concurrencia** | Fecha: **27 Mar 2029 — 13:00 ART** | Repo: `como-funciona/0117-concurrency-semaphore`
+> Nivel: **Inicial** | Track: **Paralelismo / Concurrencia** | Repo: `como-funciona/0117-concurrency-semaphore`
 
 ## Aprende construyendo
 

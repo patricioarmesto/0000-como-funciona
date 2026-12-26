@@ -1,7 +1,7 @@
 # ¿Cómo funciona Alertas de Costo?
 
 > Ejercicio 0242 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Costos / FinOps** | Fecha: **19 Aug 2031 — 13:00 ART** | Repo: `como-funciona/0242-finops-alerts`
+> Nivel: **Medio** | Track: **Costos / FinOps** | Repo: `como-funciona/0242-finops-alerts`
 
 ## Aprende construyendo
 

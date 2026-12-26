@@ -1,7 +1,7 @@
 # ¿Cómo funciona Lichess?
 
 > Ejercicio 0279 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Juegos** | Fecha: **04 May 2032 — 13:00 ART** | Repo: `como-funciona/0279-lichess`
+> Nivel: **Avanzado** | Track: **Juegos** | Repo: `como-funciona/0279-lichess`
 
 ## Aprende construyendo
 

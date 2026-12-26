@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cola de Prioridad?
 
 > Ejercicio 0621 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Fecha: **23 Nov 2038 — 13:00 ART** | Repo: `como-funciona/0621-patron-213-cola-de-prioridad`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0621-patron-213-cola-de-prioridad`
 
 ## Aprende construyendo
 

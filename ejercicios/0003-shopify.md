@@ -1,7 +1,7 @@
 # ¿Cómo funciona Shopify?
 
 > Ejercicio 0003 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **E-commerce / Pagos** | Fecha: **19 Jan 2027 — 13:00 ART** | Repo: `como-funciona/0003-shopify`
+> Nivel: **Avanzado** | Track: **E-commerce / Pagos** | Repo: `como-funciona/0003-shopify`
 
 ## Aprende construyendo
 

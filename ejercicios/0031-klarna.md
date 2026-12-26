@@ -1,7 +1,7 @@
 # ¿Cómo funciona Klarna?
 
 > Ejercicio 0031 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Pagos** | Fecha: **03 Aug 2027 — 13:00 ART** | Repo: `como-funciona/0031-klarna`
+> Nivel: **Avanzado** | Track: **Pagos** | Repo: `como-funciona/0031-klarna`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Zipline?
 
 > Ejercicio 0011 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Logística / Drones** | Fecha: **16 Mar 2027 — 13:00 ART** | Repo: `como-funciona/0011-zipline`
+> Nivel: **Avanzado** | Track: **Logística / Drones** | Repo: `como-funciona/0011-zipline`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # Semana de Comunidad
 
 > Ejercicio 0680 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Comunidad** | Track: **Comunidad** | Fecha: **10 Jan 2040 — 13:00 ART** | Repo: `como-funciona/0680-comunidad`
+> Nivel: **Comunidad** | Track: **Comunidad** | Repo: `como-funciona/0680-comunidad`
 
 ## Aprende construyendo
 

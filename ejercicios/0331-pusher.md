@@ -1,7 +1,7 @@
 # ¿Cómo funciona Pusher?
 
 > Ejercicio 0331 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Realtime** | Fecha: **03 May 2033 — 13:00 ART** | Repo: `como-funciona/0331-pusher`
+> Nivel: **Avanzado** | Track: **Realtime** | Repo: `como-funciona/0331-pusher`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Billing Interno?
 
 > Ejercicio 0247 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Costos / FinOps** | Fecha: **23 Sep 2031 — 13:00 ART** | Repo: `como-funciona/0247-finops-billing`
+> Nivel: **Avanzado** | Track: **Costos / FinOps** | Repo: `como-funciona/0247-finops-billing`
 
 ## Aprende construyendo
 

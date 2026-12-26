@@ -1,7 +1,7 @@
 # ¿Cómo funciona Offline First con PWA?
 
 > Ejercicio 0249 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Mobile / Offline / Edge** | Fecha: **07 Oct 2031 — 13:00 ART** | Repo: `como-funciona/0249-offline-first`
+> Nivel: **Inicial** | Track: **Mobile / Offline / Edge** | Repo: `como-funciona/0249-offline-first`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Hootsuite?
 
 > Ejercicio 0154 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Social / Herramientas** | Fecha: **11 Dec 2029 — 13:00 ART** | Repo: `como-funciona/0154-hootsuite`
+> Nivel: **Medio** | Track: **Social / Herramientas** | Repo: `como-funciona/0154-hootsuite`
 
 ## Aprende construyendo
 

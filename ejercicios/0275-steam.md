@@ -1,7 +1,7 @@
 # ¿Cómo funciona Steam?
 
 > Ejercicio 0275 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Juegos** | Fecha: **06 Apr 2032 — 13:00 ART** | Repo: `como-funciona/0275-steam`
+> Nivel: **Avanzado** | Track: **Juegos** | Repo: `como-funciona/0275-steam`
 
 ## Aprende construyendo
 

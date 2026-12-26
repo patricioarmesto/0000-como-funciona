@@ -1,7 +1,7 @@
 # ¿Cómo funciona Kubecost?
 
 > Ejercicio 0246 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Costos / FinOps** | Fecha: **16 Sep 2031 — 13:00 ART** | Repo: `como-funciona/0246-finops-kubecost`
+> Nivel: **Medio** | Track: **Costos / FinOps** | Repo: `como-funciona/0246-finops-kubecost`
 
 ## Aprende construyendo
 

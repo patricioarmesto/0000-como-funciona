@@ -1,7 +1,7 @@
 # ¿Cómo funciona Meilisearch?
 
 > Ejercicio 0309 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Búsqueda** | Fecha: **30 Nov 2032 — 13:00 ART** | Repo: `como-funciona/0309-meilisearch`
+> Nivel: **Inicial** | Track: **Búsqueda** | Repo: `como-funciona/0309-meilisearch`
 
 ## Aprende construyendo
 

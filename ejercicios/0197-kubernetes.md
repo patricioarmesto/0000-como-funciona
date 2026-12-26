@@ -1,7 +1,7 @@
 # ¿Cómo funciona Kubernetes?
 
 > Ejercicio 0197 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Platform / Orquestación** | Fecha: **08 Oct 2030 — 13:00 ART** | Repo: `como-funciona/0197-kubernetes`
+> Nivel: **Inicial** | Track: **Platform / Orquestación** | Repo: `como-funciona/0197-kubernetes`
 
 ## Aprende construyendo
 

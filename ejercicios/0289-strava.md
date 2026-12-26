@@ -1,7 +1,7 @@
 # ¿Cómo funciona Strava?
 
 > Ejercicio 0289 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Fitness** | Fecha: **13 Jul 2032 — 13:00 ART** | Repo: `como-funciona/0289-strava`
+> Nivel: **Inicial** | Track: **Fitness** | Repo: `como-funciona/0289-strava`
 
 ## Aprende construyendo
 

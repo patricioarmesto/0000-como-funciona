@@ -1,7 +1,7 @@
 # ¿Cómo funciona Signal?
 
 > Ejercicio 0129 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Mensajería** | Fecha: **19 Jun 2029 — 13:00 ART** | Repo: `como-funciona/0129-signal`
+> Nivel: **Inicial** | Track: **Mensajería** | Repo: `como-funciona/0129-signal`
 
 ## Aprende construyendo
 

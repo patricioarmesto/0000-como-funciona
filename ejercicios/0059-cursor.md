@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cursor?
 
 > Ejercicio 0059 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **IA / DevTools** | Fecha: **15 Feb 2028 — 13:00 ART** | Repo: `como-funciona/0059-cursor`
+> Nivel: **Avanzado** | Track: **IA / DevTools** | Repo: `como-funciona/0059-cursor`
 
 ## Aprende construyendo
 

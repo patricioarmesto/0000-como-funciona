@@ -1,7 +1,7 @@
 # ¿Cómo funciona CockroachDB?
 
 > Ejercicio 0323 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Bases de Datos** | Fecha: **08 Mar 2033 — 13:00 ART** | Repo: `como-funciona/0323-cockroachdb`
+> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `como-funciona/0323-cockroachdb`
 
 ## Aprende construyendo
 

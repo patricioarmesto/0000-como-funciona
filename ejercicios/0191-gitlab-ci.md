@@ -1,7 +1,7 @@
 # ¿Cómo funciona GitLab CI?
 
 > Ejercicio 0191 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / CI-CD** | Fecha: **27 Aug 2030 — 13:00 ART** | Repo: `como-funciona/0191-gitlab-ci`
+> Nivel: **Avanzado** | Track: **Platform / CI-CD** | Repo: `como-funciona/0191-gitlab-ci`
 
 ## Aprende construyendo
 

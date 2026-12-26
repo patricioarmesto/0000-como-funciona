@@ -1,7 +1,7 @@
 # ¿Cómo funciona Docker Hub?
 
 > Ejercicio 0198 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / Registry** | Fecha: **15 Oct 2030 — 13:00 ART** | Repo: `como-funciona/0198-docker-hub`
+> Nivel: **Medio** | Track: **Platform / Registry** | Repo: `como-funciona/0198-docker-hub`
 
 ## Aprende construyendo
 
