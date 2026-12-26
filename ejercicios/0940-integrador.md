@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **YNAB** (`0937-ynab`)
 - **DocuSign** (`0938-docusign`)
-- **Cache Distribuido** (`0939-patron-452-cache-distribuido`)
+- **Sync por bloques** (`0939-sync-por-bloques`)
 
 ## Por definir
 

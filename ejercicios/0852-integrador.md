@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Presencia en Vivo** (`0849-patron-384-presencia-en-vivo`)
+- **Recuperación de contraseña** (`0849-recuperacion-de-contrasena`)
 - **Brex** (`0850-brex`)
 - **Temporal** (`0851-temporal`)
 

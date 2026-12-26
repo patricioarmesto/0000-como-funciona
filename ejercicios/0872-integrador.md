@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Traducción Automática** (`0869-patron-399-traducción-automática`)
+- **Días hábiles** (`0869-dias-habiles`)
 - **Opsgenie** (`0870-opsgenie`)
 - **League of Legends** (`0871-league-of-legends`)
 

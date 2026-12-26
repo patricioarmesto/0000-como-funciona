@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Traducción Automática** (`0589-patron-189-traducción-automática`)
+- **AccuWeather** (`0589-accuweather`)
 - **Indeed** (`0590-indeed`)
 - **BigQuery** (`0591-bigquery`)
 

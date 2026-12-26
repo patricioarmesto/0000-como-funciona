@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Leaderboard Global** (`1005-patron-501-leaderboard-global`)
+- **Issuu** (`1005-issuu`)
 - **DuckDB** (`1006-duckdb`)
 - **Bluesky** (`1007-bluesky`)
 

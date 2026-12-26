@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Pricing Dinámico** (`0957-patron-465-pricing-dinámico`)
-- **Inventario Predictivo** (`0958-patron-466-inventario-predictivo`)
+- **Rover** (`0957-rover`)
+- **Philips Hue** (`0958-philips-hue`)
 - **Google Spanner** (`0959-spanner`)
 
 ## Por definir

@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Detección de Anomalías** (`0713-patron-282-detección-de-anomalías`)
-- **Predicción de Churn** (`0714-patron-283-predicción-de-churn`)
+- **Pocket** (`0713-pocket`)
+- **HelloFresh** (`0714-hellofresh`)
 - **Apple Pay** (`0715-apple-pay`)
 
 ## Por definir

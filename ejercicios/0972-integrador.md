@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Presencia en Vivo** (`0969-patron-474-presencia-en-vivo`)
+- **ClassDojo** (`0969-classdojo`)
 - **Customer.io** (`0970-customer-io`)
-- **Digest Diario** (`0971-patron-476-digest-diario`)
+- **CRDT de conjuntos** (`0971-crdt-de-conjuntos`)
 
 ## Por definir
 

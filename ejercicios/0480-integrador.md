@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Pricing Dinámico** (`0477-patron-105-pricing-dinámico`)
+- **Behance** (`0477-behance`)
 - **Buildkite** (`0478-buildkite`)
-- **Optimización de Rutas** (`0479-patron-107-optimización-de-rutas`)
+- **Partición caliente** (`0479-particion-caliente`)
 
 ## Por definir
 

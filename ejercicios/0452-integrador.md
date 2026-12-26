@@ -6,7 +6,7 @@
 Une en un solo producto los tres ejercicios del ciclo:
 
 - **Traefik** (`0449-traefik`)
-- **Notificaciones Inteligentes** (`0450-patron-085-notificaciones-inteligentes`)
+- **Excalidraw** (`0450-excalidraw`)
 - **eToro** (`0451-etoro`)
 
 ## Por definir

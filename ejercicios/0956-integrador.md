@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **Afterpay** (`0953-afterpay`)
 - **Kong** (`0954-kong`)
-- **Scoring de Leads** (`0955-patron-464-scoring-de-leads`)
+- **Quadtree** (`0955-quadtree`)
 
 ## Por definir
 

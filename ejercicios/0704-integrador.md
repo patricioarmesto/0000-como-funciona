@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Cola de Prioridad** (`0701-patron-273-cola-de-prioridad`)
+- **Petfinder** (`0701-petfinder`)
 - **Fly.io** (`0702-fly-io`)
-- **Feed Personalizado** (`0703-patron-275-feed-personalizado`)
+- **Bulkhead** (`0703-bulkhead`)
 
 ## Por definir
 

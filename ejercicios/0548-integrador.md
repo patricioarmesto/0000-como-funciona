@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Recomendaciones Colaborativas** (`0545-patron-156-recomendaciones-colaborativas`)
+- **Cajero automático** (`0545-cajero-automatico`)
 - **Loom** (`0546-loom`)
-- **Moderación de Contenido** (`0547-patron-158-moderación-de-contenido`)
+- **CoreDNS** (`0547-coredns`)
 
 ## Por definir
 

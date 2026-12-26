@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Detección de Anomalías** (`0473-patron-102-detección-de-anomalías`)
-- **Predicción de Churn** (`0474-patron-103-predicción-de-churn`)
+- **Medisafe** (`0473-medisafe`)
+- **Otter.ai** (`0474-otter-ai`)
 - **Replit** (`0475-replit`)
 
 ## Por definir

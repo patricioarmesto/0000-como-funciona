@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Pricing Dinámico** (`0917-patron-435-pricing-dinámico`)
-- **Inventario Predictivo** (`0918-patron-436-inventario-predictivo`)
+- **Slido** (`0917-slido`)
+- **Strangler fig** (`0918-strangler-fig`)
 - **Mux** (`0919-mux`)
 
 ## Por definir

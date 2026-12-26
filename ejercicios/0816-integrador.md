@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Resumen Semanal** (`0813-patron-357-resumen-semanal`)
+- **ParkMobile** (`0813-parkmobile`)
 - **Lime** (`0814-lime`)
-- **Monitoreo de Uptime** (`0815-patron-359-monitoreo-de-uptime`)
+- **Motor de reglas** (`0815-motor-de-reglas`)
 
 ## Por definir
 

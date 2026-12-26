@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Recomendaciones Colaborativas** (`0505-patron-126-recomendaciones-colaborativas`)
+- **Tumblr** (`0505-tumblr`)
 - **Fastly** (`0506-fastly`)
 - **WeChat** (`0507-wechat`)
 

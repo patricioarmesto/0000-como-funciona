@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Leaderboard Global** (`0405-patron-051-leaderboard-global`)
+- **Meetup** (`0405-meetup`)
 - **PagerDuty** (`0406-pagerduty`)
-- **Sesiones en Vivo** (`0407-patron-053-sesiones-en-vivo`)
+- **Saga coreografiada** (`0407-saga-coreografiada`)
 
 ## Por definir
 

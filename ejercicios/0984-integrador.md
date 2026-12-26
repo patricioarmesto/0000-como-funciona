@@ -6,7 +6,7 @@
 Une en un solo producto los tres ejercicios del ciclo:
 
 - **Fiverr** (`0981-fiverr`)
-- **Búsqueda con Filtros** (`0982-patron-484-búsqueda-con-filtros`)
+- **Tráfico en sombra** (`0982-trafico-en-sombra`)
 - **Hopper** (`0983-hopper`)
 
 ## Por definir

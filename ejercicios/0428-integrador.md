@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Recomendaciones Colaborativas** (`0425-patron-066-recomendaciones-colaborativas`)
+- **Vinted** (`0425-vinted`)
 - **Doctolib** (`0426-doctolib`)
 - **Snowflake** (`0427-snowflake`)
 

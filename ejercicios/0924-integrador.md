@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **Metabase** (`0921-metabase`)
 - **BeReal** (`0922-bereal`)
-- **Subastas en Tiempo Real** (`0923-patron-440-subastas-en-tiempo-real`)
+- **MapReduce** (`0923-mapreduce`)
 
 ## Por definir
 

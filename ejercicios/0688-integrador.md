@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Leaderboard Global** (`0685-patron-261-leaderboard-global`)
+- **SUBE** (`0685-sube`)
 - **Upwork** (`0686-upwork`)
 - **Braze** (`0687-braze`)
 

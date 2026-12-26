@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **IMDb** (`0421-imdb`)
 - **Plaid** (`0422-plaid`)
-- **Feed Personalizado** (`0423-patron-065-feed-personalizado`)
+- **Visa** (`0423-visa`)
 
 ## Por definir
 

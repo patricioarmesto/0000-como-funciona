@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **Pingdom** (`0781-pingdom`)
 - **VirusTotal** (`0782-virustotal`)
-- **Feed Personalizado** (`0783-patron-335-feed-personalizado`)
+- **Gossip** (`0783-gossip`)
 
 ## Por definir
 

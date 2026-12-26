@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Pricing Dinámico** (`0877-patron-405-pricing-dinámico`)
-- **Inventario Predictivo** (`0878-patron-406-inventario-predictivo`)
+- **regex101** (`0877-regex101`)
+- **Contentful** (`0878-contentful`)
 - **FoundationDB** (`0879-foundationdb`)
 
 ## Por definir

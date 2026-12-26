@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Recomendaciones Colaborativas** (`0825-patron-366-recomendaciones-colaborativas`)
+- **Anki** (`0825-anki`)
 - **Confluence** (`0826-confluence`)
 - **Google Photos** (`0827-google-photos`)
 

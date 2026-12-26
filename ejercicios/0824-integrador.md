@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **Pipedrive** (`0821-pipedrive`)
 - **Ualá** (`0822-uala`)
-- **Feed Personalizado** (`0823-patron-365-feed-personalizado`)
+- **Amazon Aurora** (`0823-amazon-aurora`)
 
 ## Por definir
 

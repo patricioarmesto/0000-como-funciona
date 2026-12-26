@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Asignación de Drivers** (`0841-patron-378-asignación-de-drivers`)
+- **Last.fm** (`0841-last-fm`)
 - **Google Nest** (`0842-google-nest`)
 - **OpenSea** (`0843-opensea`)
 

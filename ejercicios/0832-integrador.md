@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Traducción Automática** (`0829-patron-369-traducción-automática`)
+- **TaskRabbit** (`0829-taskrabbit`)
 - **Kindle** (`0830-kindle`)
-- **Clasificación de Texto** (`0831-patron-371-clasificación-de-texto`)
+- **Request hedging** (`0831-request-hedging`)
 
 ## Por definir
 

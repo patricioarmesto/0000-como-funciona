@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Health Check Distribuido** (`0897-patron-420-health-check-distribuido`)
+- **Cronitor** (`0897-cronitor`)
 - **Grammarly** (`0898-grammarly`)
-- **Cache Distribuido** (`0899-patron-422-cache-distribuido`)
+- **Open Policy Agent** (`0899-open-policy-agent`)
 
 ## Por definir
 

@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Resumen Semanal** (`0933-patron-447-resumen-semanal`)
+- **Couchsurfing** (`0933-couchsurfing`)
 - **Duo Security** (`0934-duo`)
 - **AWS Lambda** (`0935-aws-lambda`)
 

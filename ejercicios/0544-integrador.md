@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Cola de Prioridad** (`0541-patron-153-cola-de-prioridad`)
+- **Mindbody** (`0541-mindbody`)
 - **Naranja X** (`0542-naranja-x`)
 - **CrowdStrike** (`0543-crowdstrike`)
 

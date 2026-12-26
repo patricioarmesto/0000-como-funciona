@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **Codecov** (`0649-codecov`)
 - **Neo4j** (`0650-neo4j`)
-- **Digest Diario** (`0651-patron-236-digest-diario`)
+- **Git por dentro** (`0651-git-por-dentro`)
 
 ## Por definir
 

@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Presencia en Vivo** (`0489-patron-114-presencia-en-vivo`)
-- **Notificaciones Inteligentes** (`0490-patron-115-notificaciones-inteligentes`)
+- **Tiendanube** (`0489-tiendanube`)
+- **Single flight** (`0490-single-flight`)
 - **Google Pay** (`0491-google-pay`)
 
 ## Por definir

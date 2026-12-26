@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Pricing Dinámico** (`0797-patron-345-pricing-dinámico`)
+- **Toast** (`0797-toast`)
 - **Instacart** (`0798-instacart`)
-- **Optimización de Rutas** (`0799-patron-347-optimización-de-rutas`)
+- **Ceph** (`0799-ceph`)
 
 ## Por definir
 

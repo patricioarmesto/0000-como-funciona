@@ -6,7 +6,7 @@
 Une en un solo producto los tres ejercicios del ciclo:
 
 - **Apache Superset** (`0753-superset`)
-- **Predicción de Churn** (`0754-patron-313-predicción-de-churn`)
+- **Apollo GraphQL** (`0754-apollo-graphql`)
 - **Okta** (`0755-okta`)
 
 ## Por definir

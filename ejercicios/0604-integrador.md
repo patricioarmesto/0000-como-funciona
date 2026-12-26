@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Asignación de Drivers** (`0601-patron-198-asignación-de-drivers`)
+- **Fitbit** (`0601-fitbit`)
 - **Substack** (`0602-substack`)
-- **Subastas en Tiempo Real** (`0603-patron-200-subastas-en-tiempo-real`)
+- **Arquitectura por celdas** (`0603-arquitectura-por-celdas`)
 
 ## Por definir
 

@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Asignación de Drivers** (`0441-patron-078-asignación-de-drivers`)
+- **Moodle** (`0441-moodle`)
 - **Grafana Loki** (`0442-loki`)
 - **Minecraft** (`0443-minecraft`)
 

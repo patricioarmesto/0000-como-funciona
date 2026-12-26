@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Leaderboard Global** (`0485-patron-111-leaderboard-global`)
+- **Preferencias de aviso** (`0485-preferencias-de-aviso`)
 - **PyPI** (`0486-pypi`)
-- **Sesiones en Vivo** (`0487-patron-113-sesiones-en-vivo`)
+- **Nasdaq** (`0487-nasdaq`)
 
 ## Por definir
 

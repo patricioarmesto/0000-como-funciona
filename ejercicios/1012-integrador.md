@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **Have I Been Pwned** (`1009-have-i-been-pwned`)
 - **DigitalOcean** (`1010-digitalocean`)
-- **Digest Diario** (`1011-patron-506-digest-diario`)
+- **SWIFT** (`1011-swift`)
 
 ## Por definir
 

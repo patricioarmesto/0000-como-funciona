@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Traducción Automática** (`0669-patron-249-traducción-automática`)
+- **Booksy** (`0669-booksy`)
 - **Tableau** (`0670-tableau`)
 - **Interactive Brokers** (`0671-interactive-brokers`)
 

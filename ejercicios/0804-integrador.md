@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Asignación de Drivers** (`0801-patron-348-asignación-de-drivers`)
+- **Casilleros de entrega** (`0801-casilleros-de-entrega`)
 - **Klaviyo** (`0802-klaviyo`)
 - **Cassandra** (`0803-cassandra`)
 

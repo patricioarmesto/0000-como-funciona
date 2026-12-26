@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Asignación de Drivers** (`0401-patron-048-asignación-de-drivers`)
+- **Turnos por número** (`0401-turnos-por-numero`)
 - **Kahoot** (`0402-kahoot`)
 - **GitHub** (`0403-github`)
 

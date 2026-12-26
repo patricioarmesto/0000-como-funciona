@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Leaderboard Global** (`0805-patron-351-leaderboard-global`)
+- **Nextdoor** (`0805-nextdoor`)
 - **Firestore** (`0806-firestore`)
-- **Sesiones en Vivo** (`0807-patron-353-sesiones-en-vivo`)
+- **Hinted handoff** (`0807-hinted-handoff`)
 
 ## Por definir
 

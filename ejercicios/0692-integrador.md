@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Presencia en Vivo** (`0689-patron-264-presencia-en-vivo`)
+- **Buzón anónimo** (`0689-buzon-anonimo`)
 - **Vimeo** (`0690-vimeo`)
-- **Digest Diario** (`0691-patron-266-digest-diario`)
+- **Guardas para LLM** (`0691-guardas-para-llm`)
 
 ## Por definir
 

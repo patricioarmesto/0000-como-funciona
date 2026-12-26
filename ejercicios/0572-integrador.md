@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Presencia en Vivo** (`0569-patron-174-presencia-en-vivo`)
+- **Google Classroom** (`0569-google-classroom`)
 - **Apple Music** (`0570-apple-music`)
-- **Digest Diario** (`0571-patron-176-digest-diario`)
+- **Yjs** (`0571-yjs`)
 
 ## Por definir
 

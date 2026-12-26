@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Asignación de Drivers** (`0641-patron-228-asignación-de-drivers`)
+- **Carrito de compras** (`0641-carrito-de-compras`)
 - **DeepL** (`0642-deepl`)
-- **Subastas en Tiempo Real** (`0643-patron-230-subastas-en-tiempo-real`)
+- **Load shedding** (`0643-load-shedding`)
 
 ## Por definir
 

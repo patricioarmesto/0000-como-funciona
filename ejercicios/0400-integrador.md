@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Pricing Dinámico** (`0397-patron-045-pricing-dinámico`)
+- **WeTransfer** (`0397-wetransfer`)
 - **Mailchimp** (`0398-mailchimp`)
-- **Optimización de Rutas** (`0399-patron-047-optimización-de-rutas`)
+- **Apache Flink** (`0399-apache-flink`)
 
 ## Por definir
 

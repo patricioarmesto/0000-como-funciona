@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Cola de Prioridad** (`1021-patron-513-cola-de-prioridad`)
+- **RequestBin** (`1021-requestbin`)
 - **Flickr** (`1022-flickr`)
-- **Feed Personalizado** (`1023-patron-515-feed-personalizado`)
+- **Búsqueda cifrada** (`1023-busqueda-cifrada`)
 
 ## Por definir
 

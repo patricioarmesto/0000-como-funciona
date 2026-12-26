@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Pricing Dinámico** (`0677-patron-255-pricing-dinámico`)
-- **Inventario Predictivo** (`0678-patron-256-inventario-predictivo`)
+- **Change.org** (`0677-change-org`)
+- **Reservoir sampling** (`0678-reservoir-sampling`)
 - **Hugging Face** (`0679-hugging-face`)
 
 ## Por definir

@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Resumen Semanal** (`0573-patron-177-resumen-semanal`)
-- **Alertas Inteligentes** (`0574-patron-178-alertas-inteligentes`)
+- **AfterShip** (`0573-aftership`)
+- **Celery** (`0574-celery`)
 - **CodeSandbox** (`0575-codesandbox`)
 
 ## Por definir

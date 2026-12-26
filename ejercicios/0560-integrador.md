@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Pricing Dinámico** (`0557-patron-165-pricing-dinámico`)
-- **Inventario Predictivo** (`0558-patron-166-inventario-predictivo`)
+- **Moovit** (`0557-moovit`)
+- **Cola con demora** (`0558-cola-con-demora`)
 - **Uniswap** (`0559-uniswap`)
 
 ## Por definir

@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Recomendaciones Colaborativas** (`0385-patron-036-recomendaciones-colaborativas`)
+- **Disqus** (`0385-disqus`)
 - **Wikipedia** (`0386-wikipedia`)
 - **Zapier** (`0387-zapier`)
 

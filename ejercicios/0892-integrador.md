@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Presencia en Vivo** (`0889-patron-414-presencia-en-vivo`)
+- **Wix** (`0889-wix`)
 - **Optimizely** (`0890-optimizely`)
-- **Digest Diario** (`0891-patron-416-digest-diario`)
+- **Cache stampede** (`0891-cache-stampede`)
 
 ## Por definir
 

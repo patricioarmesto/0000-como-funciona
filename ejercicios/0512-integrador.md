@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **Giphy** (`0509-giphy`)
 - **Weights & Biases** (`0510-weights-biases`)
-- **Clasificación de Texto** (`0511-patron-131-clasificación-de-texto`)
+- **Ray** (`0511-ray`)
 
 ## Por definir
 

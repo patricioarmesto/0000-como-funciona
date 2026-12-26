@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **Ansible** (`0593-ansible`)
 - **Cloudinary** (`0594-cloudinary`)
-- **Scoring de Leads** (`0595-patron-194-scoring-de-leads`)
+- **Reloj lógico híbrido** (`0595-reloj-logico-hibrido`)
 
 ## Por definir
 

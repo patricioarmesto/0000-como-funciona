@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Recomendaciones Colaborativas** (`0985-patron-486-recomendaciones-colaborativas`)
+- **Cookpad** (`0985-cookpad`)
 - **ClickUp** (`0986-clickup`)
-- **Moderación de Contenido** (`0987-patron-488-moderación-de-contenido`)
+- **Apache Spark** (`0987-apache-spark`)
 
 ## Por definir
 

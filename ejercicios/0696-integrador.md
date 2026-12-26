@@ -6,7 +6,7 @@
 Une en un solo producto los tres ejercicios del ciclo:
 
 - **OLX** (`0693-olx`)
-- **Alertas Inteligentes** (`0694-patron-268-alertas-inteligentes`)
+- **Varnish** (`0694-varnish`)
 - **Fauna** (`0695-fauna`)
 
 ## Por definir

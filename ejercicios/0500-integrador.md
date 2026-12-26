@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Health Check Distribuido** (`0497-patron-120-health-check-distribuido`)
+- **Swagger UI** (`0497-swagger-ui`)
 - **Plex** (`0498-plex`)
 - **Coda** (`0499-coda`)
 

@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **Splitwise** (`0381-splitwise`)
 - **Tinder** (`0382-tinder`)
-- **Feed Personalizado** (`0383-patron-035-feed-personalizado`)
+- **CRDT de texto** (`0383-crdt-de-texto`)
 
 ## Por definir
 

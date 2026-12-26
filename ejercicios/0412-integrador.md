@@ -6,7 +6,7 @@
 Une en un solo producto los tres ejercicios del ciclo:
 
 - **WordPress** (`0409-wordpress`)
-- **Notificaciones Inteligentes** (`0410-patron-055-notificaciones-inteligentes`)
+- **IFTTT** (`0410-ifttt`)
 - **Robinhood** (`0411-robinhood`)
 
 ## Por definir

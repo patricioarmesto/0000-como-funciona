@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **Medium** (`0865-medium`)
 - **IKEA** (`0866-ikea`)
-- **Moderación de Contenido** (`0867-patron-398-moderación-de-contenido`)
+- **Merkle trees** (`0867-merkle-trees`)
 
 ## Por definir
 

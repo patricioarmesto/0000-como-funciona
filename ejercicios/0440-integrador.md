@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **Eventbrite** (`0437-eventbrite`)
 - **dbt** (`0438-dbt`)
-- **Optimización de Rutas** (`0439-patron-077-optimización-de-rutas`)
+- **Privacidad diferencial** (`0439-privacidad-diferencial`)
 
 ## Por definir
 

@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Presencia en Vivo** (`0529-patron-144-presencia-en-vivo`)
-- **Notificaciones Inteligentes** (`0530-patron-145-notificaciones-inteligentes`)
+- **Caja chica** (`0529-caja-chica`)
+- **Descript** (`0530-descript`)
 - **Nomad** (`0531-nomad`)
 
 ## Por definir

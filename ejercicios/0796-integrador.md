@@ -6,7 +6,7 @@
 Une en un solo producto los tres ejercicios del ciclo:
 
 - **CodePen** (`0793-codepen`)
-- **Predicción de Churn** (`0794-patron-343-predicción-de-churn`)
+- **Bloom filter** (`0794-bloom-filter`)
 - **Spinnaker** (`0795-spinnaker`)
 
 ## Por definir

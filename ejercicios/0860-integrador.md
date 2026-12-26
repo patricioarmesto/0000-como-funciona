@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Health Check Distribuido** (`0857-patron-390-health-check-distribuido`)
-- **Rate Limiter Avanzado** (`0858-patron-391-rate-limiter-avanzado`)
+- **Vivino** (`0857-vivino`)
+- **Migración sin corte** (`0858-migracion-sin-corte`)
 - **Envoy** (`0859-envoy`)
 
 ## Por definir

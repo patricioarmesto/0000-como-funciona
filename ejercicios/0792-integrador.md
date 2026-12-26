@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Traducción Automática** (`0789-patron-339-traducción-automática`)
+- **Mentimeter** (`0789-mentimeter`)
 - **Fivetran** (`0790-fivetran`)
-- **Clasificación de Texto** (`0791-patron-341-clasificación-de-texto`)
+- **Backfill en vivo** (`0791-backfill-en-vivo`)
 
 ## Por definir
 

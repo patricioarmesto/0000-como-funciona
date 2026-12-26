@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Presencia en Vivo** (`0729-patron-294-presencia-en-vivo`)
+- **TV Time** (`0729-tv-time`)
 - **KAYAK** (`0730-kayak`)
 - **Apache Druid** (`0731-druid`)
 

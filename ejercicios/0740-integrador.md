@@ -6,7 +6,7 @@
 Une en un solo producto los tres ejercicios del ciclo:
 
 - **Letterboxd** (`0737-letterboxd`)
-- **Rate Limiter Avanzado** (`0738-patron-301-rate-limiter-avanzado`)
+- **HyperLogLog** (`0738-hyperloglog`)
 - **Workday** (`0739-workday`)
 
 ## Por definir

@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Health Check Distribuido** (`0457-patron-090-health-check-distribuido`)
+- **Raindrop.io** (`0457-raindrop-io`)
 - **CouchDB** (`0458-couchdb`)
 - **Flexport** (`0459-flexport`)
 

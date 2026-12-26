@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Pricing Dinámico** (`0997-patron-495-pricing-dinámico`)
-- **Inventario Predictivo** (`0998-patron-496-inventario-predictivo`)
+- **Paginación con cursor** (`0997-paginacion-con-cursor`)
+- **n8n** (`0998-n8n`)
 - **Bazel** (`0999-bazel`)
 
 ## Por definir

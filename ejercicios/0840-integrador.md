@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **Product Hunt** (`0837-product-hunt`)
 - **LINE** (`0838-line`)
-- **Optimización de Rutas** (`0839-patron-377-optimización-de-rutas`)
+- **BitTorrent** (`0839-bittorrent`)
 
 ## Por definir
 
