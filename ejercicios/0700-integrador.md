@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Health Check Distribuido** (`0697-patron-270-health-check-distribuido`)
+- **Quizlet** (`0697-quizlet`)
 - **Kickstarter** (`0698-kickstarter`)
-- **Cache Distribuido** (`0699-patron-272-cache-distribuido`)
+- **Litestream** (`0699-litestream`)
 
 ## Por definir
 

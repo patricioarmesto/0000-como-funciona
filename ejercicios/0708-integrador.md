@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Recomendaciones Colaborativas** (`0705-patron-276-recomendaciones-colaborativas`)
+- **Historial de cambios** (`0705-historial-de-cambios`)
 - **reCAPTCHA** (`0706-recaptcha`)
 - **Overleaf** (`0707-overleaf`)
 

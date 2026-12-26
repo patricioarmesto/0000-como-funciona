@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Pricing Dinámico** (`0597-patron-195-pricing-dinámico`)
-- **Inventario Predictivo** (`0598-patron-196-inventario-predictivo`)
+- **Invitaciones con enlace** (`0597-invitaciones-con-enlace`)
+- **Google News** (`0598-google-news`)
 - **Runway** (`0599-runway`)
 
 ## Por definir

@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Pricing Dinámico** (`0717-patron-285-pricing-dinámico`)
+- **XE** (`0717-xe`)
 - **HAProxy** (`0718-haproxy`)
-- **Optimización de Rutas** (`0719-patron-287-optimización-de-rutas`)
+- **Consistent hashing** (`0719-consistent-hashing`)
 
 ## Por definir
 

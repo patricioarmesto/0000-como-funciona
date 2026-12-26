@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Recomendaciones Colaborativas** (`0745-patron-306-recomendaciones-colaborativas`)
+- **Forest** (`0745-forest`)
 - **Turborepo** (`0746-turborepo`)
 - **Akamai** (`0747-akamai`)
 

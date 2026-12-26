@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Health Check Distribuido** (`0657-patron-240-health-check-distribuido`)
+- **Stock de depósito** (`0657-stock-de-deposito`)
 - **Affirm** (`0658-affirm`)
-- **Cache Distribuido** (`0659-patron-242-cache-distribuido`)
+- **Vector clocks** (`0659-vector-clocks`)
 
 ## Por definir
 

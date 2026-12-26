@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **Greenhouse** (`0853-greenhouse`)
 - **Amazon Route 53** (`0854-route-53`)
-- **Monitoreo de Uptime** (`0855-patron-389-monitoreo-de-uptime`)
+- **Join de streams** (`0855-join-de-streams`)
 
 ## Por definir
 

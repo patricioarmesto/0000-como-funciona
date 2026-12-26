@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Asignación de Drivers** (`0561-patron-168-asignación-de-drivers`)
+- **Amigo invisible** (`0561-amigo-invisible`)
 - **Dependabot** (`0562-dependabot`)
-- **Subastas en Tiempo Real** (`0563-patron-170-subastas-en-tiempo-real`)
+- **Feature store** (`0563-feature-store`)
 
 ## Por definir
 

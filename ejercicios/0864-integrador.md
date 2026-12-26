@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Cola de Prioridad** (`0861-patron-393-cola-de-prioridad`)
+- **Geocaching** (`0861-geocaching`)
 - **Bitwarden** (`0862-bitwarden`)
-- **Feed Personalizado** (`0863-patron-395-feed-personalizado`)
+- **HDFS** (`0863-hdfs`)
 
 ## Por definir
 

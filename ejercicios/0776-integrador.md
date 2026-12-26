@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Resumen Semanal** (`0773-patron-327-resumen-semanal`)
+- **Google Keep** (`0773-google-keep`)
 - **Amazon ECS** (`0774-aws-ecs`)
-- **Monitoreo de Uptime** (`0775-patron-329-monitoreo-de-uptime`)
+- **IPFS** (`0775-ipfs`)
 
 ## Por definir
 

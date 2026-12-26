@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **Authy** (`0609-authy`)
 - **Etherscan** (`0610-etherscan`)
-- **Digest Diario** (`0611-patron-206-digest-diario`)
+- **Tailscale** (`0611-tailscale`)
 
 ## Por definir
 

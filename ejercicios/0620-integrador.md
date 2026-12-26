@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Health Check Distribuido** (`0617-patron-210-health-check-distribuido`)
+- **FreshBooks** (`0617-freshbooks`)
 - **Zara** (`0618-zara`)
-- **Cache Distribuido** (`0619-patron-212-cache-distribuido`)
+- **WAL y recuperación** (`0619-wal-y-recuperacion`)
 
 ## Por definir
 

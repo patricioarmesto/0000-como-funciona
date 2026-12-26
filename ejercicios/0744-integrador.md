@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Cola de Prioridad** (`0741-patron-303-cola-de-prioridad`)
+- **Autocompletado** (`0741-autocompletado`)
 - **TimescaleDB** (`0742-timescaledb`)
-- **Feed Personalizado** (`0743-patron-305-feed-personalizado`)
+- **MVCC** (`0743-mvcc`)
 
 ## Por definir
 

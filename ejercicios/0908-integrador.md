@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Recomendaciones Colaborativas** (`0905-patron-426-recomendaciones-colaborativas`)
+- **Gravatar** (`0905-gravatar`)
 - **Tripadvisor** (`0906-tripadvisor`)
-- **Moderación de Contenido** (`0907-patron-428-moderación-de-contenido`)
+- **Raft desde cero** (`0907-raft-desde-cero`)
 
 ## Por definir
 

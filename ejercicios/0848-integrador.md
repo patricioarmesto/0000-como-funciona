@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Leaderboard Global** (`0845-patron-381-leaderboard-global`)
+- **Google Alerts** (`0845-google-alerts`)
 - **Pulumi** (`0846-pulumi`)
-- **Sesiones en Vivo** (`0847-patron-383-sesiones-en-vivo`)
+- **Paxos** (`0847-paxos`)
 
 ## Por definir
 

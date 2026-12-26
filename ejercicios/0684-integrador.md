@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **Prefect** (`0681-prefect`)
 - **N26** (`0682-n26`)
-- **Subastas en Tiempo Real** (`0683-patron-260-subastas-en-tiempo-real`)
+- **Write skew** (`0683-write-skew`)
 
 ## Por definir
 

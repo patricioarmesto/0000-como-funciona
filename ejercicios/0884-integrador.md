@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **MLflow** (`0881-mlflow`)
 - **LeetCode** (`0882-leetcode`)
-- **Subastas en Tiempo Real** (`0883-patron-410-subastas-en-tiempo-real`)
+- **Google Borg** (`0883-google-borg`)
 
 ## Por definir
 

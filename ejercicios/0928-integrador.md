@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Leaderboard Global** (`0925-patron-441-leaderboard-global`)
+- **Privnote** (`0925-privnote`)
 - **Glassdoor** (`0926-glassdoor`)
 - **Amazon Redshift** (`0927-redshift`)
 

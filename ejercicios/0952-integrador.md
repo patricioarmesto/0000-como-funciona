@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Traducción Automática** (`0949-patron-459-traducción-automática`)
+- **Too Good To Go** (`0949-too-good-to-go`)
 - **Dagster** (`0950-dagster`)
 - **FullStory** (`0951-fullstory`)
 

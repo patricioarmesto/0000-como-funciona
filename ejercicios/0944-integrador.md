@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Cola de Prioridad** (`0941-patron-453-cola-de-prioridad`)
-- **Búsqueda con Filtros** (`0942-patron-454-búsqueda-con-filtros`)
+- **Fandango** (`0941-fandango`)
+- **Retool** (`0942-retool`)
 - **SHEIN** (`0943-shein`)
 
 ## Por definir

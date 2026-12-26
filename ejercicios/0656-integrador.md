@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Resumen Semanal** (`0653-patron-237-resumen-semanal`)
-- **Alertas Inteligentes** (`0654-patron-238-alertas-inteligentes`)
+- **Canny** (`0653-canny`)
+- **StubHub** (`0654-stubhub`)
 - **Databricks** (`0655-databricks`)
 
 ## Por definir

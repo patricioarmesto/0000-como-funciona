@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Detección de Anomalías** (`0833-patron-372-detección-de-anomalías`)
-- **Predicción de Churn** (`0834-patron-373-predicción-de-churn`)
+- **Papelera y restauración** (`0833-papelera-y-restauracion`)
+- **Alexa** (`0834-alexa`)
 - **Debezium** (`0835-debezium`)
 
 ## Por definir

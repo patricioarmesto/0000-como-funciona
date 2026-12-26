@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Detección de Anomalías** (`0873-patron-402-detección-de-anomalías`)
+- **Toggl** (`0873-toggl`)
 - **Xero** (`0874-xero`)
-- **Scoring de Leads** (`0875-patron-404-scoring-de-leads`)
+- **Optimizador de consultas** (`0875-optimizador-de-consultas`)
 
 ## Por definir
 

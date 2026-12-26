@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Presencia en Vivo** (`0769-patron-324-presencia-en-vivo`)
+- **Shields.io** (`0769-shields-io`)
 - **Quora** (`0770-quora`)
 - **Replicate** (`0771-replicate`)
 

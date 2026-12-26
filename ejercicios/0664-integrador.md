@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Cola de Prioridad** (`0661-patron-243-cola-de-prioridad`)
+- **Buy Me a Coffee** (`0661-buy-me-a-coffee`)
 - **monday.com** (`0662-monday`)
 - **Gusto** (`0663-gusto`)
 

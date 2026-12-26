@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Cola de Prioridad** (`0461-patron-093-cola-de-prioridad`)
+- **ESPN** (`0461-espn`)
 - **Recurly** (`0462-recurly`)
-- **Feed Personalizado** (`0463-patron-095-feed-personalizado`)
+- **Mini SQLite** (`0463-mini-sqlite`)
 
 ## Por definir
 

@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Leaderboard Global** (`0885-patron-411-leaderboard-global`)
+- **Menú con QR** (`0885-menu-con-qr`)
 - **Tesla Supercharger** (`0886-tesla-supercharger`)
 - **Skype** (`0887-skype`)
 

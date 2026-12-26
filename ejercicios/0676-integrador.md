@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Detección de Anomalías** (`0673-patron-252-detección-de-anomalías`)
+- **Máquina expendedora** (`0673-maquina-expendedora`)
 - **Gitea** (`0674-gitea`)
-- **Scoring de Leads** (`0675-patron-254-scoring-de-leads`)
+- **Firecracker** (`0675-firecracker`)
 
 ## Por definir
 

@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Detección de Anomalías** (`0553-patron-162-detección-de-anomalías`)
+- **Craigslist** (`0553-craigslist`)
 - **Among Us** (`0554-among-us`)
-- **Scoring de Leads** (`0555-patron-164-scoring-de-leads`)
+- **B-tree en disco** (`0555-b-tree-en-disco`)
 
 ## Por definir
 

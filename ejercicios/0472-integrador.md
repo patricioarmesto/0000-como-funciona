@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Traducción Automática** (`0469-patron-099-traducción-automática`)
+- **Roles y permisos** (`0469-roles-y-permisos`)
 - **Superhuman** (`0470-superhuman`)
-- **Clasificación de Texto** (`0471-patron-101-clasificación-de-texto`)
+- **Saga orquestada** (`0471-saga-orquestada`)
 
 ## Por definir
 

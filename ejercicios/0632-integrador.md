@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Traducción Automática** (`0629-patron-219-traducción-automática`)
+- **Subasta silenciosa** (`0629-subasta-silenciosa`)
 - **HackerRank** (`0630-hackerrank`)
 - **Statsig** (`0631-statsig`)
 

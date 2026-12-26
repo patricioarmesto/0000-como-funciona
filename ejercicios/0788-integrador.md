@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Recomendaciones Colaborativas** (`0785-patron-336-recomendaciones-colaborativas`)
+- **Lista de casamiento** (`0785-lista-de-casamiento`)
 - **Zendesk** (`0786-zendesk`)
 - **ZooKeeper** (`0787-zookeeper`)
 

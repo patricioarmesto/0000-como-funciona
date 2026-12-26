@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Traducción Automática** (`0429-patron-069-traducción-automática`)
+- **Turo** (`0429-turo`)
 - **Intercom** (`0430-intercom`)
-- **Clasificación de Texto** (`0431-patron-071-clasificación-de-texto`)
+- **T-digest** (`0431-t-digest`)
 
 ## Por definir
 

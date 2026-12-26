@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Asignación de Drivers** (`0761-patron-318-asignación-de-drivers`)
+- **Squarespace** (`0761-squarespace`)
 - **99designs** (`0762-99designs`)
 - **Kraken** (`0763-kraken`)
 

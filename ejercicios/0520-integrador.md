@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Pricing Dinámico** (`0517-patron-135-pricing-dinámico`)
+- **When2meet** (`0517-when2meet`)
 - **NGINX** (`0518-nginx`)
-- **Optimización de Rutas** (`0519-patron-137-optimización-de-rutas`)
+- **Autoscaling** (`0519-autoscaling`)
 
 ## Por definir
 

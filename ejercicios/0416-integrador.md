@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Resumen Semanal** (`0413-patron-057-resumen-semanal`)
+- **ClassPass** (`0413-classpass`)
 - **Yelp** (`0414-yelp`)
-- **Monitoreo de Uptime** (`0415-patron-059-monitoreo-de-uptime`)
+- **Resharding en vivo** (`0415-resharding-en-vivo`)
 
 ## Por definir
 

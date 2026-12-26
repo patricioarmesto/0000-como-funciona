@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Health Check Distribuido** (`0977-patron-480-health-check-distribuido`)
+- **Subida de avatar** (`0977-subida-de-avatar`)
 - **InfluxDB** (`0978-influxdb`)
-- **Cache Distribuido** (`0979-patron-482-cache-distribuido`)
+- **Rueda de timers** (`0979-rueda-de-timers`)
 
 ## Por definir
 

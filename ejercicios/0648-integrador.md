@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Leaderboard Global** (`0645-patron-231-leaderboard-global`)
+- **Doodle** (`0645-doodle`)
 - **Foursquare** (`0646-foursquare`)
 - **Mastodon** (`0647-mastodon`)
 

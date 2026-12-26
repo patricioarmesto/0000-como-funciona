@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **Imgur** (`0765-imgur`)
 - **HBO Max** (`0766-hbo-max`)
-- **Sesiones en Vivo** (`0767-patron-323-sesiones-en-vivo`)
+- **Circuit breaker** (`0767-circuit-breaker`)
 
 ## Por definir
 

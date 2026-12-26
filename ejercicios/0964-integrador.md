@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Asignación de Drivers** (`0961-patron-468-asignación-de-drivers`)
+- **Comentarios anidados** (`0961-comentarios-anidados`)
 - **Kaggle** (`0962-kaggle`)
-- **Subastas en Tiempo Real** (`0963-patron-470-subastas-en-tiempo-real`)
+- **Google Zanzibar** (`0963-google-zanzibar`)
 
 ## Por definir
 

@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Leaderboard Global** (`0445-patron-081-leaderboard-global`)
+- **Shippo** (`0445-shippo`)
 - **Jupyter** (`0446-jupyter`)
-- **Sesiones en Vivo** (`0447-patron-083-sesiones-en-vivo`)
+- **Automerge** (`0447-automerge`)
 
 ## Por definir
 

@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Detección de Anomalías** (`0633-patron-222-detección-de-anomalías`)
+- **Ghost** (`0633-ghost`)
 - **Braintree** (`0634-braintree`)
-- **Scoring de Leads** (`0635-patron-224-scoring-de-leads`)
+- **Sigstore** (`0635-sigstore`)
 
 ## Por definir
 

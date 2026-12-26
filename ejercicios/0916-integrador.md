@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Detección de Anomalías** (`0913-patron-432-detección-de-anomalías`)
+- **Tarjeta de regalo** (`0913-tarjeta-de-regalo`)
 - **Remitly** (`0914-remitly`)
-- **Scoring de Leads** (`0915-patron-434-scoring-de-leads`)
+- **Watermarks** (`0915-watermarks`)
 
 ## Por definir
 

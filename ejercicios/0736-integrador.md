@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Resumen Semanal** (`0733-patron-297-resumen-semanal`)
+- **iNaturalist** (`0733-inaturalist`)
 - **Outlook** (`0734-outlook`)
-- **Monitoreo de Uptime** (`0735-patron-299-monitoreo-de-uptime`)
+- **Docker por dentro** (`0735-docker-por-dentro`)
 
 ## Por definir
 

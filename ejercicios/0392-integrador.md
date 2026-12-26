@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Traducción Automática** (`0389-patron-039-traducción-automática`)
+- **Programa de puntos** (`0389-programa-de-puntos`)
 - **Stack Overflow** (`0390-stack-overflow`)
-- **Clasificación de Texto** (`0391-patron-041-clasificación-de-texto`)
+- **Work stealing** (`0391-work-stealing`)
 
 ## Por definir
 

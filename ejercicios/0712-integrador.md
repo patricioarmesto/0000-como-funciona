@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **Andreani** (`0709-andreani`)
 - **Temu** (`0710-temu`)
-- **Clasificación de Texto** (`0711-patron-281-clasificación-de-texto`)
+- **Tor** (`0711-tor`)
 
 ## Por definir
 

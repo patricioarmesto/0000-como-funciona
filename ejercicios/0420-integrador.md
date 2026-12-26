@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Health Check Distribuido** (`0417-patron-060-health-check-distribuido`)
+- **Reserva de canchas** (`0417-reserva-de-canchas`)
 - **HubSpot** (`0418-hubspot`)
 - **Shazam** (`0419-shazam`)
 

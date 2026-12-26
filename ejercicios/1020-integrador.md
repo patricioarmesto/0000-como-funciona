@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Health Check Distribuido** (`1017-patron-510-health-check-distribuido`)
+- **Carrd** (`1017-carrd`)
 - **Deel** (`1018-deel`)
-- **Cache Distribuido** (`1019-patron-512-cache-distribuido`)
+- **HNSW** (`1019-hnsw`)
 
 ## Por definir
 

@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Recomendaciones Colaborativas** (`0945-patron-456-recomendaciones-colaborativas`)
+- **Salas de reunión** (`0945-salas-de-reunion`)
 - **Suno** (`0946-suno`)
-- **Moderación de Contenido** (`0947-patron-458-moderación-de-contenido`)
+- **Stripe Radar** (`0947-stripe-radar`)
 
 ## Por definir
 

@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Cola de Prioridad** (`0901-patron-423-cola-de-prioridad`)
-- **Búsqueda con Filtros** (`0902-patron-424-búsqueda-con-filtros`)
+- **Linktree** (`0901-linktree`)
+- **Ring** (`0902-ring`)
 - **GitLab** (`0903-gitlab`)
 
 ## Por definir

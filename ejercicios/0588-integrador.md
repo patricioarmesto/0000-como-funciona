@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Recomendaciones Colaborativas** (`0585-patron-186-recomendaciones-colaborativas`)
+- **Feedly** (`0585-feedly`)
 - **Ramp** (`0586-ramp`)
-- **Moderación de Contenido** (`0587-patron-188-moderación-de-contenido`)
+- **Mini Kafka** (`0587-mini-kafka`)
 
 ## Por definir
 

@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **BambooHR** (`0493-bamboohr`)
 - **Cash App** (`0494-cash-app`)
-- **Monitoreo de Uptime** (`0495-patron-119-monitoreo-de-uptime`)
+- **Count-min sketch** (`0495-count-min-sketch`)
 
 ## Por definir
 

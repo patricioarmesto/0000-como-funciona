@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Resumen Semanal** (`0613-patron-207-resumen-semanal`)
-- **Alertas Inteligentes** (`0614-patron-208-alertas-inteligentes`)
+- **Textos en varios idiomas** (`0613-textos-en-varios-idiomas`)
+- **Ids ordenables** (`0614-ids-ordenables`)
 - **Flightradar24** (`0615-flightradar24`)
 
 ## Por definir

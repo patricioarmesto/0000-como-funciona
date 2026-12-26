@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Leaderboard Global** (`0605-patron-201-leaderboard-global`)
+- **Wattpad** (`0605-wattpad`)
 - **Let's Encrypt** (`0606-lets-encrypt`)
 - **Istio** (`0607-istio`)
 

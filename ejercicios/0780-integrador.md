@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Health Check Distribuido** (`0777-patron-330-health-check-distribuido`)
-- **Rate Limiter Avanzado** (`0778-patron-331-rate-limiter-avanzado`)
+- **Trustpilot** (`0777-trustpilot`)
+- **Samsara** (`0778-samsara`)
 - **Proton Mail** (`0779-proton-mail`)
 
 ## Por definir

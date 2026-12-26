@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Pricing Dinámico** (`0757-patron-315-pricing-dinámico`)
+- **Control de asistencia** (`0757-control-de-asistencia`)
 - **Venmo** (`0758-venmo`)
-- **Optimización de Rutas** (`0759-patron-317-optimización-de-rutas`)
+- **Materialize** (`0759-materialize`)
 
 ## Por definir
 

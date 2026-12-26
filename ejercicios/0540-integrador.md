@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **ConvertKit** (`0537-convertkit`)
 - **LaunchDarkly** (`0538-launchdarkly`)
-- **Cache Distribuido** (`0539-patron-152-cache-distribuido`)
+- **Aislamiento de tenants** (`0539-aislamiento-de-tenants`)
 
 ## Por definir
 

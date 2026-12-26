@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Health Check Distribuido** (`0577-patron-180-health-check-distribuido`)
+- **Importador de CSV** (`0577-importador-de-csv`)
 - **Snapchat** (`0578-snapchat`)
-- **Cache Distribuido** (`0579-patron-182-cache-distribuido`)
+- **Concurrencia adaptativa** (`0579-concurrencia-adaptativa`)
 
 ## Por definir
 

@@ -6,7 +6,7 @@
 Une en un solo producto los tres ejercicios del ciclo:
 
 - **Resend** (`0637-resend`)
-- **Inventario Predictivo** (`0638-patron-226-inventario-predictivo`)
+- **Sidekiq** (`0638-sidekiq`)
 - **Element (Matrix)** (`0639-element`)
 
 ## Por definir

@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Cola de Prioridad** (`0501-patron-123-cola-de-prioridad`)
+- **Árbol de categorías** (`0501-arbol-de-categorias`)
 - **Airbyte** (`0502-airbyte`)
-- **Feed Personalizado** (`0503-patron-125-feed-personalizado`)
+- **Bandits** (`0503-bandits`)
 
 ## Por definir
 

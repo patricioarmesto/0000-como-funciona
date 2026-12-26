@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Traducción Automática** (`0749-patron-309-traducción-automática`)
+- **Mockaroo** (`0749-mockaroo`)
 - **npm** (`0750-npm`)
-- **Clasificación de Texto** (`0751-patron-311-clasificación-de-texto`)
+- **Cache semántica** (`0751-cache-semantica`)
 
 ## Por definir
 

@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Resumen Semanal** (`0533-patron-147-resumen-semanal`)
+- **Gumroad** (`0533-gumroad`)
 - **Consul** (`0534-consul`)
-- **Monitoreo de Uptime** (`0535-patron-149-monitoreo-de-uptime`)
+- **Commit en dos fases** (`0535-commit-en-dos-fases`)
 
 ## Por definir
 

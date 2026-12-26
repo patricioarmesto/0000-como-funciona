@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Health Check Distribuido** (`0817-patron-360-health-check-distribuido`)
-- **Rate Limiter Avanzado** (`0818-patron-361-rate-limiter-avanzado`)
+- **Fichada de empleados** (`0817-fichada-de-empleados`)
+- **Hasura** (`0818-hasura`)
 - **Trino** (`0819-trino`)
 
 ## Por definir

@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Leaderboard Global** (`0525-patron-141-leaderboard-global`)
+- **Mailinator** (`0525-mailinator`)
 - **SendGrid** (`0526-sendgrid`)
-- **Sesiones en Vivo** (`0527-patron-143-sesiones-en-vivo`)
+- **Mini Redis** (`0527-mini-redis`)
 
 ## Por definir
 

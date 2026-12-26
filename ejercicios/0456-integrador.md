@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Resumen Semanal** (`0453-patron-087-resumen-semanal`)
+- **Exportador de reportes** (`0453-exportador-de-reportes`)
 - **OneSignal** (`0454-onesignal`)
-- **Monitoreo de Uptime** (`0455-patron-089-monitoreo-de-uptime`)
+- **Colas justas** (`0455-colas-justas`)
 
 ## Por definir
 

@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Leaderboard Global** (`0725-patron-291-leaderboard-global`)
+- **Verificación de email** (`0725-verificacion-de-email`)
 - **Chargebee** (`0726-chargebee`)
-- **Sesiones en Vivo** (`0727-patron-293-sesiones-en-vivo`)
+- **Activo-activo** (`0727-activo-activo`)
 
 ## Por definir
 

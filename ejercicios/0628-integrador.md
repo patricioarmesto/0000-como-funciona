@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Recomendaciones Colaborativas** (`0625-patron-216-recomendaciones-colaborativas`)
+- **Postman** (`0625-postman`)
 - **LogRocket** (`0626-logrocket`)
-- **Moderación de Contenido** (`0627-patron-218-moderación-de-contenido`)
+- **Evaluación de RAG** (`0627-evaluacion-de-rag`)
 
 ## Por definir
 

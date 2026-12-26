@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **GoFundMe** (`0993-gofundme`)
 - **Zillow** (`0994-zillow`)
-- **Scoring de Leads** (`0995-patron-494-scoring-de-leads`)
+- **Event sourcing** (`0995-event-sourcing`)
 
 ## Por definir
 

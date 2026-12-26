@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Asignación de Drivers** (`1001-patron-498-asignación-de-drivers`)
+- **Habitica** (`1001-habitica`)
 - **Monzo** (`1002-monzo`)
-- **Subastas en Tiempo Real** (`1003-patron-500-subastas-en-tiempo-real`)
+- **Erasure coding** (`1003-erasure-coding`)
 
 ## Por definir
 

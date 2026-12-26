@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Traducción Automática** (`0989-patron-489-traducción-automática`)
+- **MyHeritage** (`0989-myheritage`)
 - **Power BI** (`0990-power-bi`)
 - **Gmail** (`0991-gmail`)
 

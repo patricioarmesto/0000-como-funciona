@@ -7,7 +7,7 @@ Une en un solo producto los tres ejercicios del ciclo:
 
 - **Unsplash** (`0665-unsplash`)
 - **Audible** (`0666-audible`)
-- **Moderación de Contenido** (`0667-patron-248-moderación-de-contenido`)
+- **Failover de base** (`0667-failover-de-base`)
 
 ## Por definir
 

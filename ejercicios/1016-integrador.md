@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Resumen Semanal** (`1013-patron-507-resumen-semanal`)
-- **Alertas Inteligentes** (`1014-patron-508-alertas-inteligentes`)
+- **Códigos QR dinámicos** (`1013-codigos-qr-dinamicos`)
+- **Rundeck** (`1014-rundeck`)
 - **Disney+** (`1015-disney-plus`)
 
 ## Por definir

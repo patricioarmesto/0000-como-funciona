@@ -5,9 +5,9 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Presencia en Vivo** (`0929-patron-444-presencia-en-vivo`)
+- **Biblioteca pública** (`0929-biblioteca-publica`)
 - **Patreon** (`0930-patreon`)
-- **Digest Diario** (`0931-patron-446-digest-diario`)
+- **CQRS** (`0931-cqrs`)
 
 ## Por definir
 

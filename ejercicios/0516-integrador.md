@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Detección de Anomalías** (`0513-patron-132-detección-de-anomalías`)
-- **Predicción de Churn** (`0514-patron-133-predicción-de-churn`)
+- **Cupones de descuento** (`0513-cupones-de-descuento`)
+- **ngrok** (`0514-ngrok`)
 - **Salesforce** (`0515-salesforce`)
 
 ## Por definir

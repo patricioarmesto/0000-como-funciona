@@ -5,7 +5,7 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Resumen Semanal** (`0973-patron-477-resumen-semanal`)
+- **CamelCamelCamel** (`0973-camelcamelcamel`)
 - **Google Translate** (`0974-google-translate`)
 - **Checkout.com** (`0975-checkout-com`)
 

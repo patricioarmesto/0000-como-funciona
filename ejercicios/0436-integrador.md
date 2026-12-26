@@ -5,8 +5,8 @@
 
 Une en un solo producto los tres ejercicios del ciclo:
 
-- **Detección de Anomalías** (`0433-patron-072-detección-de-anomalías`)
-- **Predicción de Churn** (`0434-patron-073-predicción-de-churn`)
+- **Prode de fútbol** (`0433-prode-de-futbol`)
+- **Backoff con jitter** (`0434-backoff-con-jitter`)
 - **Pix** (`0435-pix`)
 
 ## Por definir
