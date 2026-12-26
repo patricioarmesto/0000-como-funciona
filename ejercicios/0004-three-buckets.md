@@ -1,7 +1,7 @@
 # ¿Cómo funciona Three Buckets?
 
 > Ejercicio 0004 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Comunidad** | Track: **Finanzas / Simulación** | Repo: `como-funciona/0004-three-buckets`
+> Nivel: **Medio** | Track: **Finanzas / Simulación** | Repo: `como-funciona/0004-three-buckets`
 
 ## Aprende construyendo
 
