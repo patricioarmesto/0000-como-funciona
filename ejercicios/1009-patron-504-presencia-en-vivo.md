@@ -1,7 +1,7 @@
 # ¿Cómo funciona Presencia en Vivo?
 
 > Ejercicio 1009 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Seguridad** | Fecha: **01 May 2046 — 13:00 ART** | Repo: `como-funciona/1009-patron-504-presencia-en-vivo`
+> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `como-funciona/1009-patron-504-presencia-en-vivo`
 
 ## Aprende construyendo
 

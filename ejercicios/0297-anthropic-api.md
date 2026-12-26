@@ -1,7 +1,7 @@
 # ¿Cómo funciona Anthropic API?
 
 > Ejercicio 0297 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **IA / Infra** | Fecha: **07 Sep 2032 — 13:00 ART** | Repo: `como-funciona/0297-anthropic-api`
+> Nivel: **Inicial** | Track: **IA / Infra** | Repo: `como-funciona/0297-anthropic-api`
 
 ## Aprende construyendo
 

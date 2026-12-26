@@ -1,7 +1,7 @@
 # ¿Cómo funciona Optimización de Costos Cloud?
 
 > Ejercicio 0245 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Costos / FinOps** | Fecha: **09 Sep 2031 — 13:00 ART** | Repo: `como-funciona/0245-finops-optimizacion`
+> Nivel: **Inicial** | Track: **Costos / FinOps** | Repo: `como-funciona/0245-finops-optimizacion`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Evernote?
 
 > Ejercicio 0174 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Productividad** | Fecha: **30 Apr 2030 — 13:00 ART** | Repo: `como-funciona/0174-evernote`
+> Nivel: **Medio** | Track: **Productividad** | Repo: `como-funciona/0174-evernote`
 
 ## Aprende construyendo
 

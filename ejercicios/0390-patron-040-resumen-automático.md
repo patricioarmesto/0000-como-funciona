@@ -1,7 +1,7 @@
 # ¿Cómo funciona Resumen Automático?
 
 > Ejercicio 0390 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Datos** | Fecha: **20 Jun 2034 — 13:00 ART** | Repo: `como-funciona/0390-patron-040-resumen-automático`
+> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `como-funciona/0390-patron-040-resumen-automático`
 
 ## Aprende construyendo
 

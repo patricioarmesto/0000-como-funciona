@@ -1,7 +1,7 @@
 # ¿Cómo funciona Resumen Semanal?
 
 > Ejercicio 0973 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Fecha: **22 Aug 2045 — 13:00 ART** | Repo: `como-funciona/0973-patron-477-resumen-semanal`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0973-patron-477-resumen-semanal`
 
 ## Aprende construyendo
 

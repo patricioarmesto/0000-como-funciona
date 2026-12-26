@@ -1,7 +1,7 @@
 # ¿Cómo funciona Typesense?
 
 > Ejercicio 0310 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Búsqueda** | Fecha: **07 Dec 2032 — 13:00 ART** | Repo: `como-funciona/0310-typesense`
+> Nivel: **Medio** | Track: **Búsqueda** | Repo: `como-funciona/0310-typesense`
 
 ## Aprende construyendo
 

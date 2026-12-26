@@ -1,7 +1,7 @@
 # ¿Cómo funciona MinIO?
 
 > Ejercicio 0319 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Almacenamiento** | Fecha: **08 Feb 2033 — 13:00 ART** | Repo: `como-funciona/0319-minio`
+> Nivel: **Avanzado** | Track: **Almacenamiento** | Repo: `como-funciona/0319-minio`
 
 ## Aprende construyendo
 

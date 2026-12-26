@@ -1,7 +1,7 @@
 # ¿Cómo funciona Feed Personalizado?
 
 > Ejercicio 0703 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Fecha: **19 Jun 2040 — 13:00 ART** | Repo: `como-funciona/0703-patron-275-feed-personalizado`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0703-patron-275-feed-personalizado`
 
 ## Aprende construyendo
 

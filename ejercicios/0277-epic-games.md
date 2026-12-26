@@ -1,7 +1,7 @@
 # ¿Cómo funciona Epic Games?
 
 > Ejercicio 0277 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Juegos** | Fecha: **20 Apr 2032 — 13:00 ART** | Repo: `como-funciona/0277-epic-games`
+> Nivel: **Inicial** | Track: **Juegos** | Repo: `como-funciona/0277-epic-games`
 
 ## Aprende construyendo
 

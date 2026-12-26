@@ -1,7 +1,7 @@
 # ¿Cómo funciona PedidosYa?
 
 > Ejercicio 0019 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Delivery** | Fecha: **11 May 2027 — 13:00 ART** | Repo: `como-funciona/0019-pedidosya`
+> Nivel: **Avanzado** | Track: **Delivery** | Repo: `como-funciona/0019-pedidosya`
 
 ## Aprende construyendo
 

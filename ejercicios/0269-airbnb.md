@@ -1,7 +1,7 @@
 # ¿Cómo funciona Airbnb?
 
 > Ejercicio 0269 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Viajes** | Fecha: **24 Feb 2032 — 13:00 ART** | Repo: `como-funciona/0269-airbnb`
+> Nivel: **Inicial** | Track: **Viajes** | Repo: `como-funciona/0269-airbnb`
 
 ## Aprende construyendo
 

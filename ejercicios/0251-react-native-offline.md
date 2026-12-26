@@ -1,7 +1,7 @@
 # ¿Cómo funciona Offline en React Native?
 
 > Ejercicio 0251 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Mobile / Offline / Edge** | Fecha: **21 Oct 2031 — 13:00 ART** | Repo: `como-funciona/0251-react-native-offline`
+> Nivel: **Avanzado** | Track: **Mobile / Offline / Edge** | Repo: `como-funciona/0251-react-native-offline`
 
 ## Aprende construyendo
 

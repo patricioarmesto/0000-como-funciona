@@ -1,7 +1,7 @@
 # ¿Cómo funciona Prometheus?
 
 > Ejercicio 0078 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Observabilidad** | Fecha: **27 Jun 2028 — 13:00 ART** | Repo: `como-funciona/0078-prometheus`
+> Nivel: **Medio** | Track: **Observabilidad** | Repo: `como-funciona/0078-prometheus`
 
 ## Aprende construyendo
 

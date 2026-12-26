@@ -1,7 +1,7 @@
 # ¿Cómo funciona Monitoreo de Kafka en Producción?
 
 > Ejercicio 0105 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Streams / Eventos** | Fecha: **02 Jan 2029 — 13:00 ART** | Repo: `como-funciona/0105-kafka-monitoring`
+> Nivel: **Inicial** | Track: **Streams / Eventos** | Repo: `como-funciona/0105-kafka-monitoring`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # Semana de Comunidad
 
 > Ejercicio 0444 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Comunidad** | Track: **Comunidad** | Fecha: **03 Jul 2035 — 13:00 ART** | Repo: `como-funciona/0444-comunidad`
+> Nivel: **Comunidad** | Track: **Comunidad** | Repo: `como-funciona/0444-comunidad`
 
 ## Aprende construyendo
 

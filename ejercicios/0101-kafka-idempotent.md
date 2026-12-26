@@ -1,7 +1,7 @@
 # ¿Cómo funciona Idempotent Processing con Kafka?
 
 > Ejercicio 0101 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Streams / Eventos** | Fecha: **05 Dec 2028 — 13:00 ART** | Repo: `como-funciona/0101-kafka-idempotent`
+> Nivel: **Inicial** | Track: **Streams / Eventos** | Repo: `como-funciona/0101-kafka-idempotent`
 
 ## Aprende construyendo
 

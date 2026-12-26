@@ -1,7 +1,7 @@
 # ¿Cómo funciona ReAct Agent?
 
 > Ejercicio 0057 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **IA / Harness Engineering** | Fecha: **01 Feb 2028 — 13:00 ART** | Repo: `como-funciona/0057-react-agent`
+> Nivel: **Inicial** | Track: **IA / Harness Engineering** | Repo: `como-funciona/0057-react-agent`
 
 ## Aprende construyendo
 

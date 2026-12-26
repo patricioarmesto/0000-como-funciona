@@ -1,7 +1,7 @@
 # ¿Cómo funciona Rate Limit por Auth?
 
 > Ejercicio 0218 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Seguridad / Auth** | Fecha: **04 Mar 2031 — 13:00 ART** | Repo: `como-funciona/0218-rate-limit-auth`
+> Nivel: **Medio** | Track: **Seguridad / Auth** | Repo: `como-funciona/0218-rate-limit-auth`
 
 ## Aprende construyendo
 

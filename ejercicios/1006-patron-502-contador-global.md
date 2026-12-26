@@ -1,7 +1,7 @@
 # ¿Cómo funciona Contador Global?
 
 > Ejercicio 1006 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Datos** | Fecha: **10 Apr 2046 — 13:00 ART** | Repo: `como-funciona/1006-patron-502-contador-global`
+> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `como-funciona/1006-patron-502-contador-global`
 
 ## Aprende construyendo
 

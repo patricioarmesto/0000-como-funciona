@@ -1,7 +1,7 @@
 # ¿Cómo funciona Revolut?
 
 > Ejercicio 0035 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Fintech** | Fecha: **31 Aug 2027 — 13:00 ART** | Repo: `como-funciona/0035-revolut`
+> Nivel: **Avanzado** | Track: **Fintech** | Repo: `como-funciona/0035-revolut`
 
 ## Aprende construyendo
 

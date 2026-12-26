@@ -1,7 +1,7 @@
 # ¿Cómo funciona Billing con ClickHouse?
 
 > Ejercicio 0094 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Analytics / ClickHouse** | Fecha: **17 Oct 2028 — 13:00 ART** | Repo: `como-funciona/0094-clickhouse-billing`
+> Nivel: **Medio** | Track: **Analytics / ClickHouse** | Repo: `como-funciona/0094-clickhouse-billing`
 
 ## Aprende construyendo
 

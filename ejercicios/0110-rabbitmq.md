@@ -1,7 +1,7 @@
 # ¿Cómo funciona RabbitMQ?
 
 > Ejercicio 0110 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Streams / Eventos** | Fecha: **06 Feb 2029 — 13:00 ART** | Repo: `como-funciona/0110-rabbitmq`
+> Nivel: **Medio** | Track: **Streams / Eventos** | Repo: `como-funciona/0110-rabbitmq`
 
 ## Aprende construyendo
 

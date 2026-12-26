@@ -1,7 +1,7 @@
 # ¿Cómo funciona YouTube?
 
 > Ejercicio 0141 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Video** | Fecha: **11 Sep 2029 — 13:00 ART** | Repo: `como-funciona/0141-youtube`
+> Nivel: **Inicial** | Track: **Video** | Repo: `como-funciona/0141-youtube`
 
 ## Aprende construyendo
 

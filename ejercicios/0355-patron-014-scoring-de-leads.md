@@ -1,7 +1,7 @@
 # ¿Cómo funciona Scoring de Leads?
 
 > Ejercicio 0355 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Fecha: **18 Oct 2033 — 13:00 ART** | Repo: `como-funciona/0355-patron-014-scoring-de-leads`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/0355-patron-014-scoring-de-leads`
 
 ## Aprende construyendo
 

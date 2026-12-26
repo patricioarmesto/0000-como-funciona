@@ -1,7 +1,7 @@
 # ¿Cómo funciona Rate Limiter?
 
 > Ejercicio 0114 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Paralelismo / Concurrencia** | Fecha: **06 Mar 2029 — 13:00 ART** | Repo: `como-funciona/0114-concurrency-rate-limiter`
+> Nivel: **Medio** | Track: **Paralelismo / Concurrencia** | Repo: `como-funciona/0114-concurrency-rate-limiter`
 
 ## Aprende construyendo
 

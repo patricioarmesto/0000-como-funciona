@@ -1,7 +1,7 @@
 # ¿Cómo funciona Logs con ClickHouse?
 
 > Ejercicio 0085 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Analytics / ClickHouse** | Fecha: **15 Aug 2028 — 13:00 ART** | Repo: `como-funciona/0085-clickhouse-logs`
+> Nivel: **Inicial** | Track: **Analytics / ClickHouse** | Repo: `como-funciona/0085-clickhouse-logs`
 
 ## Aprende construyendo
 

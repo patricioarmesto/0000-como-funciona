@@ -1,7 +1,7 @@
 # ¿Cómo funciona Leaderboard Global?
 
 > Ejercicio 0765 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Fecha: **27 Aug 2041 — 13:00 ART** | Repo: `como-funciona/0765-patron-321-leaderboard-global`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0765-patron-321-leaderboard-global`
 
 ## Aprende construyendo
 

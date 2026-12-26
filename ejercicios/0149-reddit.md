@@ -1,7 +1,7 @@
 # ¿Cómo funciona Reddit?
 
 > Ejercicio 0149 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Social** | Fecha: **06 Nov 2029 — 13:00 ART** | Repo: `como-funciona/0149-reddit`
+> Nivel: **Inicial** | Track: **Social** | Repo: `como-funciona/0149-reddit`
 
 ## Aprende construyendo
 

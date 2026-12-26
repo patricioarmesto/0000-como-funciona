@@ -1,7 +1,7 @@
 # ¿Cómo funciona Kinesis?
 
 > Ejercicio 0107 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Streams / Eventos** | Fecha: **16 Jan 2029 — 13:00 ART** | Repo: `como-funciona/0107-kinesis`
+> Nivel: **Avanzado** | Track: **Streams / Eventos** | Repo: `como-funciona/0107-kinesis`
 
 ## Aprende construyendo
 

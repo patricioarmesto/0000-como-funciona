@@ -1,7 +1,7 @@
 # ¿Cómo funciona Spotify?
 
 > Ejercicio 0145 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Música / Streaming** | Fecha: **09 Oct 2029 — 13:00 ART** | Repo: `como-funciona/0145-spotify`
+> Nivel: **Inicial** | Track: **Música / Streaming** | Repo: `como-funciona/0145-spotify`
 
 ## Aprende construyendo
 

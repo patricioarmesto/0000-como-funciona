@@ -1,7 +1,7 @@
 # ¿Cómo funciona Unleash?
 
 > Ejercicio 0202 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / Feature Flags** | Fecha: **12 Nov 2030 — 13:00 ART** | Repo: `como-funciona/0202-unleash`
+> Nivel: **Medio** | Track: **Platform / Feature Flags** | Repo: `como-funciona/0202-unleash`
 
 ## Aprende construyendo
 

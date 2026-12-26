@@ -1,7 +1,7 @@
 # ¿Cómo funciona Dashboard Realtime con ClickHouse?
 
 > Ejercicio 0087 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Analytics / ClickHouse** | Fecha: **29 Aug 2028 — 13:00 ART** | Repo: `como-funciona/0087-clickhouse-realtime`
+> Nivel: **Avanzado** | Track: **Analytics / ClickHouse** | Repo: `como-funciona/0087-clickhouse-realtime`
 
 ## Aprende construyendo
 

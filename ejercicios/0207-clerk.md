@@ -1,7 +1,7 @@
 # ¿Cómo funciona Clerk?
 
 > Ejercicio 0207 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Seguridad / Auth** | Fecha: **17 Dec 2030 — 13:00 ART** | Repo: `como-funciona/0207-clerk`
+> Nivel: **Avanzado** | Track: **Seguridad / Auth** | Repo: `como-funciona/0207-clerk`
 
 ## Aprende construyendo
 

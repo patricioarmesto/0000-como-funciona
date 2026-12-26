@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cypress?
 
 > Ejercicio 0233 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Testing / E2E** | Fecha: **17 Jun 2031 — 13:00 ART** | Repo: `como-funciona/0233-cypress`
+> Nivel: **Inicial** | Track: **Testing / E2E** | Repo: `como-funciona/0233-cypress`
 
 ## Aprende construyendo
 

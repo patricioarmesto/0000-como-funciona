@@ -1,7 +1,7 @@
 # ¿Cómo funciona Lovable?
 
 > Ejercicio 0065 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **IA / DevTools** | Fecha: **28 Mar 2028 — 13:00 ART** | Repo: `como-funciona/0065-lovable`
+> Nivel: **Inicial** | Track: **IA / DevTools** | Repo: `como-funciona/0065-lovable`
 
 ## Aprende construyendo
 

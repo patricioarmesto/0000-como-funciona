@@ -1,7 +1,7 @@
 # ¿Cómo funciona Leader Election?
 
 > Ejercicio 0121 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Paralelismo / Concurrencia** | Fecha: **24 Apr 2029 — 13:00 ART** | Repo: `como-funciona/0121-concurrency-leader-election`
+> Nivel: **Inicial** | Track: **Paralelismo / Concurrencia** | Repo: `como-funciona/0121-concurrency-leader-election`
 
 ## Aprende construyendo
 

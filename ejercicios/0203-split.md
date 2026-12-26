@@ -1,7 +1,7 @@
 # ¿Cómo funciona Split?
 
 > Ejercicio 0203 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / Feature Flags** | Fecha: **19 Nov 2030 — 13:00 ART** | Repo: `como-funciona/0203-split`
+> Nivel: **Avanzado** | Track: **Platform / Feature Flags** | Repo: `como-funciona/0203-split`
 
 ## Aprende construyendo
 

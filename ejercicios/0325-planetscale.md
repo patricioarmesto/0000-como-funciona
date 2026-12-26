@@ -1,7 +1,7 @@
 # ¿Cómo funciona PlanetScale?
 
 > Ejercicio 0325 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Bases de Datos** | Fecha: **22 Mar 2033 — 13:00 ART** | Repo: `como-funciona/0325-planetscale`
+> Nivel: **Inicial** | Track: **Bases de Datos** | Repo: `como-funciona/0325-planetscale`
 
 ## Aprende construyendo
 

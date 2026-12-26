@@ -1,7 +1,7 @@
 # ¿Cómo funciona Sesiones en Vivo?
 
 > Ejercicio 0727 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Fecha: **04 Dec 2040 — 13:00 ART** | Repo: `como-funciona/0727-patron-293-sesiones-en-vivo`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0727-patron-293-sesiones-en-vivo`
 
 ## Aprende construyendo
 

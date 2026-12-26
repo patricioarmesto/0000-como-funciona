@@ -1,7 +1,7 @@
 # ¿Cómo funciona Alertas y On-Call?
 
 > Ejercicio 0238 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Observabilidad** | Fecha: **22 Jul 2031 — 13:00 ART** | Repo: `como-funciona/0238-observability-alerts`
+> Nivel: **Medio** | Track: **Observabilidad** | Repo: `como-funciona/0238-observability-alerts`
 
 ## Aprende construyendo
 

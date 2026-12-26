@@ -1,7 +1,7 @@
 # ¿Cómo funciona AutoGen?
 
 > Ejercicio 0054 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / Agentes** | Fecha: **11 Jan 2028 — 13:00 ART** | Repo: `como-funciona/0054-autogen`
+> Nivel: **Medio** | Track: **IA / Agentes** | Repo: `como-funciona/0054-autogen`
 
 ## Aprende construyendo
 

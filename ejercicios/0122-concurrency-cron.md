@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cron Distribuido?
 
 > Ejercicio 0122 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Paralelismo / Concurrencia** | Fecha: **01 May 2029 — 13:00 ART** | Repo: `como-funciona/0122-concurrency-cron`
+> Nivel: **Medio** | Track: **Paralelismo / Concurrencia** | Repo: `como-funciona/0122-concurrency-cron`
 
 ## Aprende construyendo
 

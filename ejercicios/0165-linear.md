@@ -1,7 +1,7 @@
 # ¿Cómo funciona Linear?
 
 > Ejercicio 0165 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Productividad** | Fecha: **26 Feb 2030 — 13:00 ART** | Repo: `como-funciona/0165-linear`
+> Nivel: **Inicial** | Track: **Productividad** | Repo: `como-funciona/0165-linear`
 
 ## Aprende construyendo
 

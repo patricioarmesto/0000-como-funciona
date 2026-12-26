@@ -1,7 +1,7 @@
 # ¿Cómo funciona Matching de Marketplace?
 
 > Ejercicio 0882 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Patrones** | Fecha: **24 Nov 2043 — 13:00 ART** | Repo: `como-funciona/0882-patron-409-matching-de-marketplace`
+> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `como-funciona/0882-patron-409-matching-de-marketplace`
 
 ## Aprende construyendo
 

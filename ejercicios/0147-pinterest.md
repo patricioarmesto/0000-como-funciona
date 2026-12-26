@@ -1,7 +1,7 @@
 # ¿Cómo funciona Pinterest?
 
 > Ejercicio 0147 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Social** | Fecha: **23 Oct 2029 — 13:00 ART** | Repo: `como-funciona/0147-pinterest`
+> Nivel: **Avanzado** | Track: **Social** | Repo: `como-funciona/0147-pinterest`
 
 ## Aprende construyendo
 

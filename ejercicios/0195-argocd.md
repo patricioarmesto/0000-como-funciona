@@ -1,7 +1,7 @@
 # ¿Cómo funciona ArgoCD?
 
 > Ejercicio 0195 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / CI-CD** | Fecha: **24 Sep 2030 — 13:00 ART** | Repo: `como-funciona/0195-argocd`
+> Nivel: **Avanzado** | Track: **Platform / CI-CD** | Repo: `como-funciona/0195-argocd`
 
 ## Aprende construyendo
 

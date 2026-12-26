@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cache Distribuido?
 
 > Ejercicio 0619 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Fecha: **09 Nov 2038 — 13:00 ART** | Repo: `como-funciona/0619-patron-212-cache-distribuido`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/0619-patron-212-cache-distribuido`
 
 ## Aprende construyendo
 

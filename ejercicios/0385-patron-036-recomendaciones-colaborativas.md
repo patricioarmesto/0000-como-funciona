@@ -1,7 +1,7 @@
 # ¿Cómo funciona Recomendaciones Colaborativas?
 
 > Ejercicio 0385 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Seguridad** | Fecha: **16 May 2034 — 13:00 ART** | Repo: `como-funciona/0385-patron-036-recomendaciones-colaborativas`
+> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `como-funciona/0385-patron-036-recomendaciones-colaborativas`
 
 ## Aprende construyendo
 

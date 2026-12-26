@@ -1,7 +1,7 @@
 # ¿Cómo funciona Heroku?
 
 > Ejercicio 0182 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / Deploy** | Fecha: **25 Jun 2030 — 13:00 ART** | Repo: `como-funciona/0182-heroku`
+> Nivel: **Medio** | Track: **Platform / Deploy** | Repo: `como-funciona/0182-heroku`
 
 ## Aprende construyendo
 

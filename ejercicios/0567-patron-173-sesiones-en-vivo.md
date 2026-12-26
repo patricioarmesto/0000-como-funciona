@@ -1,7 +1,7 @@
 # ¿Cómo funciona Sesiones en Vivo?
 
 > Ejercicio 0567 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Fecha: **10 Nov 2037 — 13:00 ART** | Repo: `como-funciona/0567-patron-173-sesiones-en-vivo`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0567-patron-173-sesiones-en-vivo`
 
 ## Aprende construyendo
 

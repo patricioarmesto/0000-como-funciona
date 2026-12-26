@@ -1,7 +1,7 @@
 # ¿Cómo funciona Notion?
 
 > Ejercicio 0155 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Productividad** | Fecha: **18 Dec 2029 — 13:00 ART** | Repo: `como-funciona/0155-notion`
+> Nivel: **Avanzado** | Track: **Productividad** | Repo: `como-funciona/0155-notion`
 
 ## Aprende construyendo
 

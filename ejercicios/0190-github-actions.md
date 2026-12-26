@@ -1,7 +1,7 @@
 # ¿Cómo funciona GitHub Actions?
 
 > Ejercicio 0190 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / CI-CD** | Fecha: **20 Aug 2030 — 13:00 ART** | Repo: `como-funciona/0190-github-actions`
+> Nivel: **Medio** | Track: **Platform / CI-CD** | Repo: `como-funciona/0190-github-actions`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona CircleCI?
 
 > Ejercicio 0193 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Platform / CI-CD** | Fecha: **10 Sep 2030 — 13:00 ART** | Repo: `como-funciona/0193-circleci`
+> Nivel: **Inicial** | Track: **Platform / CI-CD** | Repo: `como-funciona/0193-circleci`
 
 ## Aprende construyendo
 

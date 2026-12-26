@@ -1,7 +1,7 @@
 # ¿Cómo funciona Square?
 
 > Ejercicio 0029 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Pagos** | Fecha: **20 Jul 2027 — 13:00 ART** | Repo: `como-funciona/0029-square`
+> Nivel: **Inicial** | Track: **Pagos** | Repo: `como-funciona/0029-square`
 
 ## Aprende construyendo
 

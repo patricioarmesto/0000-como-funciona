@@ -1,7 +1,7 @@
 # ¿Cómo funciona Coinbase?
 
 > Ejercicio 0039 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Fintech / Crypto** | Fecha: **28 Sep 2027 — 13:00 ART** | Repo: `como-funciona/0039-coinbase`
+> Nivel: **Avanzado** | Track: **Fintech / Crypto** | Repo: `como-funciona/0039-coinbase`
 
 ## Aprende construyendo
 

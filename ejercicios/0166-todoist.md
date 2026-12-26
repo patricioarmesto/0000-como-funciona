@@ -1,7 +1,7 @@
 # ¿Cómo funciona Todoist?
 
 > Ejercicio 0166 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Productividad** | Fecha: **05 Mar 2030 — 13:00 ART** | Repo: `como-funciona/0166-todoist`
+> Nivel: **Medio** | Track: **Productividad** | Repo: `como-funciona/0166-todoist`
 
 ## Aprende construyendo
 

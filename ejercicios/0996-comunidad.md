@@ -1,7 +1,7 @@
 # Semana de Comunidad
 
 > Ejercicio 0996 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Comunidad** | Track: **Comunidad** | Fecha: **30 Jan 2046 — 13:00 ART** | Repo: `como-funciona/0996-comunidad`
+> Nivel: **Comunidad** | Track: **Comunidad** | Repo: `como-funciona/0996-comunidad`
 
 ## Aprende construyendo
 

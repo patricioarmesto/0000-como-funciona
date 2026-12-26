@@ -1,7 +1,7 @@
 # ¿Cómo funciona Duolingo?
 
 > Ejercicio 0282 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Educación** | Fecha: **25 May 2032 — 13:00 ART** | Repo: `como-funciona/0282-duolingo`
+> Nivel: **Medio** | Track: **Educación** | Repo: `como-funciona/0282-duolingo`
 
 ## Aprende construyendo
 

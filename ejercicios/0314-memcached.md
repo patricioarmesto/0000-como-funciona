@@ -1,7 +1,7 @@
 # ¿Cómo funciona Memcached?
 
 > Ejercicio 0314 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Cache** | Fecha: **04 Jan 2033 — 13:00 ART** | Repo: `como-funciona/0314-memcached`
+> Nivel: **Medio** | Track: **Cache** | Repo: `como-funciona/0314-memcached`
 
 ## Aprende construyendo
 

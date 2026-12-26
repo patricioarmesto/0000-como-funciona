@@ -1,7 +1,7 @@
 # Semana de Comunidad
 
 > Ejercicio 0536 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Comunidad** | Track: **Comunidad** | Fecha: **07 Apr 2037 — 13:00 ART** | Repo: `como-funciona/0536-comunidad`
+> Nivel: **Comunidad** | Track: **Comunidad** | Repo: `como-funciona/0536-comunidad`
 
 ## Aprende construyendo
 

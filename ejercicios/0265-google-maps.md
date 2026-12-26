@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google Maps?
 
 > Ejercicio 0265 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Mapas** | Fecha: **27 Jan 2032 — 13:00 ART** | Repo: `como-funciona/0265-google-maps`
+> Nivel: **Inicial** | Track: **Mapas** | Repo: `como-funciona/0265-google-maps`
 
 ## Aprende construyendo
 

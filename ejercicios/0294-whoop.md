@@ -1,7 +1,7 @@
 # ¿Cómo funciona Whoop?
 
 > Ejercicio 0294 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Salud / Wearables** | Fecha: **17 Aug 2032 — 13:00 ART** | Repo: `como-funciona/0294-whoop`
+> Nivel: **Medio** | Track: **Salud / Wearables** | Repo: `como-funciona/0294-whoop`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Windsurf?
 
 > Ejercicio 0062 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / DevTools** | Fecha: **07 Mar 2028 — 13:00 ART** | Repo: `como-funciona/0062-windsurf`
+> Nivel: **Medio** | Track: **IA / DevTools** | Repo: `como-funciona/0062-windsurf`
 
 ## Aprende construyendo
 

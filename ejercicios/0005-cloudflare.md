@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cloudflare?
 
 > Ejercicio 0005 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **CDN / Edge** | Fecha: **02 Feb 2027 — 13:00 ART** | Repo: `como-funciona/0005-cloudflare`
+> Nivel: **Inicial** | Track: **CDN / Edge** | Repo: `como-funciona/0005-cloudflare`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Predicción de Churn?
 
 > Ejercicio 0634 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Patrones** | Fecha: **22 Feb 2039 — 13:00 ART** | Repo: `como-funciona/0634-patron-223-predicción-de-churn`
+> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `como-funciona/0634-patron-223-predicción-de-churn`
 
 ## Aprende construyendo
 

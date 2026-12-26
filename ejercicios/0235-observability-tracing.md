@@ -1,7 +1,7 @@
 # ¿Cómo funciona Tracing con OpenTelemetry?
 
 > Ejercicio 0235 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Observabilidad** | Fecha: **01 Jul 2031 — 13:00 ART** | Repo: `como-funciona/0235-observability-tracing`
+> Nivel: **Avanzado** | Track: **Observabilidad** | Repo: `como-funciona/0235-observability-tracing`
 
 ## Aprende construyendo
 

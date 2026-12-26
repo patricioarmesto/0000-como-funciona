@@ -1,7 +1,7 @@
 # ¿Cómo funciona Expedia?
 
 > Ejercicio 0271 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Viajes** | Fecha: **09 Mar 2032 — 13:00 ART** | Repo: `como-funciona/0271-expedia`
+> Nivel: **Avanzado** | Track: **Viajes** | Repo: `como-funciona/0271-expedia`
 
 ## Aprende construyendo
 

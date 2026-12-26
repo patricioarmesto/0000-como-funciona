@@ -1,7 +1,7 @@
 # ¿Cómo funciona Amazon?
 
 > Ejercicio 0014 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **E-commerce / Pagos** | Fecha: **06 Apr 2027 — 13:00 ART** | Repo: `como-funciona/0014-amazon`
+> Nivel: **Medio** | Track: **E-commerce / Pagos** | Repo: `como-funciona/0014-amazon`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Retención de Datos?
 
 > Ejercicio 0225 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Privacidad / GDPR** | Fecha: **22 Apr 2031 — 13:00 ART** | Repo: `como-funciona/0225-data-retention`
+> Nivel: **Inicial** | Track: **Privacidad / GDPR** | Repo: `como-funciona/0225-data-retention`
 
 ## Aprende construyendo
 

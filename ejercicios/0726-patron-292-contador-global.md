@@ -1,7 +1,7 @@
 # ¿Cómo funciona Contador Global?
 
 > Ejercicio 0726 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Datos** | Fecha: **27 Nov 2040 — 13:00 ART** | Repo: `como-funciona/0726-patron-292-contador-global`
+> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `como-funciona/0726-patron-292-contador-global`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Rate Limiter Avanzado?
 
 > Ejercicio 0498 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Patrones** | Fecha: **15 Jul 2036 — 13:00 ART** | Repo: `como-funciona/0498-patron-121-rate-limiter-avanzado`
+> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `como-funciona/0498-patron-121-rate-limiter-avanzado`
 
 ## Aprende construyendo
 

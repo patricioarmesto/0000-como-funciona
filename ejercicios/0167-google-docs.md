@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google Docs?
 
 > Ejercicio 0167 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Colaboración** | Fecha: **12 Mar 2030 — 13:00 ART** | Repo: `como-funciona/0167-google-docs`
+> Nivel: **Avanzado** | Track: **Colaboración** | Repo: `como-funciona/0167-google-docs`
 
 ## Aprende construyendo
 

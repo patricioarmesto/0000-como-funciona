@@ -1,7 +1,7 @@
 # ¿Cómo funciona Render?
 
 > Ejercicio 0185 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Platform / Deploy** | Fecha: **16 Jul 2030 — 13:00 ART** | Repo: `como-funciona/0185-render`
+> Nivel: **Inicial** | Track: **Platform / Deploy** | Repo: `como-funciona/0185-render`
 
 ## Aprende construyendo
 

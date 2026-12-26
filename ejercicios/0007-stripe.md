@@ -1,7 +1,7 @@
 # ¿Cómo funciona Stripe?
 
 > Ejercicio 0007 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Pagos** | Fecha: **16 Feb 2027 — 13:00 ART** | Repo: `como-funciona/0007-stripe`
+> Nivel: **Avanzado** | Track: **Pagos** | Repo: `como-funciona/0007-stripe`
 
 ## Aprende construyendo
 

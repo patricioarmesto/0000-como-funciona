@@ -1,7 +1,7 @@
 # ¿Cómo funciona Retry con Kafka?
 
 > Ejercicio 0098 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Streams / Eventos** | Fecha: **14 Nov 2028 — 13:00 ART** | Repo: `como-funciona/0098-kafka-retry`
+> Nivel: **Medio** | Track: **Streams / Eventos** | Repo: `como-funciona/0098-kafka-retry`
 
 ## Aprende construyendo
 

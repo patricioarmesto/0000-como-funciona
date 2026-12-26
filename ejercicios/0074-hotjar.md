@@ -1,7 +1,7 @@
 # ¿Cómo funciona Hotjar?
 
 > Ejercicio 0074 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Analytics** | Fecha: **30 May 2028 — 13:00 ART** | Repo: `como-funciona/0074-hotjar`
+> Nivel: **Medio** | Track: **Analytics** | Repo: `como-funciona/0074-hotjar`
 
 ## Aprende construyendo
 

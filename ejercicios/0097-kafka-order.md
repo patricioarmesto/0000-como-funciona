@@ -1,7 +1,7 @@
 # ¿Cómo funciona Orden y Duplicados con Kafka?
 
 > Ejercicio 0097 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Streams / Eventos** | Fecha: **07 Nov 2028 — 13:00 ART** | Repo: `como-funciona/0097-kafka-order`
+> Nivel: **Inicial** | Track: **Streams / Eventos** | Repo: `como-funciona/0097-kafka-order`
 
 ## Aprende construyendo
 

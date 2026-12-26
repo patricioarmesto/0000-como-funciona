@@ -1,7 +1,7 @@
 # ¿Cómo funciona Feed Personalizado?
 
 > Ejercicio 0343 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Fecha: **26 Jul 2033 — 13:00 ART** | Repo: `como-funciona/0343-patron-005-feed-personalizado`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0343-patron-005-feed-personalizado`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Booking?
 
 > Ejercicio 0270 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Viajes** | Fecha: **02 Mar 2032 — 13:00 ART** | Repo: `como-funciona/0270-booking`
+> Nivel: **Medio** | Track: **Viajes** | Repo: `como-funciona/0270-booking`
 
 ## Aprende construyendo
 

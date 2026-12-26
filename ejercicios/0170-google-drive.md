@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google Drive?
 
 > Ejercicio 0170 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Almacenamiento** | Fecha: **02 Apr 2030 — 13:00 ART** | Repo: `como-funciona/0170-google-drive`
+> Nivel: **Medio** | Track: **Almacenamiento** | Repo: `como-funciona/0170-google-drive`
 
 ## Aprende construyendo
 

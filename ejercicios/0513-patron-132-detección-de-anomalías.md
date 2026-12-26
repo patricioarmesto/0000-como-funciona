@@ -1,7 +1,7 @@
 # ¿Cómo funciona Detección de Anomalías?
 
 > Ejercicio 0513 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Seguridad** | Fecha: **28 Oct 2036 — 13:00 ART** | Repo: `como-funciona/0513-patron-132-detección-de-anomalías`
+> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `como-funciona/0513-patron-132-detección-de-anomalías`
 
 ## Aprende construyendo
 

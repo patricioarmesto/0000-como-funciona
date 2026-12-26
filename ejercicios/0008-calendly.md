@@ -1,7 +1,7 @@
 # ¿Cómo funciona Calendly?
 
 > Ejercicio 0008 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Comunidad** | Track: **Agenda / Concurrencia** | Fecha: **23 Feb 2027 — 13:00 ART** | Repo: `como-funciona/0008-calendly`
+> Nivel: **Comunidad** | Track: **Agenda / Concurrencia** | Repo: `como-funciona/0008-calendly`
 
 ## Aprende construyendo
 

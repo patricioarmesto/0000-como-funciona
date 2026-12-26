@@ -1,7 +1,7 @@
 # ¿Cómo funciona Locust?
 
 > Ejercicio 0230 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Testing / Carga** | Fecha: **27 May 2031 — 13:00 ART** | Repo: `como-funciona/0230-locust`
+> Nivel: **Medio** | Track: **Testing / Carga** | Repo: `como-funciona/0230-locust`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Tagging de Costos?
 
 > Ejercicio 0243 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Costos / FinOps** | Fecha: **26 Aug 2031 — 13:00 ART** | Repo: `como-funciona/0243-finops-tagging`
+> Nivel: **Avanzado** | Track: **Costos / FinOps** | Repo: `como-funciona/0243-finops-tagging`
 
 ## Aprende construyendo
 

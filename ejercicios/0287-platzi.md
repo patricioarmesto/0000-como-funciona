@@ -1,7 +1,7 @@
 # ¿Cómo funciona Platzi?
 
 > Ejercicio 0287 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Educación** | Fecha: **29 Jun 2032 — 13:00 ART** | Repo: `como-funciona/0287-platzi`
+> Nivel: **Avanzado** | Track: **Educación** | Repo: `como-funciona/0287-platzi`
 
 ## Aprende construyendo
 

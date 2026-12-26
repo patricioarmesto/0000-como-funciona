@@ -1,7 +1,7 @@
 # ¿Cómo funciona MyFitnessPal?
 
 > Ejercicio 0290 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Salud** | Fecha: **20 Jul 2032 — 13:00 ART** | Repo: `como-funciona/0290-myfitnesspal`
+> Nivel: **Medio** | Track: **Salud** | Repo: `como-funciona/0290-myfitnesspal`
 
 ## Aprende construyendo
 

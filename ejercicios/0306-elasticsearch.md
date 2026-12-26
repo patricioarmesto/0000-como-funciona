@@ -1,7 +1,7 @@
 # ¿Cómo funciona Elasticsearch?
 
 > Ejercicio 0306 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Búsqueda** | Fecha: **09 Nov 2032 — 13:00 ART** | Repo: `como-funciona/0306-elasticsearch`
+> Nivel: **Medio** | Track: **Búsqueda** | Repo: `como-funciona/0306-elasticsearch`
 
 ## Aprende construyendo
 

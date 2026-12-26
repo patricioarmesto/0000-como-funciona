@@ -1,7 +1,7 @@
 # ¿Cómo funciona Milvus?
 
 > Ejercicio 0303 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **IA / Vectores** | Fecha: **19 Oct 2032 — 13:00 ART** | Repo: `como-funciona/0303-milvus`
+> Nivel: **Avanzado** | Track: **IA / Vectores** | Repo: `como-funciona/0303-milvus`
 
 ## Aprende construyendo
 

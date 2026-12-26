@@ -1,7 +1,7 @@
 # ¿Cómo funciona Réplica de Postgres?
 
 > Ejercicio 0321 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Bases de Datos** | Fecha: **22 Feb 2033 — 13:00 ART** | Repo: `como-funciona/0321-postgres-replica`
+> Nivel: **Inicial** | Track: **Bases de Datos** | Repo: `como-funciona/0321-postgres-replica`
 
 ## Aprende construyendo
 

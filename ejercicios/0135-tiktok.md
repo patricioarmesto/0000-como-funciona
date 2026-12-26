@@ -1,7 +1,7 @@
 # ¿Cómo funciona TikTok?
 
 > Ejercicio 0135 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Social** | Fecha: **31 Jul 2029 — 13:00 ART** | Repo: `como-funciona/0135-tiktok`
+> Nivel: **Avanzado** | Track: **Social** | Repo: `como-funciona/0135-tiktok`
 
 ## Aprende construyendo
 

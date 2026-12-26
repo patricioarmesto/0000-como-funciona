@@ -1,7 +1,7 @@
 # ¿Cómo funciona Amplitude?
 
 > Ejercicio 0067 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Analytics** | Fecha: **11 Apr 2028 — 13:00 ART** | Repo: `como-funciona/0067-amplitude`
+> Nivel: **Avanzado** | Track: **Analytics** | Repo: `como-funciona/0067-amplitude`
 
 ## Aprende construyendo
 

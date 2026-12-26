@@ -1,7 +1,7 @@
 # ¿Cómo funciona Vault?
 
 > Ejercicio 0214 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Seguridad / Secretos** | Fecha: **04 Feb 2031 — 13:00 ART** | Repo: `como-funciona/0214-vault`
+> Nivel: **Medio** | Track: **Seguridad / Secretos** | Repo: `como-funciona/0214-vault`
 
 ## Aprende construyendo
 

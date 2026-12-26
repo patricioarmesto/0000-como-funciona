@@ -1,7 +1,7 @@
 # ¿Cómo funciona Railway?
 
 > Ejercicio 0183 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / Deploy** | Fecha: **02 Jul 2030 — 13:00 ART** | Repo: `como-funciona/0183-railway`
+> Nivel: **Avanzado** | Track: **Platform / Deploy** | Repo: `como-funciona/0183-railway`
 
 ## Aprende construyendo
 

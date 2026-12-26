@@ -1,7 +1,7 @@
 # ¿Cómo funciona Contador Global?
 
 > Ejercicio 0886 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Datos** | Fecha: **22 Dec 2043 — 13:00 ART** | Repo: `como-funciona/0886-patron-412-contador-global`
+> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `como-funciona/0886-patron-412-contador-global`
 
 ## Aprende construyendo
 

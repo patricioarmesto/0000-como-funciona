@@ -1,7 +1,7 @@
 # ¿Cómo funciona Distributed Lock?
 
 > Ejercicio 0115 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Paralelismo / Concurrencia** | Fecha: **13 Mar 2029 — 13:00 ART** | Repo: `como-funciona/0115-concurrency-lock`
+> Nivel: **Avanzado** | Track: **Paralelismo / Concurrencia** | Repo: `como-funciona/0115-concurrency-lock`
 
 ## Aprende construyendo
 

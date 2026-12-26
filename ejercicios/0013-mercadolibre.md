@@ -1,7 +1,7 @@
 # ¿Cómo funciona Mercado Libre?
 
 > Ejercicio 0013 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **E-commerce / Pagos** | Fecha: **30 Mar 2027 — 13:00 ART** | Repo: `como-funciona/0013-mercadolibre`
+> Nivel: **Inicial** | Track: **E-commerce / Pagos** | Repo: `como-funciona/0013-mercadolibre`
 
 ## Aprende construyendo
 

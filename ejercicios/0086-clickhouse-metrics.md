@@ -1,7 +1,7 @@
 # ¿Cómo funciona Métricas con ClickHouse?
 
 > Ejercicio 0086 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Analytics / ClickHouse** | Fecha: **22 Aug 2028 — 13:00 ART** | Repo: `como-funciona/0086-clickhouse-metrics`
+> Nivel: **Medio** | Track: **Analytics / ClickHouse** | Repo: `como-funciona/0086-clickhouse-metrics`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Adyen?
 
 > Ejercicio 0030 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Pagos** | Fecha: **27 Jul 2027 — 13:00 ART** | Repo: `como-funciona/0030-adyen`
+> Nivel: **Medio** | Track: **Pagos** | Repo: `como-funciona/0030-adyen`
 
 ## Aprende construyendo
 

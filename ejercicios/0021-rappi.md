@@ -1,7 +1,7 @@
 # ¿Cómo funciona Rappi?
 
 > Ejercicio 0021 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Delivery** | Fecha: **25 May 2027 — 13:00 ART** | Repo: `como-funciona/0021-rappi`
+> Nivel: **Inicial** | Track: **Delivery** | Repo: `como-funciona/0021-rappi`
 
 ## Aprende construyendo
 

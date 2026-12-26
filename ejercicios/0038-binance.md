@@ -1,7 +1,7 @@
 # ¿Cómo funciona Binance?
 
 > Ejercicio 0038 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Fintech / Crypto** | Fecha: **21 Sep 2027 — 13:00 ART** | Repo: `como-funciona/0038-binance`
+> Nivel: **Medio** | Track: **Fintech / Crypto** | Repo: `como-funciona/0038-binance`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Logs Estructurados?
 
 > Ejercicio 0237 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Observabilidad** | Fecha: **15 Jul 2031 — 13:00 ART** | Repo: `como-funciona/0237-observability-logs`
+> Nivel: **Inicial** | Track: **Observabilidad** | Repo: `como-funciona/0237-observability-logs`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Passkeys?
 
 > Ejercicio 0213 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Seguridad / Auth** | Fecha: **28 Jan 2031 — 13:00 ART** | Repo: `como-funciona/0213-passkeys`
+> Nivel: **Inicial** | Track: **Seguridad / Auth** | Repo: `como-funciona/0213-passkeys`
 
 ## Aprende construyendo
 

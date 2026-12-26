@@ -1,7 +1,7 @@
 # ¿Cómo funciona Canva?
 
 > Ejercicio 0158 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Diseño** | Fecha: **08 Jan 2030 — 13:00 ART** | Repo: `como-funciona/0158-canva`
+> Nivel: **Medio** | Track: **Diseño** | Repo: `como-funciona/0158-canva`
 
 ## Aprende construyendo
 

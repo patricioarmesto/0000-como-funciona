@@ -1,7 +1,7 @@
 # ¿Cómo funciona Enmascaramiento de PII?
 
 > Ejercicio 0226 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Privacidad / GDPR** | Fecha: **29 Apr 2031 — 13:00 ART** | Repo: `como-funciona/0226-pii-masking`
+> Nivel: **Medio** | Track: **Privacidad / GDPR** | Repo: `como-funciona/0226-pii-masking`
 
 ## Aprende construyendo
 

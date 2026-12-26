@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google Meet?
 
 > Ejercicio 0131 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Video** | Fecha: **03 Jul 2029 — 13:00 ART** | Repo: `como-funciona/0131-google-meet`
+> Nivel: **Avanzado** | Track: **Video** | Repo: `como-funciona/0131-google-meet`
 
 ## Aprende construyendo
 

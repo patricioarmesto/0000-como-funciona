@@ -1,7 +1,7 @@
 # ¿Cómo funciona Netlify?
 
 > Ejercicio 0181 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Platform / Deploy** | Fecha: **18 Jun 2030 — 13:00 ART** | Repo: `como-funciona/0181-netlify`
+> Nivel: **Inicial** | Track: **Platform / Deploy** | Repo: `como-funciona/0181-netlify`
 
 ## Aprende construyendo
 

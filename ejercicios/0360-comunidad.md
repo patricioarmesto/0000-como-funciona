@@ -1,7 +1,7 @@
 # Semana de Comunidad
 
 > Ejercicio 0360 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Comunidad** | Track: **Comunidad** | Fecha: **22 Nov 2033 — 13:00 ART** | Repo: `como-funciona/0360-comunidad`
+> Nivel: **Comunidad** | Track: **Comunidad** | Repo: `como-funciona/0360-comunidad`
 
 ## Aprende construyendo
 

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Traducción Automática?
 
 > Ejercicio 0989 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Fecha: **12 Dec 2045 — 13:00 ART** | Repo: `como-funciona/0989-patron-489-traducción-automática`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0989-patron-489-traducción-automática`
 
 ## Aprende construyendo
 

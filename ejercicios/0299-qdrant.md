@@ -1,7 +1,7 @@
 # ¿Cómo funciona Qdrant?
 
 > Ejercicio 0299 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **IA / Vectores** | Fecha: **21 Sep 2032 — 13:00 ART** | Repo: `como-funciona/0299-qdrant`
+> Nivel: **Avanzado** | Track: **IA / Vectores** | Repo: `como-funciona/0299-qdrant`
 
 ## Aprende construyendo
 

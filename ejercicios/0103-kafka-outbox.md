@@ -1,7 +1,7 @@
 # ¿Cómo funciona Transactional Outbox con Kafka?
 
 > Ejercicio 0103 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Streams / Eventos** | Fecha: **19 Dec 2028 — 13:00 ART** | Repo: `como-funciona/0103-kafka-outbox`
+> Nivel: **Avanzado** | Track: **Streams / Eventos** | Repo: `como-funciona/0103-kafka-outbox`
 
 ## Aprende construyendo
 

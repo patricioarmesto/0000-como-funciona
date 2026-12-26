@@ -1,7 +1,7 @@
 # ¿Cómo funciona Asignación de Drivers?
 
 > Ejercicio 0561 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Seguridad** | Fecha: **29 Sep 2037 — 13:00 ART** | Repo: `como-funciona/0561-patron-168-asignación-de-drivers`
+> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `como-funciona/0561-patron-168-asignación-de-drivers`
 
 ## Aprende construyendo
 
