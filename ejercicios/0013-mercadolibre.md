@@ -11,7 +11,7 @@ Si terminás este ejercicio, entendés cómo funciona Mercado Libre por dentro, 
 
 ## Qué vas a construir
 
-Un prototipo funcional de Mercado Libre, con backend + frontend + infra, que puedas correr con un solo comando:
+Un mini marketplace con publicaciones, búsqueda y stock, con backend + frontend + infra, que puedas correr con un solo comando:
 
 ```bash
 docker compose up
@@ -29,6 +29,8 @@ El caso que lo vende: el ejercicio está diseñado para que el caso difícil ocu
 
 ## Conceptos que ejercitás
 
+- Publicaciones y búsqueda
+- Stock sin sobreventa
 - Idempotency-Key
 - Reservas con Redis
 - Transacciones
@@ -62,14 +64,14 @@ Frontend React
    |
 API (Go)
    |
-Postgres + Redis + Kafka + ClickHouse / Qdrant según track
+Postgres + Redis + Elasticsearch + Kafka + ClickHouse
 ```
 
 Ver `README.md` del repo `0013-mercadolibre` para el diagrama en texto completo de este ejercicio.
 
 ## Stack
 
-Go + React + Postgres + Redis + Kafka + ClickHouse + Docker Compose
+Go + React + Postgres + Redis + Elasticsearch + Kafka + ClickHouse + Docker Compose
 
 Solo tecnologías que están en `docker-compose.yml`. Sin tecnologías de más.
 
