@@ -13,6 +13,6 @@ Cada ejercicio vive en su propio repositorio autocontenido, con nombre `NNNN-slu
 
 **Consequences**
 
-- Hay 1024 repositorios más el índice: el descubrimiento depende de este README y del calendario.
+- Hay 1024 repositorios más el índice: el descubrimiento depende de este README.
 - Los tres comandos de arranque deben ser idénticos en todos los repositorios; cualquier excepción se documenta en el README del ejercicio.
 - Un error de configuración se corrige en un repo y no se propaga automáticamente a los demás.
