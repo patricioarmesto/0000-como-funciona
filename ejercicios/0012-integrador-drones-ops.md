@@ -64,4 +64,4 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 - **Repo:** `como-funciona/0012-integrador-drones-ops`
 - **Índice general:** `../README.md`
-- **Estado:** Por hacer
+- **Estado:** Terminado

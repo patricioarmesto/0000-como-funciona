@@ -21,6 +21,7 @@ Repo 0000-indice — Guía. Empezá acá.
 | 0009 | [0009-twilio](https://github.com/patricioarmesto/0009-twilio) | [ficha](ejercicios/0009-twilio.md) | Terminado |
 | 0010 | [0010-slack](https://github.com/patricioarmesto/0010-slack) | [ficha](ejercicios/0010-slack.md) | Terminado |
 | 0011 | [0011-zipline](https://github.com/patricioarmesto/0011-zipline) | [ficha](ejercicios/0011-zipline.md) | Terminado |
+| 0012 | [0012-integrador-drones-ops](https://github.com/patricioarmesto/0012-integrador-drones-ops) | [ficha](ejercicios/0012-integrador-drones-ops.md) | Terminado |
 
 El resto de los ejercicios todavía no tiene repo.
 
