@@ -1,7 +1,7 @@
 # ¿Cómo funciona Lemon Cash?
 
 > Ejercicio 0033 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Fintech** | Repo: `como-funciona/0033-lemon-cash`
+> Nivel: **Inicial** | Track: **Fintech** | Repo: `patricioarmesto/0033-lemon-cash`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0033-lemon-cash`
+- **Repo:** `patricioarmesto/0033-lemon-cash`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

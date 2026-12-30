@@ -1,7 +1,7 @@
 # ¿Cómo funciona Statsig?
 
 > Ejercicio 0631 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Experimentación** | Repo: `como-funciona/0631-statsig`
+> Nivel: **Avanzado** | Track: **Experimentación** | Repo: `patricioarmesto/0631-statsig`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0631-statsig`
+- **Repo:** `patricioarmesto/0631-statsig`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

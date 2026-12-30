@@ -1,7 +1,7 @@
 # ¿Cómo funciona CockroachDB?
 
 > Ejercicio 0323 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `como-funciona/0323-cockroachdb`
+> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `patricioarmesto/0323-cockroachdb`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0323-cockroachdb`
+- **Repo:** `patricioarmesto/0323-cockroachdb`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

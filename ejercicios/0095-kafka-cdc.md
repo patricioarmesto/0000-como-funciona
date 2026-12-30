@@ -1,7 +1,7 @@
 # ¿Cómo funciona CDC con Kafka?
 
 > Ejercicio 0095 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Streams / Eventos** | Repo: `como-funciona/0095-kafka-cdc`
+> Nivel: **Avanzado** | Track: **Streams / Eventos** | Repo: `patricioarmesto/0095-kafka-cdc`
 
 ## Aprende construyendo
 
@@ -113,6 +113,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0095-kafka-cdc`
+- **Repo:** `patricioarmesto/0095-kafka-cdc`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Apple Pay?
 
 > Ejercicio 0715 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Pagos** | Repo: `como-funciona/0715-apple-pay`
+> Nivel: **Avanzado** | Track: **Pagos** | Repo: `patricioarmesto/0715-apple-pay`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0715-apple-pay`
+- **Repo:** `patricioarmesto/0715-apple-pay`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

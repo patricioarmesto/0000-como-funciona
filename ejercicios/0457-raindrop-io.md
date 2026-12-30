@@ -1,7 +1,7 @@
 # ¿Cómo funciona Raindrop.io?
 
 > Ejercicio 0457 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Contenido** | Repo: `como-funciona/0457-raindrop-io`
+> Nivel: **Inicial** | Track: **Contenido** | Repo: `patricioarmesto/0457-raindrop-io`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0457-raindrop-io`
+- **Repo:** `patricioarmesto/0457-raindrop-io`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

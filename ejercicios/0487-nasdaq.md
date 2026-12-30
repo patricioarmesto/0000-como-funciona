@@ -1,7 +1,7 @@
 # ¿Cómo funciona Nasdaq?
 
 > Ejercicio 0487 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Fintech** | Repo: `como-funciona/0487-nasdaq`
+> Nivel: **Avanzado** | Track: **Fintech** | Repo: `patricioarmesto/0487-nasdaq`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0487-nasdaq`
+- **Repo:** `patricioarmesto/0487-nasdaq`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

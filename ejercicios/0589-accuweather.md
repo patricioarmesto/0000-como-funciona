@@ -1,7 +1,7 @@
 # ¿Cómo funciona AccuWeather?
 
 > Ejercicio 0589 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Contenido** | Repo: `como-funciona/0589-accuweather`
+> Nivel: **Inicial** | Track: **Contenido** | Repo: `patricioarmesto/0589-accuweather`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0589-accuweather`
+- **Repo:** `patricioarmesto/0589-accuweather`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

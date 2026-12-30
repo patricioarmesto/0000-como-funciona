@@ -1,7 +1,7 @@
 # ¿Cómo funciona Checkout.com?
 
 > Ejercicio 0975 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Pagos** | Repo: `como-funciona/0975-checkout-com`
+> Nivel: **Avanzado** | Track: **Pagos** | Repo: `patricioarmesto/0975-checkout-com`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0975-checkout-com`
+- **Repo:** `patricioarmesto/0975-checkout-com`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

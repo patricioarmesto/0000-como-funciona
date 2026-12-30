@@ -1,7 +1,7 @@
 # Integrador: Mazos con financiación
 
 > Ejercicio 0700 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0700-integrador-mazos-con-financiacion`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0700-integrador-mazos-con-financiacion`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0700-integrador-mazos-con-financiacion`
+- **Repo:** `patricioarmesto/0700-integrador-mazos-con-financiacion`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

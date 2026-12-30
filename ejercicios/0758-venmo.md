@@ -1,7 +1,7 @@
 # ¿Cómo funciona Venmo?
 
 > Ejercicio 0758 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Pagos** | Repo: `como-funciona/0758-venmo`
+> Nivel: **Medio** | Track: **Pagos** | Repo: `patricioarmesto/0758-venmo`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0758-venmo`
+- **Repo:** `patricioarmesto/0758-venmo`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Bloom filter?
 
 > Ejercicio 0794 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `como-funciona/0794-bloom-filter`
+> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `patricioarmesto/0794-bloom-filter`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0794-bloom-filter`
+- **Repo:** `patricioarmesto/0794-bloom-filter`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

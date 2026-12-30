@@ -1,7 +1,7 @@
 # ¿Cómo funciona Pub/Sub?
 
 > Ejercicio 0109 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Streams / Eventos** | Repo: `como-funciona/0109-pubsub`
+> Nivel: **Inicial** | Track: **Streams / Eventos** | Repo: `patricioarmesto/0109-pubsub`
 
 ## Aprende construyendo
 
@@ -113,6 +113,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0109-pubsub`
+- **Repo:** `patricioarmesto/0109-pubsub`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

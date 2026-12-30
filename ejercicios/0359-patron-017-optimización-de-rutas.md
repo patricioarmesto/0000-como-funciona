@@ -1,7 +1,7 @@
 # ¿Cómo funciona Optimización de Rutas?
 
 > Ejercicio 0359 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0359-patron-017-optimización-de-rutas`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `patricioarmesto/0359-patron-017-optimización-de-rutas`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0359-patron-017-optimización-de-rutas`
+- **Repo:** `patricioarmesto/0359-patron-017-optimización-de-rutas`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

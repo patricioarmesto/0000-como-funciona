@@ -1,7 +1,7 @@
 # ¿Cómo funciona Forest?
 
 > Ejercicio 0745 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Productividad** | Repo: `como-funciona/0745-forest`
+> Nivel: **Inicial** | Track: **Productividad** | Repo: `patricioarmesto/0745-forest`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0745-forest`
+- **Repo:** `patricioarmesto/0745-forest`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

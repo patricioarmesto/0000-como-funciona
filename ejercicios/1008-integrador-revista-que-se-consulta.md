@@ -1,7 +1,7 @@
 # Integrador: Revista que se consulta
 
 > Ejercicio 1008 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/1008-integrador-revista-que-se-consulta`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/1008-integrador-revista-que-se-consulta`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/1008-integrador-revista-que-se-consulta`
+- **Repo:** `patricioarmesto/1008-integrador-revista-que-se-consulta`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Textos en varios idiomas?
 
 > Ejercicio 0613 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0613-textos-en-varios-idiomas`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `patricioarmesto/0613-textos-en-varios-idiomas`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0613-textos-en-varios-idiomas`
+- **Repo:** `patricioarmesto/0613-textos-en-varios-idiomas`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

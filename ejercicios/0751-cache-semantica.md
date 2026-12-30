@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cache semántica?
 
 > Ejercicio 0751 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **IA / Vectores** | Repo: `como-funciona/0751-cache-semantica`
+> Nivel: **Avanzado** | Track: **IA / Vectores** | Repo: `patricioarmesto/0751-cache-semantica`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0751-cache-semantica`
+- **Repo:** `patricioarmesto/0751-cache-semantica`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

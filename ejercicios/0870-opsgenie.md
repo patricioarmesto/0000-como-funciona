@@ -1,7 +1,7 @@
 # ¿Cómo funciona Opsgenie?
 
 > Ejercicio 0870 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Observabilidad** | Repo: `como-funciona/0870-opsgenie`
+> Nivel: **Medio** | Track: **Observabilidad** | Repo: `patricioarmesto/0870-opsgenie`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0870-opsgenie`
+- **Repo:** `patricioarmesto/0870-opsgenie`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

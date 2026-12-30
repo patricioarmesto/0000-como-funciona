@@ -1,7 +1,7 @@
 # ¿Cómo funciona Datadog?
 
 > Ejercicio 0075 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Observabilidad** | Repo: `como-funciona/0075-datadog`
+> Nivel: **Avanzado** | Track: **Observabilidad** | Repo: `patricioarmesto/0075-datadog`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0075-datadog`
+- **Repo:** `patricioarmesto/0075-datadog`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

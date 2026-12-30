@@ -1,7 +1,7 @@
 # ¿Cómo funciona Wattpad?
 
 > Ejercicio 0605 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Contenido** | Repo: `como-funciona/0605-wattpad`
+> Nivel: **Inicial** | Track: **Contenido** | Repo: `patricioarmesto/0605-wattpad`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0605-wattpad`
+- **Repo:** `patricioarmesto/0605-wattpad`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

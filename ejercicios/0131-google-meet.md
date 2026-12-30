@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google Meet?
 
 > Ejercicio 0131 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Video** | Repo: `como-funciona/0131-google-meet`
+> Nivel: **Avanzado** | Track: **Video** | Repo: `patricioarmesto/0131-google-meet`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0131-google-meet`
+- **Repo:** `patricioarmesto/0131-google-meet`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

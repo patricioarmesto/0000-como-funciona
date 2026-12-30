@@ -1,7 +1,7 @@
 # ¿Cómo funciona Open Policy Agent?
 
 > Ejercicio 0899 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Seguridad / Auth** | Repo: `como-funciona/0899-open-policy-agent`
+> Nivel: **Avanzado** | Track: **Seguridad / Auth** | Repo: `patricioarmesto/0899-open-policy-agent`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0899-open-policy-agent`
+- **Repo:** `patricioarmesto/0899-open-policy-agent`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

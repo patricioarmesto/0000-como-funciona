@@ -1,7 +1,7 @@
 # ¿Cómo funciona Gusto?
 
 > Ejercicio 0663 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Recursos Humanos** | Repo: `como-funciona/0663-gusto`
+> Nivel: **Avanzado** | Track: **Recursos Humanos** | Repo: `patricioarmesto/0663-gusto`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0663-gusto`
+- **Repo:** `patricioarmesto/0663-gusto`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

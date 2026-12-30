@@ -1,7 +1,7 @@
 # Integrador: Clases recomendadas
 
 > Ejercicio 0416 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0416-integrador-clases-recomendadas`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0416-integrador-clases-recomendadas`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0416-integrador-clases-recomendadas`
+- **Repo:** `patricioarmesto/0416-integrador-clases-recomendadas`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

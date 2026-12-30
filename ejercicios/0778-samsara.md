@@ -1,7 +1,7 @@
 # ¿Cómo funciona Samsara?
 
 > Ejercicio 0778 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IoT** | Repo: `como-funciona/0778-samsara`
+> Nivel: **Medio** | Track: **IoT** | Repo: `patricioarmesto/0778-samsara`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0778-samsara`
+- **Repo:** `patricioarmesto/0778-samsara`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

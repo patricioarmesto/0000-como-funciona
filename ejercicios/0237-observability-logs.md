@@ -1,7 +1,7 @@
 # ¿Cómo funciona Logs Estructurados?
 
 > Ejercicio 0237 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Observabilidad** | Repo: `como-funciona/0237-observability-logs`
+> Nivel: **Inicial** | Track: **Observabilidad** | Repo: `patricioarmesto/0237-observability-logs`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0237-observability-logs`
+- **Repo:** `patricioarmesto/0237-observability-logs`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

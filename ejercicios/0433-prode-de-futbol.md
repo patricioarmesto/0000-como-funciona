@@ -1,7 +1,7 @@
 # ¿Cómo funciona Prode de fútbol?
 
 > Ejercicio 0433 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `como-funciona/0433-prode-de-futbol`
+> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `patricioarmesto/0433-prode-de-futbol`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0433-prode-de-futbol`
+- **Repo:** `patricioarmesto/0433-prode-de-futbol`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

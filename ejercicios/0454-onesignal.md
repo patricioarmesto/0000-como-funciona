@@ -1,7 +1,7 @@
 # ¿Cómo funciona OneSignal?
 
 > Ejercicio 0454 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Comunicaciones** | Repo: `como-funciona/0454-onesignal`
+> Nivel: **Medio** | Track: **Comunicaciones** | Repo: `patricioarmesto/0454-onesignal`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0454-onesignal`
+- **Repo:** `patricioarmesto/0454-onesignal`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Looker?
 
 > Ejercicio 0582 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **BI / Reportes** | Repo: `como-funciona/0582-looker`
+> Nivel: **Medio** | Track: **BI / Reportes** | Repo: `patricioarmesto/0582-looker`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0582-looker`
+- **Repo:** `patricioarmesto/0582-looker`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

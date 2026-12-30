@@ -1,7 +1,7 @@
 # Integrador: Descanso con recomendaciones
 
 > Ejercicio 0296 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0296-integrador-descanso-con-ia`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0296-integrador-descanso-con-ia`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0296-integrador-descanso-con-ia`
+- **Repo:** `patricioarmesto/0296-integrador-descanso-con-ia`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

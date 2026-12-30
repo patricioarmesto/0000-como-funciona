@@ -1,7 +1,7 @@
 # ¿Cómo funciona T-digest?
 
 > Ejercicio 0431 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0431-t-digest`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `patricioarmesto/0431-t-digest`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0431-t-digest`
+- **Repo:** `patricioarmesto/0431-t-digest`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

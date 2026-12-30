@@ -1,7 +1,7 @@
 # ¿Cómo funciona Typeform?
 
 > Ejercicio 0125 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Formularios** | Repo: `como-funciona/0125-typeform`
+> Nivel: **Inicial** | Track: **Formularios** | Repo: `patricioarmesto/0125-typeform`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0125-typeform`
+- **Repo:** `patricioarmesto/0125-typeform`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

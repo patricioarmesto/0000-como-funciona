@@ -1,7 +1,7 @@
 # ¿Cómo funciona TimescaleDB?
 
 > Ejercicio 0742 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Bases de Datos** | Repo: `como-funciona/0742-timescaledb`
+> Nivel: **Medio** | Track: **Bases de Datos** | Repo: `patricioarmesto/0742-timescaledb`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0742-timescaledb`
+- **Repo:** `patricioarmesto/0742-timescaledb`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

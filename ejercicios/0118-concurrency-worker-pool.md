@@ -1,7 +1,7 @@
 # ¿Cómo funciona Worker Pool?
 
 > Ejercicio 0118 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Paralelismo / Concurrencia** | Repo: `como-funciona/0118-concurrency-worker-pool`
+> Nivel: **Medio** | Track: **Paralelismo / Concurrencia** | Repo: `patricioarmesto/0118-concurrency-worker-pool`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0118-concurrency-worker-pool`
+- **Repo:** `patricioarmesto/0118-concurrency-worker-pool`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

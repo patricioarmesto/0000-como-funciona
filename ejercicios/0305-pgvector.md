@@ -1,7 +1,7 @@
 # ¿Cómo funciona pgvector?
 
 > Ejercicio 0305 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **IA / Vectores** | Repo: `como-funciona/0305-pgvector`
+> Nivel: **Inicial** | Track: **IA / Vectores** | Repo: `patricioarmesto/0305-pgvector`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0305-pgvector`
+- **Repo:** `patricioarmesto/0305-pgvector`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

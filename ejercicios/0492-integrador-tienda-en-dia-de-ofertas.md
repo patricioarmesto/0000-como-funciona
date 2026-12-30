@@ -1,7 +1,7 @@
 # Integrador: Tienda en día de ofertas
 
 > Ejercicio 0492 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0492-integrador-tienda-en-dia-de-ofertas`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0492-integrador-tienda-en-dia-de-ofertas`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0492-integrador-tienda-en-dia-de-ofertas`
+- **Repo:** `patricioarmesto/0492-integrador-tienda-en-dia-de-ofertas`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

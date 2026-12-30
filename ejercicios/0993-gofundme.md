@@ -1,7 +1,7 @@
 # ¿Cómo funciona GoFundMe?
 
 > Ejercicio 0993 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Pagos** | Repo: `como-funciona/0993-gofundme`
+> Nivel: **Inicial** | Track: **Pagos** | Repo: `patricioarmesto/0993-gofundme`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0993-gofundme`
+- **Repo:** `patricioarmesto/0993-gofundme`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

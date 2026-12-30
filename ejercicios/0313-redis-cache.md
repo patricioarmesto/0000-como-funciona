@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cache con Redis?
 
 > Ejercicio 0313 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Cache** | Repo: `como-funciona/0313-redis-cache`
+> Nivel: **Inicial** | Track: **Cache** | Repo: `patricioarmesto/0313-redis-cache`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0313-redis-cache`
+- **Repo:** `patricioarmesto/0313-redis-cache`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

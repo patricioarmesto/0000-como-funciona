@@ -1,7 +1,7 @@
 # Integrador: Catálogo que aprende a ordenarse
 
 > Ejercicio 0504 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0504-integrador-catalogo-que-aprende-a-ordenarse`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0504-integrador-catalogo-que-aprende-a-ordenarse`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0504-integrador-catalogo-que-aprende-a-ordenarse`
+- **Repo:** `patricioarmesto/0504-integrador-catalogo-que-aprende-a-ordenarse`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

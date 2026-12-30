@@ -1,7 +1,7 @@
 # ¿Cómo funciona Optimizely?
 
 > Ejercicio 0890 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Experimentación** | Repo: `como-funciona/0890-optimizely`
+> Nivel: **Medio** | Track: **Experimentación** | Repo: `patricioarmesto/0890-optimizely`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0890-optimizely`
+- **Repo:** `patricioarmesto/0890-optimizely`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

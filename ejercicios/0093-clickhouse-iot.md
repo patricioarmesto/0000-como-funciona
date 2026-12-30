@@ -1,7 +1,7 @@
 # ¿Cómo funciona IoT con ClickHouse?
 
 > Ejercicio 0093 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Analytics / ClickHouse** | Repo: `como-funciona/0093-clickhouse-iot`
+> Nivel: **Inicial** | Track: **Analytics / ClickHouse** | Repo: `patricioarmesto/0093-clickhouse-iot`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0093-clickhouse-iot`
+- **Repo:** `patricioarmesto/0093-clickhouse-iot`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

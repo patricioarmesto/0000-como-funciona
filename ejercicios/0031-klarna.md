@@ -1,7 +1,7 @@
 # ¿Cómo funciona Klarna?
 
 > Ejercicio 0031 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Pagos** | Repo: `como-funciona/0031-klarna`
+> Nivel: **Avanzado** | Track: **Pagos** | Repo: `patricioarmesto/0031-klarna`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0031-klarna`
+- **Repo:** `patricioarmesto/0031-klarna`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

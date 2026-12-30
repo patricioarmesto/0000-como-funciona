@@ -1,7 +1,7 @@
 # ¿Cómo funciona VirusTotal?
 
 > Ejercicio 0782 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Seguridad** | Repo: `como-funciona/0782-virustotal`
+> Nivel: **Medio** | Track: **Seguridad** | Repo: `patricioarmesto/0782-virustotal`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0782-virustotal`
+- **Repo:** `patricioarmesto/0782-virustotal`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

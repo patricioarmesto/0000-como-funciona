@@ -1,7 +1,7 @@
 # ¿Cómo funciona Resumen Semanal?
 
 > Ejercicio 0373 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0373-patron-027-resumen-semanal`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `patricioarmesto/0373-patron-027-resumen-semanal`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0373-patron-027-resumen-semanal`
+- **Repo:** `patricioarmesto/0373-patron-027-resumen-semanal`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

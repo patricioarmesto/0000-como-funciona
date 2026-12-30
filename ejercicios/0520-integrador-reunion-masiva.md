@@ -1,7 +1,7 @@
 # Integrador: Reunión masiva
 
 > Ejercicio 0520 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0520-integrador-reunion-masiva`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0520-integrador-reunion-masiva`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0520-integrador-reunion-masiva`
+- **Repo:** `patricioarmesto/0520-integrador-reunion-masiva`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Tutoría por encargo
 
 > Ejercicio 0832 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0832-integrador-tutoria-por-encargo`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0832-integrador-tutoria-por-encargo`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0832-integrador-tutoria-por-encargo`
+- **Repo:** `patricioarmesto/0832-integrador-tutoria-por-encargo`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

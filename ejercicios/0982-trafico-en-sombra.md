@@ -1,7 +1,7 @@
 # ¿Cómo funciona Tráfico en sombra?
 
 > Ejercicio 0982 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `como-funciona/0982-trafico-en-sombra`
+> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `patricioarmesto/0982-trafico-en-sombra`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0982-trafico-en-sombra`
+- **Repo:** `patricioarmesto/0982-trafico-en-sombra`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

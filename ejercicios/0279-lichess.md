@@ -1,7 +1,7 @@
 # ¿Cómo funciona Lichess?
 
 > Ejercicio 0279 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Juegos** | Repo: `como-funciona/0279-lichess`
+> Nivel: **Avanzado** | Track: **Juegos** | Repo: `patricioarmesto/0279-lichess`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0279-lichess`
+- **Repo:** `patricioarmesto/0279-lichess`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

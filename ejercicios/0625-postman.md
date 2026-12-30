@@ -1,7 +1,7 @@
 # ¿Cómo funciona Postman?
 
 > Ejercicio 0625 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Platform / DevTools** | Repo: `como-funciona/0625-postman`
+> Nivel: **Inicial** | Track: **Platform / DevTools** | Repo: `patricioarmesto/0625-postman`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0625-postman`
+- **Repo:** `patricioarmesto/0625-postman`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

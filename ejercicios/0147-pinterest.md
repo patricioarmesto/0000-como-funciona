@@ -1,7 +1,7 @@
 # ¿Cómo funciona Pinterest?
 
 > Ejercicio 0147 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Social** | Repo: `como-funciona/0147-pinterest`
+> Nivel: **Avanzado** | Track: **Social** | Repo: `patricioarmesto/0147-pinterest`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0147-pinterest`
+- **Repo:** `patricioarmesto/0147-pinterest`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona CDC con ClickHouse?
 
 > Ejercicio 0083 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Analytics / ClickHouse** | Repo: `como-funciona/0083-clickhouse-cdc`
+> Nivel: **Avanzado** | Track: **Analytics / ClickHouse** | Repo: `patricioarmesto/0083-clickhouse-cdc`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0083-clickhouse-cdc`
+- **Repo:** `patricioarmesto/0083-clickhouse-cdc`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

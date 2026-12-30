@@ -1,7 +1,7 @@
 # ¿Cómo funciona Render?
 
 > Ejercicio 0185 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Platform / Deploy** | Repo: `como-funciona/0185-render`
+> Nivel: **Inicial** | Track: **Platform / Deploy** | Repo: `patricioarmesto/0185-render`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0185-render`
+- **Repo:** `patricioarmesto/0185-render`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

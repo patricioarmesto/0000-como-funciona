@@ -1,7 +1,7 @@
 # ¿Cómo funciona Locust?
 
 > Ejercicio 0230 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Testing / Carga** | Repo: `como-funciona/0230-locust`
+> Nivel: **Medio** | Track: **Testing / Carga** | Repo: `patricioarmesto/0230-locust`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0230-locust`
+- **Repo:** `patricioarmesto/0230-locust`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

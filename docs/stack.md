@@ -11,6 +11,7 @@ Todos los ejercicios usan el mismo stack. La decisión permite que una persona q
 | Kafka | Eventos | Historial durable de cambios, replay y comunicación entre servicios. |
 | ClickHouse | Analítica | Agregaciones, reportes y consultas sobre grandes volúmenes de eventos. |
 | Qdrant | Vectores | Búsqueda semántica, recomendaciones y RAG. |
+| Elasticsearch | Búsqueda de texto | Búsqueda por texto con relevancia y filtros sobre un catálogo. |
 | Docker Compose | Entorno local | Levantar y apagar el ejercicio completo con un comando. |
 
 ## Por qué Go donde se pueda
@@ -46,6 +47,7 @@ El stack fijo no implica usarlo completo. Cada ejercicio incluye solo lo que su 
 | Kafka | No hay dos consumidores interesados en el mismo cambio. |
 | ClickHouse | El volumen y las agregaciones se resuelven en Postgres. |
 | Qdrant | No hay búsqueda por similitud ni recuperación semántica. |
+| Elasticsearch | La búsqueda de texto se resuelve en Postgres. |
 | Python | No hay ningún paso de IA en el flujo. |
 
 Agregar un componente sin una señal clara es una decisión de diseño que hay que justificar en un ADR, igual que agregarlo con una señal clara.

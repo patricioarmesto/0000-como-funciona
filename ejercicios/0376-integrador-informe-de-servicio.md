@@ -1,7 +1,7 @@
 # Integrador: Informe de servicio
 
 > Ejercicio 0376 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0376-integrador-informe-de-servicio`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0376-integrador-informe-de-servicio`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0376-integrador-informe-de-servicio`
+- **Repo:** `patricioarmesto/0376-integrador-informe-de-servicio`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

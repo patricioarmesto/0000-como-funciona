@@ -1,7 +1,7 @@
 # ¿Cómo funciona Prefect?
 
 > Ejercicio 0681 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Datos / Pipelines** | Repo: `como-funciona/0681-prefect`
+> Nivel: **Inicial** | Track: **Datos / Pipelines** | Repo: `patricioarmesto/0681-prefect`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0681-prefect`
+- **Repo:** `patricioarmesto/0681-prefect`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Sidekiq?
 
 > Ejercicio 0638 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Streams / Eventos** | Repo: `como-funciona/0638-sidekiq`
+> Nivel: **Medio** | Track: **Streams / Eventos** | Repo: `patricioarmesto/0638-sidekiq`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0638-sidekiq`
+- **Repo:** `patricioarmesto/0638-sidekiq`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

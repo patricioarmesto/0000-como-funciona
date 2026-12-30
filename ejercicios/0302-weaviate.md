@@ -1,7 +1,7 @@
 # ¿Cómo funciona Weaviate?
 
 > Ejercicio 0302 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / Vectores** | Repo: `como-funciona/0302-weaviate`
+> Nivel: **Medio** | Track: **IA / Vectores** | Repo: `patricioarmesto/0302-weaviate`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0302-weaviate`
+- **Repo:** `patricioarmesto/0302-weaviate`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Ahorro que se ve en la factura interna
 
 > Ejercicio 0248 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0248-integrador-ahorro-que-se-cobra`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0248-integrador-ahorro-que-se-cobra`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0248-integrador-ahorro-que-se-cobra`
+- **Repo:** `patricioarmesto/0248-integrador-ahorro-que-se-cobra`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

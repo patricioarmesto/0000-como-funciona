@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google Translate?
 
 > Ejercicio 0974 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / Texto** | Repo: `como-funciona/0974-google-translate`
+> Nivel: **Medio** | Track: **IA / Texto** | Repo: `patricioarmesto/0974-google-translate`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0974-google-translate`
+- **Repo:** `patricioarmesto/0974-google-translate`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Kafka Streams?
 
 > Ejercicio 0106 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Streams / Eventos** | Repo: `como-funciona/0106-kafka-streams`
+> Nivel: **Medio** | Track: **Streams / Eventos** | Repo: `patricioarmesto/0106-kafka-streams`
 
 ## Aprende construyendo
 
@@ -113,6 +113,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0106-kafka-streams`
+- **Repo:** `patricioarmesto/0106-kafka-streams`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

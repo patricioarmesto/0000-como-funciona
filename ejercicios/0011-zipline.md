@@ -1,7 +1,7 @@
 # ¿Cómo funciona Zipline?
 
 > Ejercicio 0011 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Logística / Drones** | Repo: `como-funciona/0011-zipline`
+> Nivel: **Avanzado** | Track: **Logística / Drones** | Repo: `patricioarmesto/0011-zipline`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0011-zipline`
+- **Repo:** `patricioarmesto/0011-zipline`
 - **Índice general:** `../README.md`
 - **Estado:** Terminado

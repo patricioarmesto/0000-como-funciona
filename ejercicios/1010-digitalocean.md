@@ -1,7 +1,7 @@
 # ¿Cómo funciona DigitalOcean?
 
 > Ejercicio 1010 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / Deploy** | Repo: `como-funciona/1010-digitalocean`
+> Nivel: **Medio** | Track: **Platform / Deploy** | Repo: `patricioarmesto/1010-digitalocean`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/1010-digitalocean`
+- **Repo:** `patricioarmesto/1010-digitalocean`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

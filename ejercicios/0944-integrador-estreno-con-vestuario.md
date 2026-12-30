@@ -1,7 +1,7 @@
 # Integrador: Estreno con vestuario
 
 > Ejercicio 0944 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0944-integrador-estreno-con-vestuario`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0944-integrador-estreno-con-vestuario`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0944-integrador-estreno-con-vestuario`
+- **Repo:** `patricioarmesto/0944-integrador-estreno-con-vestuario`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

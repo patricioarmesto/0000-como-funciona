@@ -1,7 +1,7 @@
 # ¿Cómo funciona Bitwarden?
 
 > Ejercicio 0862 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Seguridad** | Repo: `como-funciona/0862-bitwarden`
+> Nivel: **Medio** | Track: **Seguridad** | Repo: `patricioarmesto/0862-bitwarden`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0862-bitwarden`
+- **Repo:** `patricioarmesto/0862-bitwarden`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

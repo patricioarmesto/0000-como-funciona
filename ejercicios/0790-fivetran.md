@@ -1,7 +1,7 @@
 # ¿Cómo funciona Fivetran?
 
 > Ejercicio 0790 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Datos / Pipelines** | Repo: `como-funciona/0790-fivetran`
+> Nivel: **Medio** | Track: **Datos / Pipelines** | Repo: `patricioarmesto/0790-fivetran`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0790-fivetran`
+- **Repo:** `patricioarmesto/0790-fivetran`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

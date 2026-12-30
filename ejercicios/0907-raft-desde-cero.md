@@ -1,7 +1,7 @@
 # ¿Cómo funciona Raft desde cero?
 
 > Ejercicio 0907 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/0907-raft-desde-cero`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `patricioarmesto/0907-raft-desde-cero`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0907-raft-desde-cero`
+- **Repo:** `patricioarmesto/0907-raft-desde-cero`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Retool?
 
 > Ejercicio 0942 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / DevTools** | Repo: `como-funciona/0942-retool`
+> Nivel: **Medio** | Track: **Platform / DevTools** | Repo: `patricioarmesto/0942-retool`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0942-retool`
+- **Repo:** `patricioarmesto/0942-retool`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

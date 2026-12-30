@@ -1,7 +1,7 @@
 # ¿Cómo funciona Webflow?
 
 > Ejercicio 0394 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Contenido** | Repo: `como-funciona/0394-webflow`
+> Nivel: **Medio** | Track: **Contenido** | Repo: `patricioarmesto/0394-webflow`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0394-webflow`
+- **Repo:** `patricioarmesto/0394-webflow`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

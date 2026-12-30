@@ -1,7 +1,7 @@
 # Integrador: Búsqueda híbrida
 
 > Ejercicio 0308 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0308-integrador-busqueda-hibrida`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0308-integrador-busqueda-hibrida`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0308-integrador-busqueda-hibrida`
+- **Repo:** `patricioarmesto/0308-integrador-busqueda-hibrida`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

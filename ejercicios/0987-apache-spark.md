@@ -1,7 +1,7 @@
 # ¿Cómo funciona Apache Spark?
 
 > Ejercicio 0987 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Datos / Pipelines** | Repo: `como-funciona/0987-apache-spark`
+> Nivel: **Avanzado** | Track: **Datos / Pipelines** | Repo: `patricioarmesto/0987-apache-spark`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0987-apache-spark`
+- **Repo:** `patricioarmesto/0987-apache-spark`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

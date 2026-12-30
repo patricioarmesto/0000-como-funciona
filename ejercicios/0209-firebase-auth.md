@@ -1,7 +1,7 @@
 # ¿Cómo funciona Firebase Auth?
 
 > Ejercicio 0209 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Seguridad / Auth** | Repo: `como-funciona/0209-firebase-auth`
+> Nivel: **Inicial** | Track: **Seguridad / Auth** | Repo: `patricioarmesto/0209-firebase-auth`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0209-firebase-auth`
+- **Repo:** `patricioarmesto/0209-firebase-auth`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

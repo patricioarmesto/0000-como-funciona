@@ -1,7 +1,7 @@
 # ¿Cómo funciona ConvertKit?
 
 > Ejercicio 0537 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Marketing** | Repo: `como-funciona/0537-convertkit`
+> Nivel: **Inicial** | Track: **Marketing** | Repo: `patricioarmesto/0537-convertkit`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0537-convertkit`
+- **Repo:** `patricioarmesto/0537-convertkit`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

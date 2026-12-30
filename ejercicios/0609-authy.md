@@ -1,7 +1,7 @@
 # ¿Cómo funciona Authy?
 
 > Ejercicio 0609 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Seguridad / Auth** | Repo: `como-funciona/0609-authy`
+> Nivel: **Inicial** | Track: **Seguridad / Auth** | Repo: `patricioarmesto/0609-authy`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0609-authy`
+- **Repo:** `patricioarmesto/0609-authy`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

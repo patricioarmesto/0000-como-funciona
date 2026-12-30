@@ -1,7 +1,7 @@
 # Integrador: Asistente de investigación
 
 > Ejercicio 0044 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0044-integrador-asistente-investigacion`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0044-integrador-asistente-investigacion`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0044-integrador-asistente-investigacion`
+- **Repo:** `patricioarmesto/0044-integrador-asistente-investigacion`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

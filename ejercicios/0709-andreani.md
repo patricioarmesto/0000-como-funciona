@@ -1,7 +1,7 @@
 # ¿Cómo funciona Andreani?
 
 > Ejercicio 0709 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Logística** | Repo: `como-funciona/0709-andreani`
+> Nivel: **Inicial** | Track: **Logística** | Repo: `patricioarmesto/0709-andreani`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0709-andreani`
+- **Repo:** `patricioarmesto/0709-andreani`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

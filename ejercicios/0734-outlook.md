@@ -1,7 +1,7 @@
 # ¿Cómo funciona Outlook?
 
 > Ejercicio 0734 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Productividad** | Repo: `como-funciona/0734-outlook`
+> Nivel: **Medio** | Track: **Productividad** | Repo: `patricioarmesto/0734-outlook`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0734-outlook`
+- **Repo:** `patricioarmesto/0734-outlook`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

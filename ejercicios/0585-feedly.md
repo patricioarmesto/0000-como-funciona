@@ -1,7 +1,7 @@
 # ¿Cómo funciona Feedly?
 
 > Ejercicio 0585 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Contenido** | Repo: `como-funciona/0585-feedly`
+> Nivel: **Inicial** | Track: **Contenido** | Repo: `patricioarmesto/0585-feedly`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0585-feedly`
+- **Repo:** `patricioarmesto/0585-feedly`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

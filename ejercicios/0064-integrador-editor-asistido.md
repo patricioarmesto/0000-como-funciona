@@ -1,7 +1,7 @@
 # Integrador: Editor asistido de punta a punta
 
 > Ejercicio 0064 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0064-integrador-editor-asistido`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0064-integrador-editor-asistido`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0064-integrador-editor-asistido`
+- **Repo:** `patricioarmesto/0064-integrador-editor-asistido`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

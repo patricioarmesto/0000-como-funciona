@@ -1,7 +1,7 @@
 # ¿Cómo funciona Árbol de categorías?
 
 > Ejercicio 0501 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0501-arbol-de-categorias`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `patricioarmesto/0501-arbol-de-categorias`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0501-arbol-de-categorias`
+- **Repo:** `patricioarmesto/0501-arbol-de-categorias`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

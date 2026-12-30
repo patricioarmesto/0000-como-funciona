@@ -1,7 +1,7 @@
 # ¿Cómo funciona WAL y recuperación?
 
 > Ejercicio 0619 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/0619-wal-y-recuperacion`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `patricioarmesto/0619-wal-y-recuperacion`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0619-wal-y-recuperacion`
+- **Repo:** `patricioarmesto/0619-wal-y-recuperacion`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

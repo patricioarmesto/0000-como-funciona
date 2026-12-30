@@ -1,7 +1,7 @@
 # Integrador: Gastos por lote nocturno
 
 > Ejercicio 0624 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0624-integrador-gastos-por-lote-nocturno`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0624-integrador-gastos-por-lote-nocturno`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0624-integrador-gastos-por-lote-nocturno`
+- **Repo:** `patricioarmesto/0624-integrador-gastos-por-lote-nocturno`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

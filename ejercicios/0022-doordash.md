@@ -1,7 +1,7 @@
 # ¿Cómo funciona DoorDash?
 
 > Ejercicio 0022 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Delivery** | Repo: `como-funciona/0022-doordash`
+> Nivel: **Medio** | Track: **Delivery** | Repo: `patricioarmesto/0022-doordash`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0022-doordash`
+- **Repo:** `patricioarmesto/0022-doordash`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

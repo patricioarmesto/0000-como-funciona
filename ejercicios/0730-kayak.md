@@ -1,7 +1,7 @@
 # ¿Cómo funciona KAYAK?
 
 > Ejercicio 0730 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Viajes** | Repo: `como-funciona/0730-kayak`
+> Nivel: **Medio** | Track: **Viajes** | Repo: `patricioarmesto/0730-kayak`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0730-kayak`
+- **Repo:** `patricioarmesto/0730-kayak`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

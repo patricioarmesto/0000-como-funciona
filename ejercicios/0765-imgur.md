@@ -1,7 +1,7 @@
 # ¿Cómo funciona Imgur?
 
 > Ejercicio 0765 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Imágenes** | Repo: `como-funciona/0765-imgur`
+> Nivel: **Inicial** | Track: **Imágenes** | Repo: `patricioarmesto/0765-imgur`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0765-imgur`
+- **Repo:** `patricioarmesto/0765-imgur`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

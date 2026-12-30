@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cron Distribuido?
 
 > Ejercicio 0122 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Paralelismo / Concurrencia** | Repo: `como-funciona/0122-concurrency-cron`
+> Nivel: **Medio** | Track: **Paralelismo / Concurrencia** | Repo: `patricioarmesto/0122-concurrency-cron`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0122-concurrency-cron`
+- **Repo:** `patricioarmesto/0122-concurrency-cron`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

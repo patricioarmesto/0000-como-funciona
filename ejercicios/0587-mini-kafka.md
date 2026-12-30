@@ -1,7 +1,7 @@
 # ¿Cómo funciona Mini Kafka?
 
 > Ejercicio 0587 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Streams / Eventos** | Repo: `como-funciona/0587-mini-kafka`
+> Nivel: **Avanzado** | Track: **Streams / Eventos** | Repo: `patricioarmesto/0587-mini-kafka`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0587-mini-kafka`
+- **Repo:** `patricioarmesto/0587-mini-kafka`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

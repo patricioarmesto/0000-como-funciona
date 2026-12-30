@@ -1,7 +1,7 @@
 # ¿Cómo funciona DuckDB?
 
 > Ejercicio 1006 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Datos / Warehouse** | Repo: `como-funciona/1006-duckdb`
+> Nivel: **Medio** | Track: **Datos / Warehouse** | Repo: `patricioarmesto/1006-duckdb`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/1006-duckdb`
+- **Repo:** `patricioarmesto/1006-duckdb`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

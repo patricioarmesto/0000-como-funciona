@@ -1,7 +1,7 @@
 # ¿Cómo funciona Enmascaramiento de PII?
 
 > Ejercicio 0226 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Privacidad / GDPR** | Repo: `como-funciona/0226-pii-masking`
+> Nivel: **Medio** | Track: **Privacidad / GDPR** | Repo: `patricioarmesto/0226-pii-masking`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0226-pii-masking`
+- **Repo:** `patricioarmesto/0226-pii-masking`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

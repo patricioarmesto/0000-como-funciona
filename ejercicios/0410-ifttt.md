@@ -1,7 +1,7 @@
 # ¿Cómo funciona IFTTT?
 
 > Ejercicio 0410 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Automatización** | Repo: `como-funciona/0410-ifttt`
+> Nivel: **Medio** | Track: **Automatización** | Repo: `patricioarmesto/0410-ifttt`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0410-ifttt`
+- **Repo:** `patricioarmesto/0410-ifttt`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

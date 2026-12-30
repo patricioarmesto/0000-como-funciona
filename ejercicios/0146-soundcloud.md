@@ -1,7 +1,7 @@
 # ¿Cómo funciona SoundCloud?
 
 > Ejercicio 0146 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Música** | Repo: `como-funciona/0146-soundcloud`
+> Nivel: **Medio** | Track: **Música** | Repo: `patricioarmesto/0146-soundcloud`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0146-soundcloud`
+- **Repo:** `patricioarmesto/0146-soundcloud`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona LiveKit?
 
 > Ejercicio 0335 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Realtime** | Repo: `como-funciona/0335-livekit`
+> Nivel: **Avanzado** | Track: **Realtime** | Repo: `patricioarmesto/0335-livekit`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0335-livekit`
+- **Repo:** `patricioarmesto/0335-livekit`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

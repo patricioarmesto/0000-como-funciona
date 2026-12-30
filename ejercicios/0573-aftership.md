@@ -1,7 +1,7 @@
 # ¿Cómo funciona AfterShip?
 
 > Ejercicio 0573 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Logística** | Repo: `como-funciona/0573-aftership`
+> Nivel: **Inicial** | Track: **Logística** | Repo: `patricioarmesto/0573-aftership`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0573-aftership`
+- **Repo:** `patricioarmesto/0573-aftership`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

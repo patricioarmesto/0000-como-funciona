@@ -1,7 +1,7 @@
 # ¿Cómo funciona DynamoDB?
 
 > Ejercicio 0583 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `como-funciona/0583-dynamodb`
+> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `patricioarmesto/0583-dynamodb`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0583-dynamodb`
+- **Repo:** `patricioarmesto/0583-dynamodb`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

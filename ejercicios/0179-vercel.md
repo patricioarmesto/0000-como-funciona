@@ -1,7 +1,7 @@
 # ¿Cómo funciona Vercel?
 
 > Ejercicio 0179 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / Deploy** | Repo: `como-funciona/0179-vercel`
+> Nivel: **Avanzado** | Track: **Platform / Deploy** | Repo: `patricioarmesto/0179-vercel`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0179-vercel`
+- **Repo:** `patricioarmesto/0179-vercel`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

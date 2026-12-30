@@ -1,7 +1,7 @@
 # ¿Cómo funciona Detección de Anomalías?
 
 > Ejercicio 0353 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `como-funciona/0353-patron-012-detección-de-anomalías`
+> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `patricioarmesto/0353-patron-012-detección-de-anomalías`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0353-patron-012-detección-de-anomalías`
+- **Repo:** `patricioarmesto/0353-patron-012-detección-de-anomalías`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Fiverr?
 
 > Ejercicio 0981 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **E-commerce** | Repo: `como-funciona/0981-fiverr`
+> Nivel: **Inicial** | Track: **E-commerce** | Repo: `patricioarmesto/0981-fiverr`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0981-fiverr`
+- **Repo:** `patricioarmesto/0981-fiverr`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

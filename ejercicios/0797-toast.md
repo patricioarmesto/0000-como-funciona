@@ -1,7 +1,7 @@
 # ¿Cómo funciona Toast?
 
 > Ejercicio 0797 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Delivery** | Repo: `como-funciona/0797-toast`
+> Nivel: **Inicial** | Track: **Delivery** | Repo: `patricioarmesto/0797-toast`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0797-toast`
+- **Repo:** `patricioarmesto/0797-toast`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

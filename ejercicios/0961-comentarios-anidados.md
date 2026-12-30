@@ -1,7 +1,7 @@
 # ¿Cómo funciona Comentarios anidados?
 
 > Ejercicio 0961 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `como-funciona/0961-comentarios-anidados`
+> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `patricioarmesto/0961-comentarios-anidados`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0961-comentarios-anidados`
+- **Repo:** `patricioarmesto/0961-comentarios-anidados`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona OpenAI Gym?
 
 > Ejercicio 0058 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / Harness Engineering** | Repo: `como-funciona/0058-openai-gym`
+> Nivel: **Medio** | Track: **IA / Harness Engineering** | Repo: `patricioarmesto/0058-openai-gym`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0058-openai-gym`
+- **Repo:** `patricioarmesto/0058-openai-gym`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

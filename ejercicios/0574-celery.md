@@ -1,7 +1,7 @@
 # ¿Cómo funciona Celery?
 
 > Ejercicio 0574 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Streams / Eventos** | Repo: `como-funciona/0574-celery`
+> Nivel: **Medio** | Track: **Streams / Eventos** | Repo: `patricioarmesto/0574-celery`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0574-celery`
+- **Repo:** `patricioarmesto/0574-celery`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

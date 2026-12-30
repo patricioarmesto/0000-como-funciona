@@ -1,7 +1,7 @@
 # ¿Cómo funciona Días hábiles?
 
 > Ejercicio 0869 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0869-dias-habiles`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `patricioarmesto/0869-dias-habiles`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0869-dias-habiles`
+- **Repo:** `patricioarmesto/0869-dias-habiles`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona GitHub?
 
 > Ejercicio 0403 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / DevTools** | Repo: `como-funciona/0403-github`
+> Nivel: **Avanzado** | Track: **Platform / DevTools** | Repo: `patricioarmesto/0403-github`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0403-github`
+- **Repo:** `patricioarmesto/0403-github`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

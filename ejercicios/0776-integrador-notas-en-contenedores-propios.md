@@ -1,7 +1,7 @@
 # Integrador: Notas en contenedores propios
 
 > Ejercicio 0776 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0776-integrador-notas-en-contenedores-propios`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0776-integrador-notas-en-contenedores-propios`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0776-integrador-notas-en-contenedores-propios`
+- **Repo:** `patricioarmesto/0776-integrador-notas-en-contenedores-propios`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Blog financiero automático
 
 > Ejercicio 0412 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0412-integrador-blog-financiero-automatico`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0412-integrador-blog-financiero-automatico`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0412-integrador-blog-financiero-automatico`
+- **Repo:** `patricioarmesto/0412-integrador-blog-financiero-automatico`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

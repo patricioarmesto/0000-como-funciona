@@ -1,7 +1,7 @@
 # Integrador: Hospedaje con aprobación
 
 > Ejercicio 0936 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0936-integrador-hospedaje-con-aprobacion`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0936-integrador-hospedaje-con-aprobacion`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0936-integrador-hospedaje-con-aprobacion`
+- **Repo:** `patricioarmesto/0936-integrador-hospedaje-con-aprobacion`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

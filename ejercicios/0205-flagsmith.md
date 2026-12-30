@@ -1,7 +1,7 @@
 # ¿Cómo funciona Flagsmith?
 
 > Ejercicio 0205 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Platform / Feature Flags** | Repo: `como-funciona/0205-flagsmith`
+> Nivel: **Inicial** | Track: **Platform / Feature Flags** | Repo: `patricioarmesto/0205-flagsmith`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0205-flagsmith`
+- **Repo:** `patricioarmesto/0205-flagsmith`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

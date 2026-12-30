@@ -1,7 +1,7 @@
 # ¿Cómo funciona Rate Limiter Avanzado?
 
 > Ejercicio 0338 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `como-funciona/0338-patron-001-rate-limiter-avanzado`
+> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `patricioarmesto/0338-patron-001-rate-limiter-avanzado`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0338-patron-001-rate-limiter-avanzado`
+- **Repo:** `patricioarmesto/0338-patron-001-rate-limiter-avanzado`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

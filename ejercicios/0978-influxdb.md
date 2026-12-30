@@ -1,7 +1,7 @@
 # ¿Cómo funciona InfluxDB?
 
 > Ejercicio 0978 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Bases de Datos** | Repo: `como-funciona/0978-influxdb`
+> Nivel: **Medio** | Track: **Bases de Datos** | Repo: `patricioarmesto/0978-influxdb`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0978-influxdb`
+- **Repo:** `patricioarmesto/0978-influxdb`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

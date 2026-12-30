@@ -1,7 +1,7 @@
 # ¿Cómo funciona HelloFresh?
 
 > Ejercicio 0714 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **E-commerce** | Repo: `como-funciona/0714-hellofresh`
+> Nivel: **Medio** | Track: **E-commerce** | Repo: `patricioarmesto/0714-hellofresh`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0714-hellofresh`
+- **Repo:** `patricioarmesto/0714-hellofresh`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

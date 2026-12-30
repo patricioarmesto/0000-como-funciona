@@ -1,7 +1,7 @@
 # ¿Cómo funciona Khan Academy?
 
 > Ejercicio 0283 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Educación** | Repo: `como-funciona/0283-khan-academy`
+> Nivel: **Avanzado** | Track: **Educación** | Repo: `patricioarmesto/0283-khan-academy`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0283-khan-academy`
+- **Repo:** `patricioarmesto/0283-khan-academy`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

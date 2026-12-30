@@ -1,7 +1,7 @@
 # ¿Cómo funciona CrewAI?
 
 > Ejercicio 0053 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **IA / Agentes** | Repo: `como-funciona/0053-crewai`
+> Nivel: **Inicial** | Track: **IA / Agentes** | Repo: `patricioarmesto/0053-crewai`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0053-crewai`
+- **Repo:** `patricioarmesto/0053-crewai`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

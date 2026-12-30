@@ -1,7 +1,7 @@
 # ¿Cómo funciona Milvus?
 
 > Ejercicio 0303 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **IA / Vectores** | Repo: `como-funciona/0303-milvus`
+> Nivel: **Avanzado** | Track: **IA / Vectores** | Repo: `patricioarmesto/0303-milvus`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0303-milvus`
+- **Repo:** `patricioarmesto/0303-milvus`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

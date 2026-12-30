@@ -1,7 +1,7 @@
 # ¿Cómo funciona Detección de Spam?
 
 > Ejercicio 0346 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `como-funciona/0346-patron-007-detección-de-spam`
+> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `patricioarmesto/0346-patron-007-detección-de-spam`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0346-patron-007-detección-de-spam`
+- **Repo:** `patricioarmesto/0346-patron-007-detección-de-spam`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Vivino?
 
 > Ejercicio 0857 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Reseñas** | Repo: `como-funciona/0857-vivino`
+> Nivel: **Inicial** | Track: **Reseñas** | Repo: `patricioarmesto/0857-vivino`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0857-vivino`
+- **Repo:** `patricioarmesto/0857-vivino`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

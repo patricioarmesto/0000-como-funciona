@@ -1,7 +1,7 @@
 # ¿Cómo funciona Firecracker?
 
 > Ejercicio 0675 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / Serverless** | Repo: `como-funciona/0675-firecracker`
+> Nivel: **Avanzado** | Track: **Platform / Serverless** | Repo: `patricioarmesto/0675-firecracker`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0675-firecracker`
+- **Repo:** `patricioarmesto/0675-firecracker`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

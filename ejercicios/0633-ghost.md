@@ -1,7 +1,7 @@
 # ¿Cómo funciona Ghost?
 
 > Ejercicio 0633 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Contenido** | Repo: `como-funciona/0633-ghost`
+> Nivel: **Inicial** | Track: **Contenido** | Repo: `patricioarmesto/0633-ghost`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0633-ghost`
+- **Repo:** `patricioarmesto/0633-ghost`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Regalo al exterior
 
 > Ejercicio 0916 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0916-integrador-regalo-al-exterior`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0916-integrador-regalo-al-exterior`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0916-integrador-regalo-al-exterior`
+- **Repo:** `patricioarmesto/0916-integrador-regalo-al-exterior`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

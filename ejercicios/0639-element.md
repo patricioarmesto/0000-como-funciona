@@ -1,7 +1,7 @@
 # ¿Cómo funciona Element (Matrix)?
 
 > Ejercicio 0639 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Comunicaciones** | Repo: `como-funciona/0639-element`
+> Nivel: **Avanzado** | Track: **Comunicaciones** | Repo: `patricioarmesto/0639-element`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0639-element`
+- **Repo:** `patricioarmesto/0639-element`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

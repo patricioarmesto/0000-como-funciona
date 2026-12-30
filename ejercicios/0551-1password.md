@@ -1,7 +1,7 @@
 # ¿Cómo funciona 1Password?
 
 > Ejercicio 0551 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Seguridad** | Repo: `como-funciona/0551-1password`
+> Nivel: **Avanzado** | Track: **Seguridad** | Repo: `patricioarmesto/0551-1password`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0551-1password`
+- **Repo:** `patricioarmesto/0551-1password`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

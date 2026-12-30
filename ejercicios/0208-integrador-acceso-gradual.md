@@ -1,7 +1,7 @@
 # Integrador: Funciones por plan y organización
 
 > Ejercicio 0208 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0208-integrador-acceso-gradual`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0208-integrador-acceso-gradual`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0208-integrador-acceso-gradual`
+- **Repo:** `patricioarmesto/0208-integrador-acceso-gradual`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

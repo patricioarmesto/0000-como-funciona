@@ -1,7 +1,7 @@
 # ¿Cómo funciona Mastodon?
 
 > Ejercicio 0647 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Social** | Repo: `como-funciona/0647-mastodon`
+> Nivel: **Avanzado** | Track: **Social** | Repo: `patricioarmesto/0647-mastodon`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0647-mastodon`
+- **Repo:** `patricioarmesto/0647-mastodon`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Airflow?
 
 > Ejercicio 0622 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Datos / Pipelines** | Repo: `como-funciona/0622-airflow`
+> Nivel: **Medio** | Track: **Datos / Pipelines** | Repo: `patricioarmesto/0622-airflow`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0622-airflow`
+- **Repo:** `patricioarmesto/0622-airflow`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

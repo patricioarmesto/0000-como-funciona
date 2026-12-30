@@ -1,7 +1,7 @@
 # ¿Cómo funciona Algolia?
 
 > Ejercicio 0307 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Búsqueda** | Repo: `como-funciona/0307-algolia`
+> Nivel: **Avanzado** | Track: **Búsqueda** | Repo: `patricioarmesto/0307-algolia`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0307-algolia`
+- **Repo:** `patricioarmesto/0307-algolia`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

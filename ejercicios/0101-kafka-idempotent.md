@@ -1,7 +1,7 @@
 # ¿Cómo funciona Idempotent Processing con Kafka?
 
 > Ejercicio 0101 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Streams / Eventos** | Repo: `como-funciona/0101-kafka-idempotent`
+> Nivel: **Inicial** | Track: **Streams / Eventos** | Repo: `patricioarmesto/0101-kafka-idempotent`
 
 ## Aprende construyendo
 
@@ -113,6 +113,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0101-kafka-idempotent`
+- **Repo:** `patricioarmesto/0101-kafka-idempotent`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

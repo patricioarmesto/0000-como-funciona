@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cloudflare R2?
 
 > Ejercicio 0317 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Almacenamiento** | Repo: `como-funciona/0317-cloudflare-r2`
+> Nivel: **Inicial** | Track: **Almacenamiento** | Repo: `patricioarmesto/0317-cloudflare-r2`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0317-cloudflare-r2`
+- **Repo:** `patricioarmesto/0317-cloudflare-r2`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

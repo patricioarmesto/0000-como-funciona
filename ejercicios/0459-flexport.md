@@ -1,7 +1,7 @@
 # ¿Cómo funciona Flexport?
 
 > Ejercicio 0459 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Logística** | Repo: `como-funciona/0459-flexport`
+> Nivel: **Avanzado** | Track: **Logística** | Repo: `patricioarmesto/0459-flexport`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0459-flexport`
+- **Repo:** `patricioarmesto/0459-flexport`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

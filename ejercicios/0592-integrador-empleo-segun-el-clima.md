@@ -1,7 +1,7 @@
 # Integrador: Empleo según el clima
 
 > Ejercicio 0592 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0592-integrador-empleo-segun-el-clima`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0592-integrador-empleo-segun-el-clima`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0592-integrador-empleo-segun-el-clima`
+- **Repo:** `patricioarmesto/0592-integrador-empleo-segun-el-clima`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

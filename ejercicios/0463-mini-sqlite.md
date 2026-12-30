@@ -1,7 +1,7 @@
 # ¿Cómo funciona Mini SQLite?
 
 > Ejercicio 0463 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `como-funciona/0463-mini-sqlite`
+> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `patricioarmesto/0463-mini-sqlite`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0463-mini-sqlite`
+- **Repo:** `patricioarmesto/0463-mini-sqlite`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

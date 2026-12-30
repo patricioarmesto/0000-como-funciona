@@ -1,7 +1,7 @@
 # ¿Cómo funciona Appwrite?
 
 > Ejercicio 0189 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Platform / Backend** | Repo: `como-funciona/0189-appwrite`
+> Nivel: **Inicial** | Track: **Platform / Backend** | Repo: `patricioarmesto/0189-appwrite`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0189-appwrite`
+- **Repo:** `patricioarmesto/0189-appwrite`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

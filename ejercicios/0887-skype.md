@@ -1,7 +1,7 @@
 # ¿Cómo funciona Skype?
 
 > Ejercicio 0887 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Realtime** | Repo: `como-funciona/0887-skype`
+> Nivel: **Avanzado** | Track: **Realtime** | Repo: `patricioarmesto/0887-skype`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0887-skype`
+- **Repo:** `patricioarmesto/0887-skype`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

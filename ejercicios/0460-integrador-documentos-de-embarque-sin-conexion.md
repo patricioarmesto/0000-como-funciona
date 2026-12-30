@@ -1,7 +1,7 @@
 # Integrador: Documentos de embarque sin conexión
 
 > Ejercicio 0460 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0460-integrador-documentos-de-embarque-sin-conexion`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0460-integrador-documentos-de-embarque-sin-conexion`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0460-integrador-documentos-de-embarque-sin-conexion`
+- **Repo:** `patricioarmesto/0460-integrador-documentos-de-embarque-sin-conexion`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

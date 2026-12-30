@@ -1,7 +1,7 @@
 # Integrador: Accesos sin contraseñas ni secretos fijos
 
 > Ejercicio 0216 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0216-integrador-secretos-sin-contrasenas`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0216-integrador-secretos-sin-contrasenas`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0216-integrador-secretos-sin-contrasenas`
+- **Repo:** `patricioarmesto/0216-integrador-secretos-sin-contrasenas`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

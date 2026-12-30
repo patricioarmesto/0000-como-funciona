@@ -1,7 +1,7 @@
 # Integrador: Reportes que avisan
 
 > Ejercicio 0456 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0456-integrador-reportes-que-avisan`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0456-integrador-reportes-que-avisan`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0456-integrador-reportes-que-avisan`
+- **Repo:** `patricioarmesto/0456-integrador-reportes-que-avisan`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Reservoir sampling?
 
 > Ejercicio 0678 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `como-funciona/0678-reservoir-sampling`
+> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `patricioarmesto/0678-reservoir-sampling`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0678-reservoir-sampling`
+- **Repo:** `patricioarmesto/0678-reservoir-sampling`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

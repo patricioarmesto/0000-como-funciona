@@ -1,7 +1,7 @@
 # ¿Cómo funciona Jaeger?
 
 > Ejercicio 0722 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Observabilidad** | Repo: `como-funciona/0722-jaeger`
+> Nivel: **Medio** | Track: **Observabilidad** | Repo: `patricioarmesto/0722-jaeger`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0722-jaeger`
+- **Repo:** `patricioarmesto/0722-jaeger`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

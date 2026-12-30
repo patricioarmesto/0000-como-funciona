@@ -1,7 +1,7 @@
 # ¿Cómo funciona Export GDPR?
 
 > Ejercicio 0219 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Privacidad / GDPR** | Repo: `como-funciona/0219-gdpr-export`
+> Nivel: **Avanzado** | Track: **Privacidad / GDPR** | Repo: `patricioarmesto/0219-gdpr-export`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0219-gdpr-export`
+- **Repo:** `patricioarmesto/0219-gdpr-export`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

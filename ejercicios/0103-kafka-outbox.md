@@ -1,7 +1,7 @@
 # ¿Cómo funciona Transactional Outbox con Kafka?
 
 > Ejercicio 0103 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Streams / Eventos** | Repo: `como-funciona/0103-kafka-outbox`
+> Nivel: **Avanzado** | Track: **Streams / Eventos** | Repo: `patricioarmesto/0103-kafka-outbox`
 
 ## Aprende construyendo
 
@@ -113,6 +113,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0103-kafka-outbox`
+- **Repo:** `patricioarmesto/0103-kafka-outbox`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona NotebookLM?
 
 > Ejercicio 0002 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / RAG** | Repo: `como-funciona/0002-notebooklm`
+> Nivel: **Medio** | Track: **IA / RAG** | Repo: `patricioarmesto/0002-notebooklm`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0002-notebooklm`
+- **Repo:** `patricioarmesto/0002-notebooklm`
 - **Índice general:** `../README.md`
 - **Estado:** Terminado

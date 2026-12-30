@@ -1,7 +1,7 @@
 # ¿Cómo funciona New Relic?
 
 > Ejercicio 0081 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Observabilidad** | Repo: `como-funciona/0081-new-relic`
+> Nivel: **Inicial** | Track: **Observabilidad** | Repo: `patricioarmesto/0081-new-relic`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0081-new-relic`
+- **Repo:** `patricioarmesto/0081-new-relic`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

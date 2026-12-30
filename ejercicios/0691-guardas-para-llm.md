@@ -1,7 +1,7 @@
 # ¿Cómo funciona Guardas para LLM?
 
 > Ejercicio 0691 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **IA / Agentes** | Repo: `como-funciona/0691-guardas-para-llm`
+> Nivel: **Avanzado** | Track: **IA / Agentes** | Repo: `patricioarmesto/0691-guardas-para-llm`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0691-guardas-para-llm`
+- **Repo:** `patricioarmesto/0691-guardas-para-llm`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

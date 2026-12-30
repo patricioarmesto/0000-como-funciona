@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cypress?
 
 > Ejercicio 0233 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Testing / E2E** | Repo: `como-funciona/0233-cypress`
+> Nivel: **Inicial** | Track: **Testing / E2E** | Repo: `patricioarmesto/0233-cypress`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0233-cypress`
+- **Repo:** `patricioarmesto/0233-cypress`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

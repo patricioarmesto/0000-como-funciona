@@ -1,7 +1,7 @@
 # Integrador: Hábitos que ahorran
 
 > Ejercicio 1004 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/1004-integrador-habitos-que-ahorran`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/1004-integrador-habitos-que-ahorran`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/1004-integrador-habitos-que-ahorran`
+- **Repo:** `patricioarmesto/1004-integrador-habitos-que-ahorran`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

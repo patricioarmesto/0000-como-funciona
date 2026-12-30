@@ -1,7 +1,7 @@
 # ¿Cómo funciona Quizlet?
 
 > Ejercicio 0697 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Educación** | Repo: `como-funciona/0697-quizlet`
+> Nivel: **Inicial** | Track: **Educación** | Repo: `patricioarmesto/0697-quizlet`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0697-quizlet`
+- **Repo:** `patricioarmesto/0697-quizlet`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Codecov?
 
 > Ejercicio 0649 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Platform / DevTools** | Repo: `como-funciona/0649-codecov`
+> Nivel: **Inicial** | Track: **Platform / DevTools** | Repo: `patricioarmesto/0649-codecov`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0649-codecov`
+- **Repo:** `patricioarmesto/0649-codecov`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

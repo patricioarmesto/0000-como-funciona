@@ -1,7 +1,7 @@
 # ¿Cómo funciona GitHub Copilot?
 
 > Ejercicio 0061 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **IA / DevTools** | Repo: `como-funciona/0061-copilot`
+> Nivel: **Inicial** | Track: **IA / DevTools** | Repo: `patricioarmesto/0061-copilot`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0061-copilot`
+- **Repo:** `patricioarmesto/0061-copilot`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

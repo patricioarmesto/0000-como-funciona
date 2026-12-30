@@ -1,7 +1,7 @@
 # ¿Cómo funciona Railway?
 
 > Ejercicio 0183 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / Deploy** | Repo: `como-funciona/0183-railway`
+> Nivel: **Avanzado** | Track: **Platform / Deploy** | Repo: `patricioarmesto/0183-railway`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0183-railway`
+- **Repo:** `patricioarmesto/0183-railway`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

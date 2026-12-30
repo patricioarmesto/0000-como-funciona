@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google Alerts?
 
 > Ejercicio 0845 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Búsqueda** | Repo: `como-funciona/0845-google-alerts`
+> Nivel: **Inicial** | Track: **Búsqueda** | Repo: `patricioarmesto/0845-google-alerts`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0845-google-alerts`
+- **Repo:** `patricioarmesto/0845-google-alerts`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

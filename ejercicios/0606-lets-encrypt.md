@@ -1,7 +1,7 @@
 # ¿Cómo funciona Let's Encrypt?
 
 > Ejercicio 0606 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Seguridad** | Repo: `como-funciona/0606-lets-encrypt`
+> Nivel: **Medio** | Track: **Seguridad** | Repo: `patricioarmesto/0606-lets-encrypt`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0606-lets-encrypt`
+- **Repo:** `patricioarmesto/0606-lets-encrypt`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

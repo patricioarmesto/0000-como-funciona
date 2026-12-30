@@ -1,7 +1,7 @@
 # ¿Cómo funciona Tailscale?
 
 > Ejercicio 0611 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Redes** | Repo: `como-funciona/0611-tailscale`
+> Nivel: **Avanzado** | Track: **Redes** | Repo: `patricioarmesto/0611-tailscale`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0611-tailscale`
+- **Repo:** `patricioarmesto/0611-tailscale`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

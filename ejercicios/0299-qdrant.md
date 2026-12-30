@@ -1,7 +1,7 @@
 # ¿Cómo funciona Qdrant?
 
 > Ejercicio 0299 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **IA / Vectores** | Repo: `como-funciona/0299-qdrant`
+> Nivel: **Avanzado** | Track: **IA / Vectores** | Repo: `patricioarmesto/0299-qdrant`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0299-qdrant`
+- **Repo:** `patricioarmesto/0299-qdrant`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Push Notifications?
 
 > Ejercicio 0255 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Mobile / Offline / Edge** | Repo: `como-funciona/0255-push-notifications`
+> Nivel: **Avanzado** | Track: **Mobile / Offline / Edge** | Repo: `patricioarmesto/0255-push-notifications`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0255-push-notifications`
+- **Repo:** `patricioarmesto/0255-push-notifications`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

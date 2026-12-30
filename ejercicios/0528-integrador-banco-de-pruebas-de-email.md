@@ -1,7 +1,7 @@
 # Integrador: Banco de pruebas de email
 
 > Ejercicio 0528 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0528-integrador-banco-de-pruebas-de-email`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0528-integrador-banco-de-pruebas-de-email`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0528-integrador-banco-de-pruebas-de-email`
+- **Repo:** `patricioarmesto/0528-integrador-banco-de-pruebas-de-email`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

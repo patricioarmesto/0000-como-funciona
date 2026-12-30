@@ -1,7 +1,7 @@
 # ¿Cómo funciona Trino?
 
 > Ejercicio 0819 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Datos / Warehouse** | Repo: `como-funciona/0819-trino`
+> Nivel: **Avanzado** | Track: **Datos / Warehouse** | Repo: `patricioarmesto/0819-trino`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0819-trino`
+- **Repo:** `patricioarmesto/0819-trino`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

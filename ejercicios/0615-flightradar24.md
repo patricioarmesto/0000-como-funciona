@@ -1,7 +1,7 @@
 # ¿Cómo funciona Flightradar24?
 
 > Ejercicio 0615 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Transporte** | Repo: `como-funciona/0615-flightradar24`
+> Nivel: **Avanzado** | Track: **Transporte** | Repo: `patricioarmesto/0615-flightradar24`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0615-flightradar24`
+- **Repo:** `patricioarmesto/0615-flightradar24`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

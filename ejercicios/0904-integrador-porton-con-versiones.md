@@ -1,7 +1,7 @@
 # Integrador: Portón con versiones
 
 > Ejercicio 0904 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0904-integrador-porton-con-versiones`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0904-integrador-porton-con-versiones`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0904-integrador-porton-con-versiones`
+- **Repo:** `patricioarmesto/0904-integrador-porton-con-versiones`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

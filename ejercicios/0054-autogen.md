@@ -1,7 +1,7 @@
 # ¿Cómo funciona AutoGen?
 
 > Ejercicio 0054 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / Agentes** | Repo: `como-funciona/0054-autogen`
+> Nivel: **Medio** | Track: **IA / Agentes** | Repo: `patricioarmesto/0054-autogen`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0054-autogen`
+- **Repo:** `patricioarmesto/0054-autogen`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

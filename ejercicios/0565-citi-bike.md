@@ -1,7 +1,7 @@
 # ¿Cómo funciona Citi Bike?
 
 > Ejercicio 0565 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Transporte** | Repo: `como-funciona/0565-citi-bike`
+> Nivel: **Inicial** | Track: **Transporte** | Repo: `patricioarmesto/0565-citi-bike`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0565-citi-bike`
+- **Repo:** `patricioarmesto/0565-citi-bike`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

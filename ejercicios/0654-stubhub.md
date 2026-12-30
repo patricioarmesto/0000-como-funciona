@@ -1,7 +1,7 @@
 # ¿Cómo funciona StubHub?
 
 > Ejercicio 0654 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Eventos** | Repo: `como-funciona/0654-stubhub`
+> Nivel: **Medio** | Track: **Eventos** | Repo: `patricioarmesto/0654-stubhub`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0654-stubhub`
+- **Repo:** `patricioarmesto/0654-stubhub`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

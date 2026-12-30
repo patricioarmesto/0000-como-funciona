@@ -1,7 +1,7 @@
 # ¿Cómo funciona Matching de Marketplace?
 
 > Ejercicio 0362 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `como-funciona/0362-patron-019-matching-de-marketplace`
+> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `patricioarmesto/0362-patron-019-matching-de-marketplace`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0362-patron-019-matching-de-marketplace`
+- **Repo:** `patricioarmesto/0362-patron-019-matching-de-marketplace`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

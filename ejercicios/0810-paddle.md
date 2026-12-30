@@ -1,7 +1,7 @@
 # ¿Cómo funciona Paddle?
 
 > Ejercicio 0810 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Facturación** | Repo: `como-funciona/0810-paddle`
+> Nivel: **Medio** | Track: **Facturación** | Repo: `patricioarmesto/0810-paddle`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0810-paddle`
+- **Repo:** `patricioarmesto/0810-paddle`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

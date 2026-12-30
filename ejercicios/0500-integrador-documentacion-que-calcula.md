@@ -1,7 +1,7 @@
 # Integrador: Documentación que calcula
 
 > Ejercicio 0500 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0500-integrador-documentacion-que-calcula`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0500-integrador-documentacion-que-calcula`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0500-integrador-documentacion-que-calcula`
+- **Repo:** `patricioarmesto/0500-integrador-documentacion-que-calcula`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

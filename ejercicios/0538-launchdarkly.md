@@ -1,7 +1,7 @@
 # ¿Cómo funciona LaunchDarkly?
 
 > Ejercicio 0538 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / Feature Flags** | Repo: `como-funciona/0538-launchdarkly`
+> Nivel: **Medio** | Track: **Platform / Feature Flags** | Repo: `patricioarmesto/0538-launchdarkly`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0538-launchdarkly`
+- **Repo:** `patricioarmesto/0538-launchdarkly`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

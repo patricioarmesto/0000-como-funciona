@@ -1,7 +1,7 @@
 # ¿Cómo funciona Kinesis?
 
 > Ejercicio 0107 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Streams / Eventos** | Repo: `como-funciona/0107-kinesis`
+> Nivel: **Avanzado** | Track: **Streams / Eventos** | Repo: `patricioarmesto/0107-kinesis`
 
 ## Aprende construyendo
 
@@ -113,6 +113,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0107-kinesis`
+- **Repo:** `patricioarmesto/0107-kinesis`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

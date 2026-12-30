@@ -1,7 +1,7 @@
 # ¿Cómo funciona Behance?
 
 > Ejercicio 0477 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Imágenes** | Repo: `como-funciona/0477-behance`
+> Nivel: **Inicial** | Track: **Imágenes** | Repo: `patricioarmesto/0477-behance`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0477-behance`
+- **Repo:** `patricioarmesto/0477-behance`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

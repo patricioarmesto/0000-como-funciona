@@ -1,7 +1,7 @@
 # ¿Cómo funciona Pipedrive?
 
 > Ejercicio 0821 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **CRM** | Repo: `como-funciona/0821-pipedrive`
+> Nivel: **Inicial** | Track: **CRM** | Repo: `patricioarmesto/0821-pipedrive`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0821-pipedrive`
+- **Repo:** `patricioarmesto/0821-pipedrive`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

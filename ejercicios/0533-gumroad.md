@@ -1,7 +1,7 @@
 # ¿Cómo funciona Gumroad?
 
 > Ejercicio 0533 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **E-commerce** | Repo: `como-funciona/0533-gumroad`
+> Nivel: **Inicial** | Track: **E-commerce** | Repo: `patricioarmesto/0533-gumroad`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0533-gumroad`
+- **Repo:** `patricioarmesto/0533-gumroad`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

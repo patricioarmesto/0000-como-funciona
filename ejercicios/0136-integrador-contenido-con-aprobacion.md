@@ -1,7 +1,7 @@
 # Integrador: Contenido con aprobación del equipo
 
 > Ejercicio 0136 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0136-integrador-contenido-con-aprobacion`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0136-integrador-contenido-con-aprobacion`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0136-integrador-contenido-con-aprobacion`
+- **Repo:** `patricioarmesto/0136-integrador-contenido-con-aprobacion`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

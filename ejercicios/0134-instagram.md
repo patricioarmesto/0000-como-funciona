@@ -1,7 +1,7 @@
 # ¿Cómo funciona Instagram?
 
 > Ejercicio 0134 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Social** | Repo: `como-funciona/0134-instagram`
+> Nivel: **Medio** | Track: **Social** | Repo: `patricioarmesto/0134-instagram`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0134-instagram`
+- **Repo:** `patricioarmesto/0134-instagram`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

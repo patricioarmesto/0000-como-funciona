@@ -1,7 +1,7 @@
 # ¿Cómo funciona monday.com?
 
 > Ejercicio 0662 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Productividad** | Repo: `como-funciona/0662-monday`
+> Nivel: **Medio** | Track: **Productividad** | Repo: `patricioarmesto/0662-monday`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0662-monday`
+- **Repo:** `patricioarmesto/0662-monday`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

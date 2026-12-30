@@ -1,7 +1,7 @@
 # ¿Cómo funciona Grafana?
 
 > Ejercicio 0077 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Observabilidad** | Repo: `como-funciona/0077-grafana`
+> Nivel: **Inicial** | Track: **Observabilidad** | Repo: `patricioarmesto/0077-grafana`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0077-grafana`
+- **Repo:** `patricioarmesto/0077-grafana`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

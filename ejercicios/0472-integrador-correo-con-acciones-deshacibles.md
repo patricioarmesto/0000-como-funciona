@@ -1,7 +1,7 @@
 # Integrador: Correo con acciones deshacibles
 
 > Ejercicio 0472 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0472-integrador-correo-con-acciones-deshacibles`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0472-integrador-correo-con-acciones-deshacibles`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0472-integrador-correo-con-acciones-deshacibles`
+- **Repo:** `patricioarmesto/0472-integrador-correo-con-acciones-deshacibles`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

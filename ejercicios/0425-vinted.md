@@ -1,7 +1,7 @@
 # ¿Cómo funciona Vinted?
 
 > Ejercicio 0425 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **E-commerce** | Repo: `como-funciona/0425-vinted`
+> Nivel: **Inicial** | Track: **E-commerce** | Repo: `patricioarmesto/0425-vinted`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0425-vinted`
+- **Repo:** `patricioarmesto/0425-vinted`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

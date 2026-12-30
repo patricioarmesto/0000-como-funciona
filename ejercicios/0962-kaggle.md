@@ -1,7 +1,7 @@
 # ¿Cómo funciona Kaggle?
 
 > Ejercicio 0962 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / Datos** | Repo: `como-funciona/0962-kaggle`
+> Nivel: **Medio** | Track: **IA / Datos** | Repo: `patricioarmesto/0962-kaggle`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0962-kaggle`
+- **Repo:** `patricioarmesto/0962-kaggle`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

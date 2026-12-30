@@ -1,7 +1,7 @@
 # ¿Cómo funciona Anthropic API?
 
 > Ejercicio 0297 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **IA / Infra** | Repo: `como-funciona/0297-anthropic-api`
+> Nivel: **Inicial** | Track: **IA / Infra** | Repo: `patricioarmesto/0297-anthropic-api`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0297-anthropic-api`
+- **Repo:** `patricioarmesto/0297-anthropic-api`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

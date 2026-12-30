@@ -1,7 +1,7 @@
 # Integrador: Del documento a la tarea
 
 > Ejercicio 0168 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0168-integrador-del-documento-a-la-tarea`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0168-integrador-del-documento-a-la-tarea`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0168-integrador-del-documento-a-la-tarea`
+- **Repo:** `patricioarmesto/0168-integrador-del-documento-a-la-tarea`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

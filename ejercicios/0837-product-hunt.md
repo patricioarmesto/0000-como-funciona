@@ -1,7 +1,7 @@
 # ¿Cómo funciona Product Hunt?
 
 > Ejercicio 0837 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Social** | Repo: `como-funciona/0837-product-hunt`
+> Nivel: **Inicial** | Track: **Social** | Repo: `patricioarmesto/0837-product-hunt`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0837-product-hunt`
+- **Repo:** `patricioarmesto/0837-product-hunt`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

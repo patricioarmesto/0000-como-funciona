@@ -1,7 +1,7 @@
 # ¿Cómo funciona Booksy?
 
 > Ejercicio 0669 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Reservas** | Repo: `como-funciona/0669-booksy`
+> Nivel: **Inicial** | Track: **Reservas** | Repo: `patricioarmesto/0669-booksy`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0669-booksy`
+- **Repo:** `patricioarmesto/0669-booksy`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

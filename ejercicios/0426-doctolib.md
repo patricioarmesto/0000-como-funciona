@@ -1,7 +1,7 @@
 # ¿Cómo funciona Doctolib?
 
 > Ejercicio 0426 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Salud** | Repo: `como-funciona/0426-doctolib`
+> Nivel: **Medio** | Track: **Salud** | Repo: `patricioarmesto/0426-doctolib`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0426-doctolib`
+- **Repo:** `patricioarmesto/0426-doctolib`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Datos que vencen aunque algo falle
 
 > Ejercicio 0228 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0228-integrador-datos-que-vencen`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0228-integrador-datos-que-vencen`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0228-integrador-datos-que-vencen`
+- **Repo:** `patricioarmesto/0228-integrador-datos-que-vencen`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

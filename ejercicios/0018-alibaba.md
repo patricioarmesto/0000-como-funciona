@@ -1,7 +1,7 @@
 # ¿Cómo funciona Alibaba?
 
 > Ejercicio 0018 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **E-commerce / Pagos** | Repo: `como-funciona/0018-alibaba`
+> Nivel: **Medio** | Track: **E-commerce / Pagos** | Repo: `patricioarmesto/0018-alibaba`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0018-alibaba`
+- **Repo:** `patricioarmesto/0018-alibaba`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

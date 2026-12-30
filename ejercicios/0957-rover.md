@@ -1,7 +1,7 @@
 # ¿Cómo funciona Rover?
 
 > Ejercicio 0957 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Servicios** | Repo: `como-funciona/0957-rover`
+> Nivel: **Inicial** | Track: **Servicios** | Repo: `patricioarmesto/0957-rover`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0957-rover`
+- **Repo:** `patricioarmesto/0957-rover`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

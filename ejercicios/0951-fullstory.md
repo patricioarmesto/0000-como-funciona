@@ -1,7 +1,7 @@
 # ¿Cómo funciona FullStory?
 
 > Ejercicio 0951 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Analytics** | Repo: `como-funciona/0951-fullstory`
+> Nivel: **Avanzado** | Track: **Analytics** | Repo: `patricioarmesto/0951-fullstory`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0951-fullstory`
+- **Repo:** `patricioarmesto/0951-fullstory`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

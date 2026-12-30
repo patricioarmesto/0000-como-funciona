@@ -1,7 +1,7 @@
 # ¿Cómo funciona BeReal?
 
 > Ejercicio 0922 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Social** | Repo: `como-funciona/0922-bereal`
+> Nivel: **Medio** | Track: **Social** | Repo: `patricioarmesto/0922-bereal`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0922-bereal`
+- **Repo:** `patricioarmesto/0922-bereal`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

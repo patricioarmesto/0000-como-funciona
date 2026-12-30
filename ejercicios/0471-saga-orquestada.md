@@ -1,7 +1,7 @@
 # ¿Cómo funciona Saga orquestada?
 
 > Ejercicio 0471 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0471-saga-orquestada`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `patricioarmesto/0471-saga-orquestada`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0471-saga-orquestada`
+- **Repo:** `patricioarmesto/0471-saga-orquestada`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

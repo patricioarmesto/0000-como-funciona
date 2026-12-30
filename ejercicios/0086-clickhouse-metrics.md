@@ -1,7 +1,7 @@
 # ¿Cómo funciona Métricas con ClickHouse?
 
 > Ejercicio 0086 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Analytics / ClickHouse** | Repo: `como-funciona/0086-clickhouse-metrics`
+> Nivel: **Medio** | Track: **Analytics / ClickHouse** | Repo: `patricioarmesto/0086-clickhouse-metrics`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0086-clickhouse-metrics`
+- **Repo:** `patricioarmesto/0086-clickhouse-metrics`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

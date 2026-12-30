@@ -1,7 +1,7 @@
 # ¿Cómo funciona Shippo?
 
 > Ejercicio 0445 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Logística** | Repo: `como-funciona/0445-shippo`
+> Nivel: **Inicial** | Track: **Logística** | Repo: `patricioarmesto/0445-shippo`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0445-shippo`
+- **Repo:** `patricioarmesto/0445-shippo`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

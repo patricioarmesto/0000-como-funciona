@@ -1,7 +1,7 @@
 # Integrador: Panel de vuelos multilingüe
 
 > Ejercicio 0616 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0616-integrador-panel-de-vuelos-multilingue`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0616-integrador-panel-de-vuelos-multilingue`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0616-integrador-panel-de-vuelos-multilingue`
+- **Repo:** `patricioarmesto/0616-integrador-panel-de-vuelos-multilingue`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

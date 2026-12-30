@@ -1,7 +1,7 @@
 # Integrador: Del vivo al catálogo
 
 > Ejercicio 0144 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0144-integrador-del-vivo-al-catalogo`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0144-integrador-del-vivo-al-catalogo`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0144-integrador-del-vivo-al-catalogo`
+- **Repo:** `patricioarmesto/0144-integrador-del-vivo-al-catalogo`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

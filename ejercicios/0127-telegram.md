@@ -1,7 +1,7 @@
 # ¿Cómo funciona Telegram?
 
 > Ejercicio 0127 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Mensajería** | Repo: `como-funciona/0127-telegram`
+> Nivel: **Avanzado** | Track: **Mensajería** | Repo: `patricioarmesto/0127-telegram`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0127-telegram`
+- **Repo:** `patricioarmesto/0127-telegram`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

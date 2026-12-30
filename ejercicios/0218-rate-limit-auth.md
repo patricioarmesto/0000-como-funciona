@@ -1,7 +1,7 @@
 # ¿Cómo funciona Rate Limit por Auth?
 
 > Ejercicio 0218 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Seguridad / Auth** | Repo: `como-funciona/0218-rate-limit-auth`
+> Nivel: **Medio** | Track: **Seguridad / Auth** | Repo: `patricioarmesto/0218-rate-limit-auth`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0218-rate-limit-auth`
+- **Repo:** `patricioarmesto/0218-rate-limit-auth`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

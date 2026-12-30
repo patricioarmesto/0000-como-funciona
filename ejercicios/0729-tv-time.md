@@ -1,7 +1,7 @@
 # ¿Cómo funciona TV Time?
 
 > Ejercicio 0729 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Contenido** | Repo: `como-funciona/0729-tv-time`
+> Nivel: **Inicial** | Track: **Contenido** | Repo: `patricioarmesto/0729-tv-time`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0729-tv-time`
+- **Repo:** `patricioarmesto/0729-tv-time`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

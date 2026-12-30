@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cache stampede?
 
 > Ejercicio 0891 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/0891-cache-stampede`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `patricioarmesto/0891-cache-stampede`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0891-cache-stampede`
+- **Repo:** `patricioarmesto/0891-cache-stampede`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

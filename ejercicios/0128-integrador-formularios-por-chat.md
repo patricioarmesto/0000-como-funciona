@@ -1,7 +1,7 @@
 # Integrador: Formularios que se responden por chat
 
 > Ejercicio 0128 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0128-integrador-formularios-por-chat`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0128-integrador-formularios-por-chat`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0128-integrador-formularios-por-chat`
+- **Repo:** `patricioarmesto/0128-integrador-formularios-por-chat`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

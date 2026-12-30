@@ -1,7 +1,7 @@
 # ¿Cómo funciona 99designs?
 
 > Ejercicio 0762 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **E-commerce** | Repo: `como-funciona/0762-99designs`
+> Nivel: **Medio** | Track: **E-commerce** | Repo: `patricioarmesto/0762-99designs`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0762-99designs`
+- **Repo:** `patricioarmesto/0762-99designs`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

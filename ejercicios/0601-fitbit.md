@@ -1,7 +1,7 @@
 # ¿Cómo funciona Fitbit?
 
 > Ejercicio 0601 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Salud** | Repo: `como-funciona/0601-fitbit`
+> Nivel: **Inicial** | Track: **Salud** | Repo: `patricioarmesto/0601-fitbit`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0601-fitbit`
+- **Repo:** `patricioarmesto/0601-fitbit`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

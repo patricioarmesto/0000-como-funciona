@@ -1,7 +1,7 @@
 # ¿Cómo funciona Goodreads?
 
 > Ejercicio 0965 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Reseñas** | Repo: `como-funciona/0965-goodreads`
+> Nivel: **Inicial** | Track: **Reseñas** | Repo: `patricioarmesto/0965-goodreads`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0965-goodreads`
+- **Repo:** `patricioarmesto/0965-goodreads`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

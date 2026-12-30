@@ -1,7 +1,7 @@
 # ¿Cómo funciona WebRTC?
 
 > Ejercicio 0334 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Realtime** | Repo: `como-funciona/0334-webrtc`
+> Nivel: **Medio** | Track: **Realtime** | Repo: `patricioarmesto/0334-webrtc`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0334-webrtc`
+- **Repo:** `patricioarmesto/0334-webrtc`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

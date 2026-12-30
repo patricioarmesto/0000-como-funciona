@@ -1,7 +1,7 @@
 # ¿Cómo funciona Typesense?
 
 > Ejercicio 0310 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Búsqueda** | Repo: `como-funciona/0310-typesense`
+> Nivel: **Medio** | Track: **Búsqueda** | Repo: `patricioarmesto/0310-typesense`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0310-typesense`
+- **Repo:** `patricioarmesto/0310-typesense`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

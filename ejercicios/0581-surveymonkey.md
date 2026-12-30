@@ -1,7 +1,7 @@
 # ¿Cómo funciona SurveyMonkey?
 
 > Ejercicio 0581 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Formularios** | Repo: `como-funciona/0581-surveymonkey`
+> Nivel: **Inicial** | Track: **Formularios** | Repo: `patricioarmesto/0581-surveymonkey`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0581-surveymonkey`
+- **Repo:** `patricioarmesto/0581-surveymonkey`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

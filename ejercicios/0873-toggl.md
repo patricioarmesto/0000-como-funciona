@@ -1,7 +1,7 @@
 # ¿Cómo funciona Toggl?
 
 > Ejercicio 0873 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Productividad** | Repo: `como-funciona/0873-toggl`
+> Nivel: **Inicial** | Track: **Productividad** | Repo: `patricioarmesto/0873-toggl`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0873-toggl`
+- **Repo:** `patricioarmesto/0873-toggl`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

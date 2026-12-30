@@ -1,7 +1,7 @@
 # ¿Cómo funciona Apache Druid?
 
 > Ejercicio 0731 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Analytics** | Repo: `como-funciona/0731-druid`
+> Nivel: **Avanzado** | Track: **Analytics** | Repo: `patricioarmesto/0731-druid`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0731-druid`
+- **Repo:** `patricioarmesto/0731-druid`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Colas justas?
 
 > Ejercicio 0455 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0455-colas-justas`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `patricioarmesto/0455-colas-justas`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0455-colas-justas`
+- **Repo:** `patricioarmesto/0455-colas-justas`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

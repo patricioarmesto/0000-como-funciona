@@ -1,7 +1,7 @@
 # ¿Cómo funciona SWIFT?
 
 > Ejercicio 1011 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Pagos** | Repo: `como-funciona/1011-swift`
+> Nivel: **Avanzado** | Track: **Pagos** | Repo: `patricioarmesto/1011-swift`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/1011-swift`
+- **Repo:** `patricioarmesto/1011-swift`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

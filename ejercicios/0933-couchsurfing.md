@@ -1,7 +1,7 @@
 # ¿Cómo funciona Couchsurfing?
 
 > Ejercicio 0933 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Social** | Repo: `como-funciona/0933-couchsurfing`
+> Nivel: **Inicial** | Track: **Social** | Repo: `patricioarmesto/0933-couchsurfing`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0933-couchsurfing`
+- **Repo:** `patricioarmesto/0933-couchsurfing`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

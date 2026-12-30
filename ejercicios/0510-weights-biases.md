@@ -1,7 +1,7 @@
 # ¿Cómo funciona Weights & Biases?
 
 > Ejercicio 0510 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / Plataforma** | Repo: `como-funciona/0510-weights-biases`
+> Nivel: **Medio** | Track: **IA / Plataforma** | Repo: `patricioarmesto/0510-weights-biases`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0510-weights-biases`
+- **Repo:** `patricioarmesto/0510-weights-biases`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

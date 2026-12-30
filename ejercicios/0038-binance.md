@@ -1,7 +1,7 @@
 # ¿Cómo funciona Binance?
 
 > Ejercicio 0038 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Fintech / Crypto** | Repo: `como-funciona/0038-binance`
+> Nivel: **Medio** | Track: **Fintech / Crypto** | Repo: `patricioarmesto/0038-binance`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0038-binance`
+- **Repo:** `patricioarmesto/0038-binance`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Noticiero generado
 
 > Ejercicio 0600 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0600-integrador-noticiero-generado`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0600-integrador-noticiero-generado`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0600-integrador-noticiero-generado`
+- **Repo:** `patricioarmesto/0600-integrador-noticiero-generado`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

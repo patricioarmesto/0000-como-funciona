@@ -1,7 +1,7 @@
 # ¿Cómo funciona Kubernetes?
 
 > Ejercicio 0197 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Platform / Orquestación** | Repo: `como-funciona/0197-kubernetes`
+> Nivel: **Inicial** | Track: **Platform / Orquestación** | Repo: `patricioarmesto/0197-kubernetes`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0197-kubernetes`
+- **Repo:** `patricioarmesto/0197-kubernetes`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Mixpanel?
 
 > Ejercicio 0066 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Analytics** | Repo: `como-funciona/0066-mixpanel`
+> Nivel: **Medio** | Track: **Analytics** | Repo: `patricioarmesto/0066-mixpanel`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0066-mixpanel`
+- **Repo:** `patricioarmesto/0066-mixpanel`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

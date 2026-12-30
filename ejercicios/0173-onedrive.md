@@ -1,7 +1,7 @@
 # ¿Cómo funciona OneDrive?
 
 > Ejercicio 0173 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Almacenamiento** | Repo: `como-funciona/0173-onedrive`
+> Nivel: **Inicial** | Track: **Almacenamiento** | Repo: `patricioarmesto/0173-onedrive`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0173-onedrive`
+- **Repo:** `patricioarmesto/0173-onedrive`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

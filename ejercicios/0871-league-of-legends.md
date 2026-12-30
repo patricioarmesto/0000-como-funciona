@@ -1,7 +1,7 @@
 # ¿Cómo funciona League of Legends?
 
 > Ejercicio 0871 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Juegos** | Repo: `como-funciona/0871-league-of-legends`
+> Nivel: **Avanzado** | Track: **Juegos** | Repo: `patricioarmesto/0871-league-of-legends`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0871-league-of-legends`
+- **Repo:** `patricioarmesto/0871-league-of-legends`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

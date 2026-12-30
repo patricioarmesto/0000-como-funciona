@@ -1,7 +1,7 @@
 # ¿Cómo funciona Billing Interno?
 
 > Ejercicio 0247 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Costos / FinOps** | Repo: `como-funciona/0247-finops-billing`
+> Nivel: **Avanzado** | Track: **Costos / FinOps** | Repo: `patricioarmesto/0247-finops-billing`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0247-finops-billing`
+- **Repo:** `patricioarmesto/0247-finops-billing`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Tienda con mayorista y reparto
 
 > Ejercicio 0020 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0020-integrador-tienda-mayorista`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0020-integrador-tienda-mayorista`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0020-integrador-tienda-mayorista`
+- **Repo:** `patricioarmesto/0020-integrador-tienda-mayorista`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

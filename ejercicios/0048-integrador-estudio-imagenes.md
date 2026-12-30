@@ -1,7 +1,7 @@
 # Integrador: Estudio de imágenes
 
 > Ejercicio 0048 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0048-integrador-estudio-imagenes`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0048-integrador-estudio-imagenes`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0048-integrador-estudio-imagenes`
+- **Repo:** `patricioarmesto/0048-integrador-estudio-imagenes`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

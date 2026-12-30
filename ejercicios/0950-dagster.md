@@ -1,7 +1,7 @@
 # ¿Cómo funciona Dagster?
 
 > Ejercicio 0950 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Datos / Pipelines** | Repo: `como-funciona/0950-dagster`
+> Nivel: **Medio** | Track: **Datos / Pipelines** | Repo: `patricioarmesto/0950-dagster`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0950-dagster`
+- **Repo:** `patricioarmesto/0950-dagster`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Privnote?
 
 > Ejercicio 0925 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Seguridad** | Repo: `como-funciona/0925-privnote`
+> Nivel: **Inicial** | Track: **Seguridad** | Repo: `patricioarmesto/0925-privnote`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0925-privnote`
+- **Repo:** `patricioarmesto/0925-privnote`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

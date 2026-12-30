@@ -1,7 +1,7 @@
 # ¿Cómo funciona Doodle?
 
 > Ejercicio 0645 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Productividad** | Repo: `como-funciona/0645-doodle`
+> Nivel: **Inicial** | Track: **Productividad** | Repo: `patricioarmesto/0645-doodle`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0645-doodle`
+- **Repo:** `patricioarmesto/0645-doodle`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

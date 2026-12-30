@@ -1,7 +1,7 @@
 # ¿Cómo funciona Issuu?
 
 > Ejercicio 1005 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Documentos** | Repo: `como-funciona/1005-issuu`
+> Nivel: **Inicial** | Track: **Documentos** | Repo: `patricioarmesto/1005-issuu`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/1005-issuu`
+- **Repo:** `patricioarmesto/1005-issuu`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

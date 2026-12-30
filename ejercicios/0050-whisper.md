@@ -1,7 +1,7 @@
 # ¿Cómo funciona Whisper?
 
 > Ejercicio 0050 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / Voz** | Repo: `como-funciona/0050-whisper`
+> Nivel: **Medio** | Track: **IA / Voz** | Repo: `patricioarmesto/0050-whisper`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0050-whisper`
+- **Repo:** `patricioarmesto/0050-whisper`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

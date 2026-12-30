@@ -1,7 +1,7 @@
 # ¿Cómo funciona Mapbox?
 
 > Ejercicio 0267 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Mapas** | Repo: `como-funciona/0267-mapbox`
+> Nivel: **Avanzado** | Track: **Mapas** | Repo: `patricioarmesto/0267-mapbox`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0267-mapbox`
+- **Repo:** `patricioarmesto/0267-mapbox`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

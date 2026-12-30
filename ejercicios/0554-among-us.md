@@ -1,7 +1,7 @@
 # ¿Cómo funciona Among Us?
 
 > Ejercicio 0554 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Juegos** | Repo: `como-funciona/0554-among-us`
+> Nivel: **Medio** | Track: **Juegos** | Repo: `patricioarmesto/0554-among-us`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0554-among-us`
+- **Repo:** `patricioarmesto/0554-among-us`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

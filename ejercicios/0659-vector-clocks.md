@@ -1,7 +1,7 @@
 # ¿Cómo funciona Vector clocks?
 
 > Ejercicio 0659 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/0659-vector-clocks`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `patricioarmesto/0659-vector-clocks`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0659-vector-clocks`
+- **Repo:** `patricioarmesto/0659-vector-clocks`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

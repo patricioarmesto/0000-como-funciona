@@ -1,7 +1,7 @@
 # ¿Cómo funciona Spinnaker?
 
 > Ejercicio 0795 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / CI-CD** | Repo: `como-funciona/0795-spinnaker`
+> Nivel: **Avanzado** | Track: **Platform / CI-CD** | Repo: `patricioarmesto/0795-spinnaker`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0795-spinnaker`
+- **Repo:** `patricioarmesto/0795-spinnaker`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Plaid?
 
 > Ejercicio 0422 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Fintech** | Repo: `como-funciona/0422-plaid`
+> Nivel: **Medio** | Track: **Fintech** | Repo: `patricioarmesto/0422-plaid`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0422-plaid`
+- **Repo:** `patricioarmesto/0422-plaid`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

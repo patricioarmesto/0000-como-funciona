@@ -1,7 +1,7 @@
 # Integrador: Preguntas con respuesta generada
 
 > Ejercicio 0772 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0772-integrador-preguntas-con-respuesta-generada`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0772-integrador-preguntas-con-respuesta-generada`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0772-integrador-preguntas-con-respuesta-generada`
+- **Repo:** `patricioarmesto/0772-integrador-preguntas-con-respuesta-generada`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Terraform Cloud?
 
 > Ejercicio 0199 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / IaC** | Repo: `como-funciona/0199-terraform-cloud`
+> Nivel: **Avanzado** | Track: **Platform / IaC** | Repo: `patricioarmesto/0199-terraform-cloud`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0199-terraform-cloud`
+- **Repo:** `patricioarmesto/0199-terraform-cloud`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

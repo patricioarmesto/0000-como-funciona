@@ -1,7 +1,7 @@
 # ¿Cómo funciona Passkeys?
 
 > Ejercicio 0213 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Seguridad / Auth** | Repo: `como-funciona/0213-passkeys`
+> Nivel: **Inicial** | Track: **Seguridad / Auth** | Repo: `patricioarmesto/0213-passkeys`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0213-passkeys`
+- **Repo:** `patricioarmesto/0213-passkeys`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cronitor?
 
 > Ejercicio 0897 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Observabilidad** | Repo: `como-funciona/0897-cronitor`
+> Nivel: **Inicial** | Track: **Observabilidad** | Repo: `patricioarmesto/0897-cronitor`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0897-cronitor`
+- **Repo:** `patricioarmesto/0897-cronitor`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

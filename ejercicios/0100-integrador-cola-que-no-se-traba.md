@@ -1,7 +1,7 @@
 # Integrador: Procesador que no se traba
 
 > Ejercicio 0100 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0100-integrador-cola-que-no-se-traba`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0100-integrador-cola-que-no-se-traba`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0100-integrador-cola-que-no-se-traba`
+- **Repo:** `patricioarmesto/0100-integrador-cola-que-no-se-traba`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

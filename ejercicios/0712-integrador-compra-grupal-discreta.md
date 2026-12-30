@@ -1,7 +1,7 @@
 # Integrador: Compra grupal discreta
 
 > Ejercicio 0712 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0712-integrador-compra-grupal-discreta`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0712-integrador-compra-grupal-discreta`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0712-integrador-compra-grupal-discreta`
+- **Repo:** `patricioarmesto/0712-integrador-compra-grupal-discreta`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

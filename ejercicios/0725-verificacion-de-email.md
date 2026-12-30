@@ -1,7 +1,7 @@
 # ¿Cómo funciona Verificación de email?
 
 > Ejercicio 0725 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0725-verificacion-de-email`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `patricioarmesto/0725-verificacion-de-email`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0725-verificacion-de-email`
+- **Repo:** `patricioarmesto/0725-verificacion-de-email`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

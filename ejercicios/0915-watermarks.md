@@ -1,7 +1,7 @@
 # ¿Cómo funciona Watermarks?
 
 > Ejercicio 0915 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/0915-watermarks`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `patricioarmesto/0915-watermarks`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0915-watermarks`
+- **Repo:** `patricioarmesto/0915-watermarks`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Minecraft?
 
 > Ejercicio 0443 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Juegos** | Repo: `como-funciona/0443-minecraft`
+> Nivel: **Avanzado** | Track: **Juegos** | Repo: `patricioarmesto/0443-minecraft`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0443-minecraft`
+- **Repo:** `patricioarmesto/0443-minecraft`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

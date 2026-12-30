@@ -1,7 +1,7 @@
 # ¿Cómo funciona RocksDB?
 
 > Ejercicio 0623 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `como-funciona/0623-rocksdb`
+> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `patricioarmesto/0623-rocksdb`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0623-rocksdb`
+- **Repo:** `patricioarmesto/0623-rocksdb`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

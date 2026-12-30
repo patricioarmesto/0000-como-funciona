@@ -1,7 +1,7 @@
 # ¿Cómo funciona Amazon ECS?
 
 > Ejercicio 0774 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / Deploy** | Repo: `como-funciona/0774-aws-ecs`
+> Nivel: **Medio** | Track: **Platform / Deploy** | Repo: `patricioarmesto/0774-aws-ecs`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0774-aws-ecs`
+- **Repo:** `patricioarmesto/0774-aws-ecs`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona WordPress?
 
 > Ejercicio 0409 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Contenido** | Repo: `como-funciona/0409-wordpress`
+> Nivel: **Inicial** | Track: **Contenido** | Repo: `patricioarmesto/0409-wordpress`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0409-wordpress`
+- **Repo:** `patricioarmesto/0409-wordpress`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Commit en dos fases?
 
 > Ejercicio 0535 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0535-commit-en-dos-fases`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `patricioarmesto/0535-commit-en-dos-fases`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0535-commit-en-dos-fases`
+- **Repo:** `patricioarmesto/0535-commit-en-dos-fases`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

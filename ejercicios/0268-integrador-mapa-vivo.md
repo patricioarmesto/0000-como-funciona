@@ -1,7 +1,7 @@
 # Integrador: Mapa que aprende del tránsito
 
 > Ejercicio 0268 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0268-integrador-mapa-vivo`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0268-integrador-mapa-vivo`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0268-integrador-mapa-vivo`
+- **Repo:** `patricioarmesto/0268-integrador-mapa-vivo`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

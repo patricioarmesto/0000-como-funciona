@@ -1,7 +1,7 @@
 # ¿Cómo funciona Medisafe?
 
 > Ejercicio 0473 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Salud** | Repo: `como-funciona/0473-medisafe`
+> Nivel: **Inicial** | Track: **Salud** | Repo: `patricioarmesto/0473-medisafe`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0473-medisafe`
+- **Repo:** `patricioarmesto/0473-medisafe`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

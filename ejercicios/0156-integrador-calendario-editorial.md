@@ -1,7 +1,7 @@
 # Integrador: Calendario editorial
 
 > Ejercicio 0156 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0156-integrador-calendario-editorial`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0156-integrador-calendario-editorial`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0156-integrador-calendario-editorial`
+- **Repo:** `patricioarmesto/0156-integrador-calendario-editorial`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

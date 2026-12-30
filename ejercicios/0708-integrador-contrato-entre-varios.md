@@ -1,7 +1,7 @@
 # Integrador: Contrato entre varios
 
 > Ejercicio 0708 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0708-integrador-contrato-entre-varios`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0708-integrador-contrato-entre-varios`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0708-integrador-contrato-entre-varios`
+- **Repo:** `patricioarmesto/0708-integrador-contrato-entre-varios`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

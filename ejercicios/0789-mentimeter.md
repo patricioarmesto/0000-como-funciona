@@ -1,7 +1,7 @@
 # ¿Cómo funciona Mentimeter?
 
 > Ejercicio 0789 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Realtime** | Repo: `como-funciona/0789-mentimeter`
+> Nivel: **Inicial** | Track: **Realtime** | Repo: `patricioarmesto/0789-mentimeter`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0789-mentimeter`
+- **Repo:** `patricioarmesto/0789-mentimeter`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

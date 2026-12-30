@@ -1,7 +1,7 @@
 # ¿Cómo funciona Menú con QR?
 
 > Ejercicio 0885 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0885-menu-con-qr`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `patricioarmesto/0885-menu-con-qr`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0885-menu-con-qr`
+- **Repo:** `patricioarmesto/0885-menu-con-qr`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

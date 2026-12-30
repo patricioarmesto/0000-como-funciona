@@ -1,7 +1,7 @@
 # ¿Cómo funciona Fichada de empleados?
 
 > Ejercicio 0817 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `como-funciona/0817-fichada-de-empleados`
+> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `patricioarmesto/0817-fichada-de-empleados`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0817-fichada-de-empleados`
+- **Repo:** `patricioarmesto/0817-fichada-de-empleados`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

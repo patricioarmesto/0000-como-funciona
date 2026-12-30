@@ -1,7 +1,7 @@
 # ¿Cómo funciona Privacidad diferencial?
 
 > Ejercicio 0439 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Privacidad / GDPR** | Repo: `como-funciona/0439-privacidad-diferencial`
+> Nivel: **Avanzado** | Track: **Privacidad / GDPR** | Repo: `patricioarmesto/0439-privacidad-diferencial`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0439-privacidad-diferencial`
+- **Repo:** `patricioarmesto/0439-privacidad-diferencial`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

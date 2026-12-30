@@ -1,7 +1,7 @@
 # ¿Cómo funciona Meilisearch?
 
 > Ejercicio 0309 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Búsqueda** | Repo: `como-funciona/0309-meilisearch`
+> Nivel: **Inicial** | Track: **Búsqueda** | Repo: `patricioarmesto/0309-meilisearch`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0309-meilisearch`
+- **Repo:** `patricioarmesto/0309-meilisearch`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Ansible?
 
 > Ejercicio 0593 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Platform / Infraestructura** | Repo: `como-funciona/0593-ansible`
+> Nivel: **Inicial** | Track: **Platform / Infraestructura** | Repo: `patricioarmesto/0593-ansible`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0593-ansible`
+- **Repo:** `patricioarmesto/0593-ansible`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

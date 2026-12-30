@@ -1,7 +1,7 @@
 # ¿Cómo funciona Retry con Kafka?
 
 > Ejercicio 0098 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Streams / Eventos** | Repo: `como-funciona/0098-kafka-retry`
+> Nivel: **Medio** | Track: **Streams / Eventos** | Repo: `patricioarmesto/0098-kafka-retry`
 
 ## Aprende construyendo
 
@@ -113,6 +113,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0098-kafka-retry`
+- **Repo:** `patricioarmesto/0098-kafka-retry`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

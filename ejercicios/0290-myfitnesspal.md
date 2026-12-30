@@ -1,7 +1,7 @@
 # ¿Cómo funciona MyFitnessPal?
 
 > Ejercicio 0290 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Salud** | Repo: `como-funciona/0290-myfitnesspal`
+> Nivel: **Medio** | Track: **Salud** | Repo: `patricioarmesto/0290-myfitnesspal`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0290-myfitnesspal`
+- **Repo:** `patricioarmesto/0290-myfitnesspal`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

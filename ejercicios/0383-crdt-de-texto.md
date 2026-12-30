@@ -1,7 +1,7 @@
 # ¿Cómo funciona CRDT de texto?
 
 > Ejercicio 0383 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0383-crdt-de-texto`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `patricioarmesto/0383-crdt-de-texto`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0383-crdt-de-texto`
+- **Repo:** `patricioarmesto/0383-crdt-de-texto`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

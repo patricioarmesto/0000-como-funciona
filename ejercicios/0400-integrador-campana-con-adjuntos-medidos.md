@@ -1,7 +1,7 @@
 # Integrador: Campaña con adjuntos medidos
 
 > Ejercicio 0400 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0400-integrador-campana-con-adjuntos-medidos`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0400-integrador-campana-con-adjuntos-medidos`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0400-integrador-campana-con-adjuntos-medidos`
+- **Repo:** `patricioarmesto/0400-integrador-campana-con-adjuntos-medidos`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

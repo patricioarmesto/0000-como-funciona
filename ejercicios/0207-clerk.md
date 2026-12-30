@@ -1,7 +1,7 @@
 # ¿Cómo funciona Clerk?
 
 > Ejercicio 0207 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Seguridad / Auth** | Repo: `como-funciona/0207-clerk`
+> Nivel: **Avanzado** | Track: **Seguridad / Auth** | Repo: `patricioarmesto/0207-clerk`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0207-clerk`
+- **Repo:** `patricioarmesto/0207-clerk`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

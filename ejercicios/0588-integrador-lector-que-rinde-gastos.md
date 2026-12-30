@@ -1,7 +1,7 @@
 # Integrador: Lector que rinde gastos
 
 > Ejercicio 0588 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0588-integrador-lector-que-rinde-gastos`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0588-integrador-lector-que-rinde-gastos`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0588-integrador-lector-que-rinde-gastos`
+- **Repo:** `patricioarmesto/0588-integrador-lector-que-rinde-gastos`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Billetera de solo consulta
 
 > Ejercicio 0612 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0612-integrador-billetera-de-solo-consulta`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0612-integrador-billetera-de-solo-consulta`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0612-integrador-billetera-de-solo-consulta`
+- **Repo:** `patricioarmesto/0612-integrador-billetera-de-solo-consulta`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

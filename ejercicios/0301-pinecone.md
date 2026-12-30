@@ -1,7 +1,7 @@
 # ¿Cómo funciona Pinecone?
 
 > Ejercicio 0301 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **IA / Vectores** | Repo: `como-funciona/0301-pinecone`
+> Nivel: **Inicial** | Track: **IA / Vectores** | Repo: `patricioarmesto/0301-pinecone`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0301-pinecone`
+- **Repo:** `patricioarmesto/0301-pinecone`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

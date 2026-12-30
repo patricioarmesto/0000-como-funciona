@@ -1,7 +1,7 @@
 # ¿Cómo funciona Disqus?
 
 > Ejercicio 0385 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Social** | Repo: `como-funciona/0385-disqus`
+> Nivel: **Inicial** | Track: **Social** | Repo: `patricioarmesto/0385-disqus`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0385-disqus`
+- **Repo:** `patricioarmesto/0385-disqus`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

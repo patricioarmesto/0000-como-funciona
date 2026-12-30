@@ -1,7 +1,7 @@
 # ¿Cómo funciona Clasificación de Texto?
 
 > Ejercicio 0351 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0351-patron-011-clasificación-de-texto`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `patricioarmesto/0351-patron-011-clasificación-de-texto`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0351-patron-011-clasificación-de-texto`
+- **Repo:** `patricioarmesto/0351-patron-011-clasificación-de-texto`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Pastebin?
 
 > Ejercicio 0177 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Herramientas** | Repo: `como-funciona/0177-pastebin`
+> Nivel: **Inicial** | Track: **Herramientas** | Repo: `patricioarmesto/0177-pastebin`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0177-pastebin`
+- **Repo:** `patricioarmesto/0177-pastebin`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

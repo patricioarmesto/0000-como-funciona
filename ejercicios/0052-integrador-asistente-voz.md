@@ -1,7 +1,7 @@
 # Integrador: Asistente de voz
 
 > Ejercicio 0052 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0052-integrador-asistente-voz`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0052-integrador-asistente-voz`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0052-integrador-asistente-voz`
+- **Repo:** `patricioarmesto/0052-integrador-asistente-voz`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

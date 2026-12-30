@@ -1,7 +1,7 @@
 # ¿Cómo funciona GitHub Actions?
 
 > Ejercicio 0190 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / CI-CD** | Repo: `como-funciona/0190-github-actions`
+> Nivel: **Medio** | Track: **Platform / CI-CD** | Repo: `patricioarmesto/0190-github-actions`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0190-github-actions`
+- **Repo:** `patricioarmesto/0190-github-actions`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

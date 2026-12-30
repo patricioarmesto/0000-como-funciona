@@ -1,7 +1,7 @@
 # ¿Cómo funciona Shopify?
 
 > Ejercicio 0003 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **E-commerce / Pagos** | Repo: `como-funciona/0003-shopify`
+> Nivel: **Avanzado** | Track: **E-commerce / Pagos** | Repo: `patricioarmesto/0003-shopify`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0003-shopify`
+- **Repo:** `patricioarmesto/0003-shopify`
 - **Índice general:** `../README.md`
 - **Estado:** Terminado

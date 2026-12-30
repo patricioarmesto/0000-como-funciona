@@ -1,7 +1,7 @@
 # ¿Cómo funciona Envoy?
 
 > Ejercicio 0859 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Redes / Proxy** | Repo: `como-funciona/0859-envoy`
+> Nivel: **Avanzado** | Track: **Redes / Proxy** | Repo: `patricioarmesto/0859-envoy`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0859-envoy`
+- **Repo:** `patricioarmesto/0859-envoy`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

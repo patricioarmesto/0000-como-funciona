@@ -1,7 +1,7 @@
 # ¿Cómo funciona OpenTable?
 
 > Ejercicio 0550 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Reservas** | Repo: `como-funciona/0550-opentable`
+> Nivel: **Medio** | Track: **Reservas** | Repo: `patricioarmesto/0550-opentable`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0550-opentable`
+- **Repo:** `patricioarmesto/0550-opentable`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

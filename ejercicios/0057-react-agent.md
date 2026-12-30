@@ -1,7 +1,7 @@
 # ¿Cómo funciona ReAct Agent?
 
 > Ejercicio 0057 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **IA / Harness Engineering** | Repo: `como-funciona/0057-react-agent`
+> Nivel: **Inicial** | Track: **IA / Harness Engineering** | Repo: `patricioarmesto/0057-react-agent`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0057-react-agent`
+- **Repo:** `patricioarmesto/0057-react-agent`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

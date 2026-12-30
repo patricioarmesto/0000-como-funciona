@@ -1,7 +1,7 @@
 # ¿Cómo funciona Fly.io?
 
 > Ejercicio 0702 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / Deploy** | Repo: `como-funciona/0702-fly-io`
+> Nivel: **Medio** | Track: **Platform / Deploy** | Repo: `patricioarmesto/0702-fly-io`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0702-fly-io`
+- **Repo:** `patricioarmesto/0702-fly-io`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

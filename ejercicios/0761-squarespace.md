@@ -1,7 +1,7 @@
 # ¿Cómo funciona Squarespace?
 
 > Ejercicio 0761 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Contenido** | Repo: `como-funciona/0761-squarespace`
+> Nivel: **Inicial** | Track: **Contenido** | Repo: `patricioarmesto/0761-squarespace`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0761-squarespace`
+- **Repo:** `patricioarmesto/0761-squarespace`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

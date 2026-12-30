@@ -1,7 +1,7 @@
 # ¿Cómo funciona Temporal?
 
 > Ejercicio 0851 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Workflows** | Repo: `como-funciona/0851-temporal`
+> Nivel: **Avanzado** | Track: **Workflows** | Repo: `patricioarmesto/0851-temporal`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0851-temporal`
+- **Repo:** `patricioarmesto/0851-temporal`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

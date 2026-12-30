@@ -1,7 +1,7 @@
 # ¿Cómo funciona Circuit breaker?
 
 > Ejercicio 0767 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0767-circuit-breaker`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `patricioarmesto/0767-circuit-breaker`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0767-circuit-breaker`
+- **Repo:** `patricioarmesto/0767-circuit-breaker`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

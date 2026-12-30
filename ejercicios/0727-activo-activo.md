@@ -1,7 +1,7 @@
 # ¿Cómo funciona Activo-activo?
 
 > Ejercicio 0727 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0727-activo-activo`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `patricioarmesto/0727-activo-activo`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0727-activo-activo`
+- **Repo:** `patricioarmesto/0727-activo-activo`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

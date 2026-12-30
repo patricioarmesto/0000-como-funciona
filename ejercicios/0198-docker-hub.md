@@ -1,7 +1,7 @@
 # ¿Cómo funciona Docker Hub?
 
 > Ejercicio 0198 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / Registry** | Repo: `como-funciona/0198-docker-hub`
+> Nivel: **Medio** | Track: **Platform / Registry** | Repo: `patricioarmesto/0198-docker-hub`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0198-docker-hub`
+- **Repo:** `patricioarmesto/0198-docker-hub`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

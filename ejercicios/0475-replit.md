@@ -1,7 +1,7 @@
 # ¿Cómo funciona Replit?
 
 > Ejercicio 0475 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / DevTools** | Repo: `como-funciona/0475-replit`
+> Nivel: **Avanzado** | Track: **Platform / DevTools** | Repo: `patricioarmesto/0475-replit`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0475-replit`
+- **Repo:** `patricioarmesto/0475-replit`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

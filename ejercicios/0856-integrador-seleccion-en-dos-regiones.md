@@ -1,7 +1,7 @@
 # Integrador: Selección en dos regiones
 
 > Ejercicio 0856 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0856-integrador-seleccion-en-dos-regiones`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0856-integrador-seleccion-en-dos-regiones`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0856-integrador-seleccion-en-dos-regiones`
+- **Repo:** `patricioarmesto/0856-integrador-seleccion-en-dos-regiones`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

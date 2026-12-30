@@ -1,7 +1,7 @@
 # ¿Cómo funciona PostHog?
 
 > Ejercicio 0071 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Analytics** | Repo: `como-funciona/0071-posthog`
+> Nivel: **Avanzado** | Track: **Analytics** | Repo: `patricioarmesto/0071-posthog`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0071-posthog`
+- **Repo:** `patricioarmesto/0071-posthog`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

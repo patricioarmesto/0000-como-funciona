@@ -1,7 +1,7 @@
 # ¿Cómo funciona Hugging Face?
 
 > Ejercicio 0679 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **IA / Plataforma** | Repo: `como-funciona/0679-hugging-face`
+> Nivel: **Avanzado** | Track: **IA / Plataforma** | Repo: `patricioarmesto/0679-hugging-face`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0679-hugging-face`
+- **Repo:** `patricioarmesto/0679-hugging-face`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

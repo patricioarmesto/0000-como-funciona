@@ -1,7 +1,7 @@
 # ¿Cómo funciona Inventario Predictivo?
 
 > Ejercicio 0358 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `como-funciona/0358-patron-016-inventario-predictivo`
+> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `patricioarmesto/0358-patron-016-inventario-predictivo`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0358-patron-016-inventario-predictivo`
+- **Repo:** `patricioarmesto/0358-patron-016-inventario-predictivo`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

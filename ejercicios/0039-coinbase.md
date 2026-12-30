@@ -1,7 +1,7 @@
 # ¿Cómo funciona Coinbase?
 
 > Ejercicio 0039 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Fintech / Crypto** | Repo: `como-funciona/0039-coinbase`
+> Nivel: **Avanzado** | Track: **Fintech / Crypto** | Repo: `patricioarmesto/0039-coinbase`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0039-coinbase`
+- **Repo:** `patricioarmesto/0039-coinbase`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona ChatGPT?
 
 > Ejercicio 0042 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / Agentes** | Repo: `como-funciona/0042-chatgpt`
+> Nivel: **Medio** | Track: **IA / Agentes** | Repo: `patricioarmesto/0042-chatgpt`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0042-chatgpt`
+- **Repo:** `patricioarmesto/0042-chatgpt`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

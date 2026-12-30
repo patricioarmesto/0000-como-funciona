@@ -1,7 +1,7 @@
 # ¿Cómo funciona Dependabot?
 
 > Ejercicio 0562 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / DevTools** | Repo: `como-funciona/0562-dependabot`
+> Nivel: **Medio** | Track: **Platform / DevTools** | Repo: `patricioarmesto/0562-dependabot`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0562-dependabot`
+- **Repo:** `patricioarmesto/0562-dependabot`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

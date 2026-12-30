@@ -1,7 +1,7 @@
 # ¿Cómo funciona Casilleros de entrega?
 
 > Ejercicio 0801 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `como-funciona/0801-casilleros-de-entrega`
+> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `patricioarmesto/0801-casilleros-de-entrega`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0801-casilleros-de-entrega`
+- **Repo:** `patricioarmesto/0801-casilleros-de-entrega`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

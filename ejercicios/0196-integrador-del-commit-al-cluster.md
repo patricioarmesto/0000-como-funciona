@@ -1,7 +1,7 @@
 # Integrador: Del commit al cluster
 
 > Ejercicio 0196 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0196-integrador-del-commit-al-cluster`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0196-integrador-del-commit-al-cluster`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0196-integrador-del-commit-al-cluster`
+- **Repo:** `patricioarmesto/0196-integrador-del-commit-al-cluster`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Un conductor, tres aplicaciones
 
 > Ejercicio 0264 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0264-integrador-un-conductor-tres-apps`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0264-integrador-un-conductor-tres-apps`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0264-integrador-un-conductor-tres-apps`
+- **Repo:** `patricioarmesto/0264-integrador-un-conductor-tres-apps`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Dropbox?
 
 > Ejercicio 0171 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Almacenamiento** | Repo: `como-funciona/0171-dropbox`
+> Nivel: **Avanzado** | Track: **Almacenamiento** | Repo: `patricioarmesto/0171-dropbox`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0171-dropbox`
+- **Repo:** `patricioarmesto/0171-dropbox`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Distributed Lock?
 
 > Ejercicio 0115 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Paralelismo / Concurrencia** | Repo: `como-funciona/0115-concurrency-lock`
+> Nivel: **Avanzado** | Track: **Paralelismo / Concurrencia** | Repo: `patricioarmesto/0115-concurrency-lock`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0115-concurrency-lock`
+- **Repo:** `patricioarmesto/0115-concurrency-lock`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

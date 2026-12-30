@@ -1,7 +1,7 @@
 # ¿Cómo funciona Jupyter?
 
 > Ejercicio 0446 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / DevTools** | Repo: `como-funciona/0446-jupyter`
+> Nivel: **Medio** | Track: **IA / DevTools** | Repo: `patricioarmesto/0446-jupyter`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0446-jupyter`
+- **Repo:** `patricioarmesto/0446-jupyter`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

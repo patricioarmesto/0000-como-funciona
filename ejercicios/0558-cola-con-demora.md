@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cola con demora?
 
 > Ejercicio 0558 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `como-funciona/0558-cola-con-demora`
+> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `patricioarmesto/0558-cola-con-demora`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0558-cola-con-demora`
+- **Repo:** `patricioarmesto/0558-cola-con-demora`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Sobras con pronóstico
 
 > Ejercicio 0952 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0952-integrador-sobras-con-pronostico`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0952-integrador-sobras-con-pronostico`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0952-integrador-sobras-con-pronostico`
+- **Repo:** `patricioarmesto/0952-integrador-sobras-con-pronostico`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

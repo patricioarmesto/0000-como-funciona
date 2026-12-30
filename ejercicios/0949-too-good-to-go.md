@@ -1,7 +1,7 @@
 # ¿Cómo funciona Too Good To Go?
 
 > Ejercicio 0949 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Delivery** | Repo: `como-funciona/0949-too-good-to-go`
+> Nivel: **Inicial** | Track: **Delivery** | Repo: `patricioarmesto/0949-too-good-to-go`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0949-too-good-to-go`
+- **Repo:** `patricioarmesto/0949-too-good-to-go`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

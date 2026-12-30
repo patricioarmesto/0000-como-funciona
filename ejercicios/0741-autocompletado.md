@@ -1,7 +1,7 @@
 # ¿Cómo funciona Autocompletado?
 
 > Ejercicio 0741 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0741-autocompletado`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `patricioarmesto/0741-autocompletado`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0741-autocompletado`
+- **Repo:** `patricioarmesto/0741-autocompletado`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Airbyte?
 
 > Ejercicio 0502 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Datos / Pipelines** | Repo: `como-funciona/0502-airbyte`
+> Nivel: **Medio** | Track: **Datos / Pipelines** | Repo: `patricioarmesto/0502-airbyte`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0502-airbyte`
+- **Repo:** `patricioarmesto/0502-airbyte`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

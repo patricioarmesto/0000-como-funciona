@@ -1,7 +1,7 @@
 # Integrador: Ventas con comisión diaria
 
 > Ejercicio 0824 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0824-integrador-ventas-con-comision-diaria`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0824-integrador-ventas-con-comision-diaria`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0824-integrador-ventas-con-comision-diaria`
+- **Repo:** `patricioarmesto/0824-integrador-ventas-con-comision-diaria`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

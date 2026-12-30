@@ -1,7 +1,7 @@
 # Integrador: Centro de operaciones de drones
 
 > Ejercicio 0012 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0012-integrador-drones-ops`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0012-integrador-drones-ops`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0012-integrador-drones-ops`
+- **Repo:** `patricioarmesto/0012-integrador-drones-ops`
 - **Índice general:** `../README.md`
 - **Estado:** Terminado

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Reserva de canchas?
 
 > Ejercicio 0417 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `como-funciona/0417-reserva-de-canchas`
+> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `patricioarmesto/0417-reserva-de-canchas`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0417-reserva-de-canchas`
+- **Repo:** `patricioarmesto/0417-reserva-de-canchas`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

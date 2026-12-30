@@ -1,7 +1,7 @@
 # ¿Cómo funciona Calendly?
 
 > Ejercicio 0008 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Agenda / Concurrencia** | Repo: `como-funciona/0008-calendly`
+> Nivel: **Inicial** | Track: **Agenda / Concurrencia** | Repo: `patricioarmesto/0008-calendly`
 
 ## Aprende construyendo
 
@@ -60,6 +60,6 @@ En el repo `0008-calendly`:
 
 ## Repo
 
-- **Repo:** `como-funciona/0008-calendly`
+- **Repo:** `patricioarmesto/0008-calendly`
 - **Índice general:** `../README.md`
 - **Estado:** Terminado

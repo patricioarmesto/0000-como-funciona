@@ -1,7 +1,7 @@
 # ¿Cómo funciona Sync por bloques?
 
 > Ejercicio 0939 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/0939-sync-por-bloques`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `patricioarmesto/0939-sync-por-bloques`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0939-sync-por-bloques`
+- **Repo:** `patricioarmesto/0939-sync-por-bloques`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Mercado de paquetes
 
 > Ejercicio 0488 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0488-integrador-mercado-de-paquetes`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0488-integrador-mercado-de-paquetes`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0488-integrador-mercado-de-paquetes`
+- **Repo:** `patricioarmesto/0488-integrador-mercado-de-paquetes`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

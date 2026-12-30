@@ -1,7 +1,7 @@
 # Integrador: Medidores que facturan
 
 > Ejercicio 0096 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0096-integrador-medidores-facturados`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0096-integrador-medidores-facturados`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0096-integrador-medidores-facturados`
+- **Repo:** `patricioarmesto/0096-integrador-medidores-facturados`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Cine con cuenta conectada
 
 > Ejercicio 0424 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0424-integrador-cine-con-cuenta-conectada`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0424-integrador-cine-con-cuenta-conectada`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0424-integrador-cine-con-cuenta-conectada`
+- **Repo:** `patricioarmesto/0424-integrador-cine-con-cuenta-conectada`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

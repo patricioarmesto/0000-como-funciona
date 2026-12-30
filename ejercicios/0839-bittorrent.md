@@ -1,7 +1,7 @@
 # ¿Cómo funciona BitTorrent?
 
 > Ejercicio 0839 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Redes** | Repo: `como-funciona/0839-bittorrent`
+> Nivel: **Avanzado** | Track: **Redes** | Repo: `patricioarmesto/0839-bittorrent`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0839-bittorrent`
+- **Repo:** `patricioarmesto/0839-bittorrent`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

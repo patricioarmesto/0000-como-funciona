@@ -1,7 +1,7 @@
 # ¿Cómo funciona Tarjeta de regalo?
 
 > Ejercicio 0913 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `como-funciona/0913-tarjeta-de-regalo`
+> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `patricioarmesto/0913-tarjeta-de-regalo`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0913-tarjeta-de-regalo`
+- **Repo:** `patricioarmesto/0913-tarjeta-de-regalo`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Write skew?
 
 > Ejercicio 0683 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/0683-write-skew`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `patricioarmesto/0683-write-skew`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0683-write-skew`
+- **Repo:** `patricioarmesto/0683-write-skew`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

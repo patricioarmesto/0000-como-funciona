@@ -1,7 +1,7 @@
 # ¿Cómo funciona Zelle?
 
 > Ejercicio 0811 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Pagos** | Repo: `como-funciona/0811-zelle`
+> Nivel: **Avanzado** | Track: **Pagos** | Repo: `patricioarmesto/0811-zelle`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0811-zelle`
+- **Repo:** `patricioarmesto/0811-zelle`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

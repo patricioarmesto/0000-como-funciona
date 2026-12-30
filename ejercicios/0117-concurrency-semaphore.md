@@ -1,7 +1,7 @@
 # ¿Cómo funciona Semáforo Distribuido?
 
 > Ejercicio 0117 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Paralelismo / Concurrencia** | Repo: `como-funciona/0117-concurrency-semaphore`
+> Nivel: **Inicial** | Track: **Paralelismo / Concurrencia** | Repo: `patricioarmesto/0117-concurrency-semaphore`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0117-concurrency-semaphore`
+- **Repo:** `patricioarmesto/0117-concurrency-semaphore`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Failover de base?
 
 > Ejercicio 0667 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/0667-failover-de-base`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `patricioarmesto/0667-failover-de-base`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0667-failover-de-base`
+- **Repo:** `patricioarmesto/0667-failover-de-base`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

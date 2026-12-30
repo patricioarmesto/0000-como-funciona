@@ -1,7 +1,7 @@
 # Integrador: Banco de errores para asistentes
 
 > Ejercicio 0628 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0628-integrador-banco-de-errores-para-asistentes`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0628-integrador-banco-de-errores-para-asistentes`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0628-integrador-banco-de-errores-para-asistentes`
+- **Repo:** `patricioarmesto/0628-integrador-banco-de-errores-para-asistentes`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

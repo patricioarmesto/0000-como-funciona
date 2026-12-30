@@ -1,7 +1,7 @@
 # Integrador: Avisos en varias regiones
 
 > Ejercicio 0696 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0696-integrador-avisos-en-varias-regiones`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0696-integrador-avisos-en-varias-regiones`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0696-integrador-avisos-en-varias-regiones`
+- **Repo:** `patricioarmesto/0696-integrador-avisos-en-varias-regiones`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

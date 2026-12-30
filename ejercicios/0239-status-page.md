@@ -1,7 +1,7 @@
 # ¿Cómo funciona Status Page?
 
 > Ejercicio 0239 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Observabilidad** | Repo: `como-funciona/0239-status-page`
+> Nivel: **Avanzado** | Track: **Observabilidad** | Repo: `patricioarmesto/0239-status-page`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0239-status-page`
+- **Repo:** `patricioarmesto/0239-status-page`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

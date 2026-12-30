@@ -1,7 +1,7 @@
 # ¿Cómo funciona Giphy?
 
 > Ejercicio 0509 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Imágenes** | Repo: `como-funciona/0509-giphy`
+> Nivel: **Inicial** | Track: **Imágenes** | Repo: `patricioarmesto/0509-giphy`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0509-giphy`
+- **Repo:** `patricioarmesto/0509-giphy`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

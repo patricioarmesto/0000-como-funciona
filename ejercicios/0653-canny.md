@@ -1,7 +1,7 @@
 # ¿Cómo funciona Canny?
 
 > Ejercicio 0653 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Productividad** | Repo: `como-funciona/0653-canny`
+> Nivel: **Inicial** | Track: **Productividad** | Repo: `patricioarmesto/0653-canny`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0653-canny`
+- **Repo:** `patricioarmesto/0653-canny`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

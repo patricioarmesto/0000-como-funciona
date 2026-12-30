@@ -1,7 +1,7 @@
 # ¿Cómo funciona Moodle?
 
 > Ejercicio 0441 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Educación** | Repo: `como-funciona/0441-moodle`
+> Nivel: **Inicial** | Track: **Educación** | Repo: `patricioarmesto/0441-moodle`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0441-moodle`
+- **Repo:** `patricioarmesto/0441-moodle`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

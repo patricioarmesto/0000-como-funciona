@@ -1,7 +1,7 @@
 # Integrador: Barrio sin conexión
 
 > Ejercicio 0808 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0808-integrador-barrio-sin-conexion`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0808-integrador-barrio-sin-conexion`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0808-integrador-barrio-sin-conexion`
+- **Repo:** `patricioarmesto/0808-integrador-barrio-sin-conexion`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

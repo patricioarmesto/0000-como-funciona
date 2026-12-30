@@ -1,7 +1,7 @@
 # Integrador: Venta que avisa por chat
 
 > Ejercicio 0380 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0380-integrador-venta-que-avisa-por-chat`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0380-integrador-venta-que-avisa-por-chat`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0380-integrador-venta-que-avisa-por-chat`
+- **Repo:** `patricioarmesto/0380-integrador-venta-que-avisa-por-chat`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

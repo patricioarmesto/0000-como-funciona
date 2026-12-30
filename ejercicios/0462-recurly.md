@@ -1,7 +1,7 @@
 # ¿Cómo funciona Recurly?
 
 > Ejercicio 0462 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Facturación** | Repo: `como-funciona/0462-recurly`
+> Nivel: **Medio** | Track: **Facturación** | Repo: `patricioarmesto/0462-recurly`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0462-recurly`
+- **Repo:** `patricioarmesto/0462-recurly`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

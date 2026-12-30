@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cabify?
 
 > Ejercicio 0262 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Transporte** | Repo: `como-funciona/0262-cabify`
+> Nivel: **Medio** | Track: **Transporte** | Repo: `patricioarmesto/0262-cabify`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0262-cabify`
+- **Repo:** `patricioarmesto/0262-cabify`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

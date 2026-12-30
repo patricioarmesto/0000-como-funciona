@@ -1,7 +1,7 @@
 # Integrador: Venta entre servicios que se mueven
 
 > Ejercicio 0536 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0536-integrador-venta-entre-servicios-que-se-mueven`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0536-integrador-venta-entre-servicios-que-se-mueven`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0536-integrador-venta-entre-servicios-que-se-mueven`
+- **Repo:** `patricioarmesto/0536-integrador-venta-entre-servicios-que-se-mueven`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

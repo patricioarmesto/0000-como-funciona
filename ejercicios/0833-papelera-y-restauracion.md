@@ -1,7 +1,7 @@
 # ¿Cómo funciona Papelera y restauración?
 
 > Ejercicio 0833 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `como-funciona/0833-papelera-y-restauracion`
+> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `patricioarmesto/0833-papelera-y-restauracion`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0833-papelera-y-restauracion`
+- **Repo:** `patricioarmesto/0833-papelera-y-restauracion`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

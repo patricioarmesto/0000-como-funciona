@@ -1,7 +1,7 @@
 # Integrador: Horas a factura
 
 > Ejercicio 0876 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0876-integrador-horas-a-factura`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0876-integrador-horas-a-factura`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0876-integrador-horas-a-factura`
+- **Repo:** `patricioarmesto/0876-integrador-horas-a-factura`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

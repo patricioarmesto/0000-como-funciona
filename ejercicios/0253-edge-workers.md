@@ -1,7 +1,7 @@
 # ¿Cómo funciona Edge Workers?
 
 > Ejercicio 0253 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Mobile / Offline / Edge** | Repo: `como-funciona/0253-edge-workers`
+> Nivel: **Inicial** | Track: **Mobile / Offline / Edge** | Repo: `patricioarmesto/0253-edge-workers`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0253-edge-workers`
+- **Repo:** `patricioarmesto/0253-edge-workers`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

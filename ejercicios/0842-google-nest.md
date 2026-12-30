@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google Nest?
 
 > Ejercicio 0842 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IoT** | Repo: `como-funciona/0842-google-nest`
+> Nivel: **Medio** | Track: **IoT** | Repo: `patricioarmesto/0842-google-nest`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0842-google-nest`
+- **Repo:** `patricioarmesto/0842-google-nest`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

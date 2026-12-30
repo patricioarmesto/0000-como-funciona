@@ -1,7 +1,7 @@
 # ¿Cómo funciona SonarQube?
 
 > Ejercicio 0910 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / DevTools** | Repo: `como-funciona/0910-sonarqube`
+> Nivel: **Medio** | Track: **Platform / DevTools** | Repo: `patricioarmesto/0910-sonarqube`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0910-sonarqube`
+- **Repo:** `patricioarmesto/0910-sonarqube`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

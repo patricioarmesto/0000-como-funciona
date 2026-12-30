@@ -1,7 +1,7 @@
 # ¿Cómo funciona Apollo GraphQL?
 
 > Ejercicio 0754 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **API** | Repo: `como-funciona/0754-apollo-graphql`
+> Nivel: **Medio** | Track: **API** | Repo: `patricioarmesto/0754-apollo-graphql`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0754-apollo-graphql`
+- **Repo:** `patricioarmesto/0754-apollo-graphql`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

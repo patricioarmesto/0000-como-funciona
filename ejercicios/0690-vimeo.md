@@ -1,7 +1,7 @@
 # ¿Cómo funciona Vimeo?
 
 > Ejercicio 0690 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Video** | Repo: `como-funciona/0690-vimeo`
+> Nivel: **Medio** | Track: **Video** | Repo: `patricioarmesto/0690-vimeo`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0690-vimeo`
+- **Repo:** `patricioarmesto/0690-vimeo`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

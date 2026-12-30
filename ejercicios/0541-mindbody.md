@@ -1,7 +1,7 @@
 # ¿Cómo funciona Mindbody?
 
 > Ejercicio 0541 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Reservas** | Repo: `como-funciona/0541-mindbody`
+> Nivel: **Inicial** | Track: **Reservas** | Repo: `patricioarmesto/0541-mindbody`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0541-mindbody`
+- **Repo:** `patricioarmesto/0541-mindbody`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Inscripción con pago QR
 
 > Ejercicio 0896 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0896-integrador-inscripcion-con-pago-qr`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0896-integrador-inscripcion-con-pago-qr`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0896-integrador-inscripcion-con-pago-qr`
+- **Repo:** `patricioarmesto/0896-integrador-inscripcion-con-pago-qr`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

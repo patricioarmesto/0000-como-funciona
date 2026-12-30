@@ -1,7 +1,7 @@
 # ¿Cómo funciona Turso?
 
 > Ejercicio 0327 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `como-funciona/0327-turso`
+> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `patricioarmesto/0327-turso`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0327-turso`
+- **Repo:** `patricioarmesto/0327-turso`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

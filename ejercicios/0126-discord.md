@@ -1,7 +1,7 @@
 # ¿Cómo funciona Discord?
 
 > Ejercicio 0126 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Comunicaciones** | Repo: `como-funciona/0126-discord`
+> Nivel: **Medio** | Track: **Comunicaciones** | Repo: `patricioarmesto/0126-discord`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0126-discord`
+- **Repo:** `patricioarmesto/0126-discord`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Réplica de Postgres?
 
 > Ejercicio 0321 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Bases de Datos** | Repo: `como-funciona/0321-postgres-replica`
+> Nivel: **Inicial** | Track: **Bases de Datos** | Repo: `patricioarmesto/0321-postgres-replica`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0321-postgres-replica`
+- **Repo:** `patricioarmesto/0321-postgres-replica`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

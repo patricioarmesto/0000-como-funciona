@@ -1,7 +1,7 @@
 # ¿Cómo funciona Windsurf?
 
 > Ejercicio 0062 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / DevTools** | Repo: `como-funciona/0062-windsurf`
+> Nivel: **Medio** | Track: **IA / DevTools** | Repo: `patricioarmesto/0062-windsurf`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0062-windsurf`
+- **Repo:** `patricioarmesto/0062-windsurf`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Amazon?
 
 > Ejercicio 0014 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **E-commerce / Pagos** | Repo: `como-funciona/0014-amazon`
+> Nivel: **Medio** | Track: **E-commerce / Pagos** | Repo: `patricioarmesto/0014-amazon`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0014-amazon`
+- **Repo:** `patricioarmesto/0014-amazon`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

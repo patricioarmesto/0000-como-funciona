@@ -1,7 +1,7 @@
 # ¿Cómo funciona Single flight?
 
 > Ejercicio 0490 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `como-funciona/0490-single-flight`
+> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `patricioarmesto/0490-single-flight`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0490-single-flight`
+- **Repo:** `patricioarmesto/0490-single-flight`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

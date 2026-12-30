@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cloudflare?
 
 > Ejercicio 0005 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **CDN / Edge** | Repo: `como-funciona/0005-cloudflare`
+> Nivel: **Inicial** | Track: **CDN / Edge** | Repo: `patricioarmesto/0005-cloudflare`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0005-cloudflare`
+- **Repo:** `patricioarmesto/0005-cloudflare`
 - **Índice general:** `../README.md`
 - **Estado:** Terminado

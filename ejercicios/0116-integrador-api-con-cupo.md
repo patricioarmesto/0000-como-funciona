@@ -1,7 +1,7 @@
 # Integrador: API con cupo compartido
 
 > Ejercicio 0116 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0116-integrador-api-con-cupo`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0116-integrador-api-con-cupo`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0116-integrador-api-con-cupo`
+- **Repo:** `patricioarmesto/0116-integrador-api-con-cupo`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

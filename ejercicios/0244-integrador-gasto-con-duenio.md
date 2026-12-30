@@ -1,7 +1,7 @@
 # Integrador: Gasto con dueño
 
 > Ejercicio 0244 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0244-integrador-gasto-con-duenio`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0244-integrador-gasto-con-duenio`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0244-integrador-gasto-con-duenio`
+- **Repo:** `patricioarmesto/0244-integrador-gasto-con-duenio`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

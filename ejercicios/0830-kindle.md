@@ -1,7 +1,7 @@
 # ¿Cómo funciona Kindle?
 
 > Ejercicio 0830 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Contenido** | Repo: `como-funciona/0830-kindle`
+> Nivel: **Medio** | Track: **Contenido** | Repo: `patricioarmesto/0830-kindle`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0830-kindle`
+- **Repo:** `patricioarmesto/0830-kindle`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

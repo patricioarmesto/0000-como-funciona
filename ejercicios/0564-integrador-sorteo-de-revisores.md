@@ -1,7 +1,7 @@
 # Integrador: Sorteo de revisores
 
 > Ejercicio 0564 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0564-integrador-sorteo-de-revisores`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0564-integrador-sorteo-de-revisores`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0564-integrador-sorteo-de-revisores`
+- **Repo:** `patricioarmesto/0564-integrador-sorteo-de-revisores`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

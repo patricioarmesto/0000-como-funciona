@@ -1,7 +1,7 @@
 # ¿Cómo funciona Strangler fig?
 
 > Ejercicio 0918 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `como-funciona/0918-strangler-fig`
+> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `patricioarmesto/0918-strangler-fig`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0918-strangler-fig`
+- **Repo:** `patricioarmesto/0918-strangler-fig`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

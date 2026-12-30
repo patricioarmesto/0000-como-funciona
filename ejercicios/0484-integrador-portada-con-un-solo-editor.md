@@ -1,7 +1,7 @@
 # Integrador: Portada con un solo editor
 
 > Ejercicio 0484 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0484-integrador-portada-con-un-solo-editor`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0484-integrador-portada-con-un-solo-editor`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0484-integrador-portada-con-un-solo-editor`
+- **Repo:** `patricioarmesto/0484-integrador-portada-con-un-solo-editor`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

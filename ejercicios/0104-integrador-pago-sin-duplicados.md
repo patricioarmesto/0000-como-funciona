@@ -1,7 +1,7 @@
 # Integrador: Pago sin pérdidas ni duplicados
 
 > Ejercicio 0104 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0104-integrador-pago-sin-duplicados`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0104-integrador-pago-sin-duplicados`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0104-integrador-pago-sin-duplicados`
+- **Repo:** `patricioarmesto/0104-integrador-pago-sin-duplicados`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

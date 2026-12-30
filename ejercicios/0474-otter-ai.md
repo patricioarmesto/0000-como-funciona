@@ -1,7 +1,7 @@
 # ¿Cómo funciona Otter.ai?
 
 > Ejercicio 0474 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / Texto** | Repo: `como-funciona/0474-otter-ai`
+> Nivel: **Medio** | Track: **IA / Texto** | Repo: `patricioarmesto/0474-otter-ai`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0474-otter-ai`
+- **Repo:** `patricioarmesto/0474-otter-ai`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Despegar?
 
 > Ejercicio 0274 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Viajes** | Repo: `como-funciona/0274-despegar`
+> Nivel: **Medio** | Track: **Viajes** | Repo: `patricioarmesto/0274-despegar`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0274-despegar`
+- **Repo:** `patricioarmesto/0274-despegar`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

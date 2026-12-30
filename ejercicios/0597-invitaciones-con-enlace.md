@@ -1,7 +1,7 @@
 # ¿Cómo funciona Invitaciones con enlace?
 
 > Ejercicio 0597 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0597-invitaciones-con-enlace`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `patricioarmesto/0597-invitaciones-con-enlace`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0597-invitaciones-con-enlace`
+- **Repo:** `patricioarmesto/0597-invitaciones-con-enlace`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

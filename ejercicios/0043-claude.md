@@ -1,7 +1,7 @@
 # ¿Cómo funciona Claude?
 
 > Ejercicio 0043 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **IA / Agentes** | Repo: `como-funciona/0043-claude`
+> Nivel: **Avanzado** | Track: **IA / Agentes** | Repo: `patricioarmesto/0043-claude`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0043-claude`
+- **Repo:** `patricioarmesto/0043-claude`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

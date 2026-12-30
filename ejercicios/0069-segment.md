@@ -1,7 +1,7 @@
 # ¿Cómo funciona Segment?
 
 > Ejercicio 0069 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Analytics** | Repo: `como-funciona/0069-segment`
+> Nivel: **Inicial** | Track: **Analytics** | Repo: `patricioarmesto/0069-segment`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0069-segment`
+- **Repo:** `patricioarmesto/0069-segment`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

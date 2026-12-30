@@ -1,7 +1,7 @@
 # ¿Cómo funciona Intercom?
 
 > Ejercicio 0430 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Soporte** | Repo: `como-funciona/0430-intercom`
+> Nivel: **Medio** | Track: **Soporte** | Repo: `patricioarmesto/0430-intercom`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0430-intercom`
+- **Repo:** `patricioarmesto/0430-intercom`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer
