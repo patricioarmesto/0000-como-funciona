@@ -1,7 +1,7 @@
 # ¿Cómo funciona OpenAI API Gateway?
 
 > Ejercicio 0295 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **IA / Infra** | Repo: `como-funciona/0295-openai-api`
+> Nivel: **Avanzado** | Track: **IA / Infra** | Repo: `patricioarmesto/0295-openai-api`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0295-openai-api`
+- **Repo:** `patricioarmesto/0295-openai-api`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

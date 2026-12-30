@@ -1,7 +1,7 @@
 # ¿Cómo funciona Klaviyo?
 
 > Ejercicio 0802 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Marketing** | Repo: `como-funciona/0802-klaviyo`
+> Nivel: **Medio** | Track: **Marketing** | Repo: `patricioarmesto/0802-klaviyo`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0802-klaviyo`
+- **Repo:** `patricioarmesto/0802-klaviyo`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

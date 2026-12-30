@@ -1,7 +1,7 @@
 # ¿Cómo funciona B-tree en disco?
 
 > Ejercicio 0555 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/0555-b-tree-en-disco`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `patricioarmesto/0555-b-tree-en-disco`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0555-b-tree-en-disco`
+- **Repo:** `patricioarmesto/0555-b-tree-en-disco`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

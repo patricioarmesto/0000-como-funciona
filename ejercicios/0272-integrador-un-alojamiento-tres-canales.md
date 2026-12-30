@@ -1,7 +1,7 @@
 # Integrador: Un alojamiento en tres canales
 
 > Ejercicio 0272 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0272-integrador-un-alojamiento-tres-canales`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0272-integrador-un-alojamiento-tres-canales`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0272-integrador-un-alojamiento-tres-canales`
+- **Repo:** `patricioarmesto/0272-integrador-un-alojamiento-tres-canales`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

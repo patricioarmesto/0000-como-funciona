@@ -1,7 +1,7 @@
 # ¿Cómo funciona Eventbrite?
 
 > Ejercicio 0437 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Eventos** | Repo: `como-funciona/0437-eventbrite`
+> Nivel: **Inicial** | Track: **Eventos** | Repo: `patricioarmesto/0437-eventbrite`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0437-eventbrite`
+- **Repo:** `patricioarmesto/0437-eventbrite`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

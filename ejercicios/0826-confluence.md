@@ -1,7 +1,7 @@
 # ¿Cómo funciona Confluence?
 
 > Ejercicio 0826 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Productividad** | Repo: `como-funciona/0826-confluence`
+> Nivel: **Medio** | Track: **Productividad** | Repo: `patricioarmesto/0826-confluence`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0826-confluence`
+- **Repo:** `patricioarmesto/0826-confluence`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

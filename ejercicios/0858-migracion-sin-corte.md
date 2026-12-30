@@ -1,7 +1,7 @@
 # ¿Cómo funciona Migración sin corte?
 
 > Ejercicio 0858 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `como-funciona/0858-migracion-sin-corte`
+> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `patricioarmesto/0858-migracion-sin-corte`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0858-migracion-sin-corte`
+- **Repo:** `patricioarmesto/0858-migracion-sin-corte`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

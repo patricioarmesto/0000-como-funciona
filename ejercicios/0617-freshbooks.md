@@ -1,7 +1,7 @@
 # ¿Cómo funciona FreshBooks?
 
 > Ejercicio 0617 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Contabilidad** | Repo: `como-funciona/0617-freshbooks`
+> Nivel: **Inicial** | Track: **Contabilidad** | Repo: `patricioarmesto/0617-freshbooks`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0617-freshbooks`
+- **Repo:** `patricioarmesto/0617-freshbooks`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

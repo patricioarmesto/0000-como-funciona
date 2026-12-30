@@ -1,7 +1,7 @@
 # ¿Cómo funciona Epic Games?
 
 > Ejercicio 0277 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Juegos** | Repo: `como-funciona/0277-epic-games`
+> Nivel: **Inicial** | Track: **Juegos** | Repo: `patricioarmesto/0277-epic-games`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0277-epic-games`
+- **Repo:** `patricioarmesto/0277-epic-games`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

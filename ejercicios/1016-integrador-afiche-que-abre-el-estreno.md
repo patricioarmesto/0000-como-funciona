@@ -1,7 +1,7 @@
 # Integrador: Afiche que abre el estreno
 
 > Ejercicio 1016 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/1016-integrador-afiche-que-abre-el-estreno`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/1016-integrador-afiche-que-abre-el-estreno`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/1016-integrador-afiche-que-abre-el-estreno`
+- **Repo:** `patricioarmesto/1016-integrador-afiche-que-abre-el-estreno`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

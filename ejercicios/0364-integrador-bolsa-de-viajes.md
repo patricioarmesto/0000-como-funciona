@@ -1,7 +1,7 @@
 # Integrador: Bolsa de viajes
 
 > Ejercicio 0364 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0364-integrador-bolsa-de-viajes`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0364-integrador-bolsa-de-viajes`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0364-integrador-bolsa-de-viajes`
+- **Repo:** `patricioarmesto/0364-integrador-bolsa-de-viajes`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

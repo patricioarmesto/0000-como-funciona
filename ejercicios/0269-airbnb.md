@@ -1,7 +1,7 @@
 # ¿Cómo funciona Airbnb?
 
 > Ejercicio 0269 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Viajes** | Repo: `como-funciona/0269-airbnb`
+> Nivel: **Inicial** | Track: **Viajes** | Repo: `patricioarmesto/0269-airbnb`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0269-airbnb`
+- **Repo:** `patricioarmesto/0269-airbnb`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

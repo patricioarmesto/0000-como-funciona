@@ -1,7 +1,7 @@
 # ¿Cómo funciona CircleCI?
 
 > Ejercicio 0193 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Platform / CI-CD** | Repo: `como-funciona/0193-circleci`
+> Nivel: **Inicial** | Track: **Platform / CI-CD** | Repo: `patricioarmesto/0193-circleci`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0193-circleci`
+- **Repo:** `patricioarmesto/0193-circleci`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

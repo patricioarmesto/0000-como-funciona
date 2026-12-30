@@ -1,7 +1,7 @@
 # ¿Cómo funciona CodePen?
 
 > Ejercicio 0793 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Platform / DevTools** | Repo: `como-funciona/0793-codepen`
+> Nivel: **Inicial** | Track: **Platform / DevTools** | Repo: `patricioarmesto/0793-codepen`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0793-codepen`
+- **Repo:** `patricioarmesto/0793-codepen`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

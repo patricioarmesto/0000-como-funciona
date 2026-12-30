@@ -1,7 +1,7 @@
 # ¿Cómo funciona Realtime con Supabase?
 
 > Ejercicio 0329 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Realtime** | Repo: `como-funciona/0329-supabase-realtime`
+> Nivel: **Inicial** | Track: **Realtime** | Repo: `patricioarmesto/0329-supabase-realtime`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0329-supabase-realtime`
+- **Repo:** `patricioarmesto/0329-supabase-realtime`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

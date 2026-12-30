@@ -1,7 +1,7 @@
 # ¿Cómo funciona Debezium?
 
 > Ejercicio 0835 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Streams / Eventos** | Repo: `como-funciona/0835-debezium`
+> Nivel: **Avanzado** | Track: **Streams / Eventos** | Repo: `patricioarmesto/0835-debezium`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0835-debezium`
+- **Repo:** `patricioarmesto/0835-debezium`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

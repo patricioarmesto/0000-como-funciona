@@ -1,7 +1,7 @@
 # Integrador: Recuperar una tarjeta corporativa
 
 > Ejercicio 0852 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0852-integrador-recuperar-una-tarjeta-corporativa`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0852-integrador-recuperar-una-tarjeta-corporativa`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0852-integrador-recuperar-una-tarjeta-corporativa`
+- **Repo:** `patricioarmesto/0852-integrador-recuperar-una-tarjeta-corporativa`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

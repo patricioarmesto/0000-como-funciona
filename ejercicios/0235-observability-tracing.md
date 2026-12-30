@@ -1,7 +1,7 @@
 # ¿Cómo funciona Tracing con OpenTelemetry?
 
 > Ejercicio 0235 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Observabilidad** | Repo: `como-funciona/0235-observability-tracing`
+> Nivel: **Avanzado** | Track: **Observabilidad** | Repo: `patricioarmesto/0235-observability-tracing`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0235-observability-tracing`
+- **Repo:** `patricioarmesto/0235-observability-tracing`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

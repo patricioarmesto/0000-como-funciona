@@ -1,7 +1,7 @@
 # ¿Cómo funciona Moovit?
 
 > Ejercicio 0557 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Transporte** | Repo: `como-funciona/0557-moovit`
+> Nivel: **Inicial** | Track: **Transporte** | Repo: `patricioarmesto/0557-moovit`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0557-moovit`
+- **Repo:** `patricioarmesto/0557-moovit`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

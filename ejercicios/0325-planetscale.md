@@ -1,7 +1,7 @@
 # ¿Cómo funciona PlanetScale?
 
 > Ejercicio 0325 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Bases de Datos** | Repo: `como-funciona/0325-planetscale`
+> Nivel: **Inicial** | Track: **Bases de Datos** | Repo: `patricioarmesto/0325-planetscale`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0325-planetscale`
+- **Repo:** `patricioarmesto/0325-planetscale`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

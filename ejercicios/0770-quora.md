@@ -1,7 +1,7 @@
 # ¿Cómo funciona Quora?
 
 > Ejercicio 0770 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Social** | Repo: `como-funciona/0770-quora`
+> Nivel: **Medio** | Track: **Social** | Repo: `patricioarmesto/0770-quora`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0770-quora`
+- **Repo:** `patricioarmesto/0770-quora`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

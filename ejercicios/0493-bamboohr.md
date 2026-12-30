@@ -1,7 +1,7 @@
 # ¿Cómo funciona BambooHR?
 
 > Ejercicio 0493 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Recursos Humanos** | Repo: `como-funciona/0493-bamboohr`
+> Nivel: **Inicial** | Track: **Recursos Humanos** | Repo: `patricioarmesto/0493-bamboohr`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0493-bamboohr`
+- **Repo:** `patricioarmesto/0493-bamboohr`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

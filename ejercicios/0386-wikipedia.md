@@ -1,7 +1,7 @@
 # ¿Cómo funciona Wikipedia?
 
 > Ejercicio 0386 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Contenido** | Repo: `como-funciona/0386-wikipedia`
+> Nivel: **Medio** | Track: **Contenido** | Repo: `patricioarmesto/0386-wikipedia`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0386-wikipedia`
+- **Repo:** `patricioarmesto/0386-wikipedia`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

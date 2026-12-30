@@ -1,7 +1,7 @@
 # Integrador: Reseñas de flota verificadas
 
 > Ejercicio 0780 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0780-integrador-resenas-de-flota-verificadas`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0780-integrador-resenas-de-flota-verificadas`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0780-integrador-resenas-de-flota-verificadas`
+- **Repo:** `patricioarmesto/0780-integrador-resenas-de-flota-verificadas`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

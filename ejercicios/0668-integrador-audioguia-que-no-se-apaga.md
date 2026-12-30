@@ -1,7 +1,7 @@
 # Integrador: Audioguía que no se apaga
 
 > Ejercicio 0668 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0668-integrador-audioguia-que-no-se-apaga`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0668-integrador-audioguia-que-no-se-apaga`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0668-integrador-audioguia-que-no-se-apaga`
+- **Repo:** `patricioarmesto/0668-integrador-audioguia-que-no-se-apaga`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

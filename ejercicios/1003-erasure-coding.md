@@ -1,7 +1,7 @@
 # ¿Cómo funciona Erasure coding?
 
 > Ejercicio 1003 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/1003-erasure-coding`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `patricioarmesto/1003-erasure-coding`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/1003-erasure-coding`
+- **Repo:** `patricioarmesto/1003-erasure-coding`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

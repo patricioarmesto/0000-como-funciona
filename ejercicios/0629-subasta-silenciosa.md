@@ -1,7 +1,7 @@
 # ¿Cómo funciona Subasta silenciosa?
 
 > Ejercicio 0629 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0629-subasta-silenciosa`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `patricioarmesto/0629-subasta-silenciosa`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0629-subasta-silenciosa`
+- **Repo:** `patricioarmesto/0629-subasta-silenciosa`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona CDN de Imágenes?
 
 > Ejercicio 0315 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **CDN / Edge** | Repo: `como-funciona/0315-cdn-images`
+> Nivel: **Avanzado** | Track: **CDN / Edge** | Repo: `patricioarmesto/0315-cdn-images`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0315-cdn-images`
+- **Repo:** `patricioarmesto/0315-cdn-images`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

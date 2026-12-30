@@ -1,7 +1,7 @@
 # Integrador: Muestra abierta de opiniones
 
 > Ejercicio 0680 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0680-integrador-muestra-abierta-de-opiniones`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0680-integrador-muestra-abierta-de-opiniones`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0680-integrador-muestra-abierta-de-opiniones`
+- **Repo:** `patricioarmesto/0680-integrador-muestra-abierta-de-opiniones`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

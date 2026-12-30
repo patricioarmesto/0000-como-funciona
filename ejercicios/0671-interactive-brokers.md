@@ -1,7 +1,7 @@
 # ¿Cómo funciona Interactive Brokers?
 
 > Ejercicio 0671 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Fintech** | Repo: `como-funciona/0671-interactive-brokers`
+> Nivel: **Avanzado** | Track: **Fintech** | Repo: `patricioarmesto/0671-interactive-brokers`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0671-interactive-brokers`
+- **Repo:** `patricioarmesto/0671-interactive-brokers`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Replicate?
 
 > Ejercicio 0771 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **IA / Plataforma** | Repo: `como-funciona/0771-replicate`
+> Nivel: **Avanzado** | Track: **IA / Plataforma** | Repo: `patricioarmesto/0771-replicate`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0771-replicate`
+- **Repo:** `patricioarmesto/0771-replicate`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

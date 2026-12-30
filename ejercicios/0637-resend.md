@@ -1,7 +1,7 @@
 # ¿Cómo funciona Resend?
 
 > Ejercicio 0637 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Comunicaciones** | Repo: `como-funciona/0637-resend`
+> Nivel: **Inicial** | Track: **Comunicaciones** | Repo: `patricioarmesto/0637-resend`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0637-resend`
+- **Repo:** `patricioarmesto/0637-resend`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

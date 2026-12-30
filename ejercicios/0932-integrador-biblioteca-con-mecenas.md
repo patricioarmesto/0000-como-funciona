@@ -1,7 +1,7 @@
 # Integrador: Biblioteca con mecenas
 
 > Ejercicio 0932 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0932-integrador-biblioteca-con-mecenas`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0932-integrador-biblioteca-con-mecenas`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0932-integrador-biblioteca-con-mecenas`
+- **Repo:** `patricioarmesto/0932-integrador-biblioteca-con-mecenas`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

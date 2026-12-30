@@ -1,7 +1,7 @@
 # ¿Cómo funciona Amazon Redshift?
 
 > Ejercicio 0927 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Datos / Warehouse** | Repo: `como-funciona/0927-redshift`
+> Nivel: **Avanzado** | Track: **Datos / Warehouse** | Repo: `patricioarmesto/0927-redshift`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0927-redshift`
+- **Repo:** `patricioarmesto/0927-redshift`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Delivery con dos billeteras
 
 > Ejercicio 0028 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0028-integrador-delivery-dos-billeteras`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0028-integrador-delivery-dos-billeteras`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0028-integrador-delivery-dos-billeteras`
+- **Repo:** `patricioarmesto/0028-integrador-delivery-dos-billeteras`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

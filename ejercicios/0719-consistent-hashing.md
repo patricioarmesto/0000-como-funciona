@@ -1,7 +1,7 @@
 # ¿Cómo funciona Consistent hashing?
 
 > Ejercicio 0719 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0719-consistent-hashing`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `patricioarmesto/0719-consistent-hashing`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0719-consistent-hashing`
+- **Repo:** `patricioarmesto/0719-consistent-hashing`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

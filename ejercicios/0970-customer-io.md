@@ -1,7 +1,7 @@
 # ¿Cómo funciona Customer.io?
 
 > Ejercicio 0970 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Marketing** | Repo: `como-funciona/0970-customer-io`
+> Nivel: **Medio** | Track: **Marketing** | Repo: `patricioarmesto/0970-customer-io`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0970-customer-io`
+- **Repo:** `patricioarmesto/0970-customer-io`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

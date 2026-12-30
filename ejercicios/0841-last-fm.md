@@ -1,7 +1,7 @@
 # ¿Cómo funciona Last.fm?
 
 > Ejercicio 0841 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Audio** | Repo: `como-funciona/0841-last-fm`
+> Nivel: **Inicial** | Track: **Audio** | Repo: `patricioarmesto/0841-last-fm`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0841-last-fm`
+- **Repo:** `patricioarmesto/0841-last-fm`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

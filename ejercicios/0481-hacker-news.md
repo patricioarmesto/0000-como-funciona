@@ -1,7 +1,7 @@
 # ¿Cómo funciona Hacker News?
 
 > Ejercicio 0481 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Social** | Repo: `como-funciona/0481-hacker-news`
+> Nivel: **Inicial** | Track: **Social** | Repo: `patricioarmesto/0481-hacker-news`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0481-hacker-news`
+- **Repo:** `patricioarmesto/0481-hacker-news`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

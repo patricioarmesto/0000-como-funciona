@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google Drive?
 
 > Ejercicio 0170 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Almacenamiento** | Repo: `como-funciona/0170-google-drive`
+> Nivel: **Medio** | Track: **Almacenamiento** | Repo: `patricioarmesto/0170-google-drive`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0170-google-drive`
+- **Repo:** `patricioarmesto/0170-google-drive`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

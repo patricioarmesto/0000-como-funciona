@@ -1,7 +1,7 @@
 # ¿Cómo funciona Ads Analytics con ClickHouse?
 
 > Ejercicio 0091 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Analytics / ClickHouse** | Repo: `como-funciona/0091-clickhouse-ads`
+> Nivel: **Avanzado** | Track: **Analytics / ClickHouse** | Repo: `patricioarmesto/0091-clickhouse-ads`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0091-clickhouse-ads`
+- **Repo:** `patricioarmesto/0091-clickhouse-ads`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

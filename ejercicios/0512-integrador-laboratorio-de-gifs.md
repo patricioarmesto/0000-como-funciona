@@ -1,7 +1,7 @@
 # Integrador: Laboratorio de GIFs
 
 > Ejercicio 0512 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0512-integrador-laboratorio-de-gifs`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0512-integrador-laboratorio-de-gifs`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0512-integrador-laboratorio-de-gifs`
+- **Repo:** `patricioarmesto/0512-integrador-laboratorio-de-gifs`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Shazam?
 
 > Ejercicio 0419 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Audio** | Repo: `como-funciona/0419-shazam`
+> Nivel: **Avanzado** | Track: **Audio** | Repo: `patricioarmesto/0419-shazam`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0419-shazam`
+- **Repo:** `patricioarmesto/0419-shazam`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

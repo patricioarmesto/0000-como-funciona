@@ -1,7 +1,7 @@
 # ¿Cómo funciona Evernote?
 
 > Ejercicio 0174 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Productividad** | Repo: `como-funciona/0174-evernote`
+> Nivel: **Medio** | Track: **Productividad** | Repo: `patricioarmesto/0174-evernote`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0174-evernote`
+- **Repo:** `patricioarmesto/0174-evernote`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

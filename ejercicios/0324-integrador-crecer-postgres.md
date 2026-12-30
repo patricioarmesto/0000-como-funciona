@@ -1,7 +1,7 @@
 # Integrador: Crecer sin cambiar de base
 
 > Ejercicio 0324 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0324-integrador-crecer-postgres`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0324-integrador-crecer-postgres`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0324-integrador-crecer-postgres`
+- **Repo:** `patricioarmesto/0324-integrador-crecer-postgres`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

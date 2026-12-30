@@ -1,7 +1,7 @@
 # ¿Cómo funciona Mercado Libre?
 
 > Ejercicio 0013 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **E-commerce / Pagos** | Repo: `como-funciona/0013-mercadolibre`
+> Nivel: **Inicial** | Track: **E-commerce / Pagos** | Repo: `patricioarmesto/0013-mercadolibre`
 
 ## Aprende construyendo
 
@@ -114,6 +114,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0013-mercadolibre`
+- **Repo:** `patricioarmesto/0013-mercadolibre`
 - **Índice general:** `../README.md`
-- **Estado:** Por hacer
+- **Estado:** Terminado

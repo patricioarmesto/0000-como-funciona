@@ -1,7 +1,7 @@
 # ¿Cómo funciona Automerge?
 
 > Ejercicio 0447 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Realtime** | Repo: `como-funciona/0447-automerge`
+> Nivel: **Avanzado** | Track: **Realtime** | Repo: `patricioarmesto/0447-automerge`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0447-automerge`
+- **Repo:** `patricioarmesto/0447-automerge`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

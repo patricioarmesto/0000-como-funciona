@@ -1,7 +1,7 @@
 # ¿Cómo funciona BlaBlaCar?
 
 > Ejercicio 0466 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Transporte** | Repo: `como-funciona/0466-blablacar`
+> Nivel: **Medio** | Track: **Transporte** | Repo: `patricioarmesto/0466-blablacar`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0466-blablacar`
+- **Repo:** `patricioarmesto/0466-blablacar`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

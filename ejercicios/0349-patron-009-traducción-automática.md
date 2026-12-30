@@ -1,7 +1,7 @@
 # ¿Cómo funciona Traducción Automática?
 
 > Ejercicio 0349 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0349-patron-009-traducción-automática`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `patricioarmesto/0349-patron-009-traducción-automática`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0349-patron-009-traducción-automática`
+- **Repo:** `patricioarmesto/0349-patron-009-traducción-automática`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

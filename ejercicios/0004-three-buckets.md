@@ -1,7 +1,7 @@
 # ¿Cómo funciona Three Buckets?
 
 > Ejercicio 0004 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Finanzas / Simulación** | Repo: `como-funciona/0004-three-buckets`
+> Nivel: **Medio** | Track: **Finanzas / Simulación** | Repo: `patricioarmesto/0004-three-buckets`
 
 ## Aprende construyendo
 
@@ -105,6 +105,6 @@ El repo `0004-three-buckets` no incluye ADRs. Las decisiones de paridad están d
 
 ## Repo
 
-- **Repo:** `como-funciona/0004-three-buckets`
+- **Repo:** `patricioarmesto/0004-three-buckets`
 - **Índice general:** `../README.md`
 - **Estado:** Terminado

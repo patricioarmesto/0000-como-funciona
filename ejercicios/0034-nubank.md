@@ -1,7 +1,7 @@
 # ¿Cómo funciona Nubank?
 
 > Ejercicio 0034 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Fintech** | Repo: `como-funciona/0034-nubank`
+> Nivel: **Medio** | Track: **Fintech** | Repo: `patricioarmesto/0034-nubank`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0034-nubank`
+- **Repo:** `patricioarmesto/0034-nubank`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

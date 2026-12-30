@@ -1,7 +1,7 @@
 # ¿Cómo funciona ClickUp?
 
 > Ejercicio 0986 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Productividad** | Repo: `como-funciona/0986-clickup`
+> Nivel: **Medio** | Track: **Productividad** | Repo: `patricioarmesto/0986-clickup`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0986-clickup`
+- **Repo:** `patricioarmesto/0986-clickup`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

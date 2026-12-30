@@ -1,7 +1,7 @@
 # ¿Cómo funciona ScyllaDB?
 
 > Ejercicio 0895 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `como-funciona/0895-scylladb`
+> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `patricioarmesto/0895-scylladb`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0895-scylladb`
+- **Repo:** `patricioarmesto/0895-scylladb`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

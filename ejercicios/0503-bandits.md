@@ -1,7 +1,7 @@
 # ¿Cómo funciona Bandits?
 
 > Ejercicio 0503 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Experimentación** | Repo: `como-funciona/0503-bandits`
+> Nivel: **Avanzado** | Track: **Experimentación** | Repo: `patricioarmesto/0503-bandits`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0503-bandits`
+- **Repo:** `patricioarmesto/0503-bandits`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

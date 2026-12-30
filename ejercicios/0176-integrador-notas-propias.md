@@ -1,7 +1,7 @@
 # Integrador: Notas que son archivos propios
 
 > Ejercicio 0176 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0176-integrador-notas-propias`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0176-integrador-notas-propias`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0176-integrador-notas-propias`
+- **Repo:** `patricioarmesto/0176-integrador-notas-propias`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona LogRocket?
 
 > Ejercicio 0626 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Analytics** | Repo: `como-funciona/0626-logrocket`
+> Nivel: **Medio** | Track: **Analytics** | Repo: `patricioarmesto/0626-logrocket`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0626-logrocket`
+- **Repo:** `patricioarmesto/0626-logrocket`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

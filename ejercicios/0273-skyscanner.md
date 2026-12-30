@@ -1,7 +1,7 @@
 # ¿Cómo funciona Skyscanner?
 
 > Ejercicio 0273 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Viajes** | Repo: `como-funciona/0273-skyscanner`
+> Nivel: **Inicial** | Track: **Viajes** | Repo: `patricioarmesto/0273-skyscanner`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0273-skyscanner`
+- **Repo:** `patricioarmesto/0273-skyscanner`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

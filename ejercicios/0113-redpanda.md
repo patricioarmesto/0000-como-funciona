@@ -1,7 +1,7 @@
 # ¿Cómo funciona Redpanda?
 
 > Ejercicio 0113 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Streams / Eventos** | Repo: `como-funciona/0113-redpanda`
+> Nivel: **Inicial** | Track: **Streams / Eventos** | Repo: `patricioarmesto/0113-redpanda`
 
 ## Aprende construyendo
 
@@ -113,6 +113,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0113-redpanda`
+- **Repo:** `patricioarmesto/0113-redpanda`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

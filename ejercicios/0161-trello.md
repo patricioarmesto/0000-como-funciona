@@ -1,7 +1,7 @@
 # ¿Cómo funciona Trello?
 
 > Ejercicio 0161 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Productividad** | Repo: `como-funciona/0161-trello`
+> Nivel: **Inicial** | Track: **Productividad** | Repo: `patricioarmesto/0161-trello`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0161-trello`
+- **Repo:** `patricioarmesto/0161-trello`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Centro de privacidad
 
 > Ejercicio 0224 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0224-integrador-centro-de-privacidad`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0224-integrador-centro-de-privacidad`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0224-integrador-centro-de-privacidad`
+- **Repo:** `patricioarmesto/0224-integrador-centro-de-privacidad`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

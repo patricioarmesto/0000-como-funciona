@@ -1,7 +1,7 @@
 # ¿Cómo funciona Notificaciones Inteligentes?
 
 > Ejercicio 0370 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `como-funciona/0370-patron-025-notificaciones-inteligentes`
+> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `patricioarmesto/0370-patron-025-notificaciones-inteligentes`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0370-patron-025-notificaciones-inteligentes`
+- **Repo:** `patricioarmesto/0370-patron-025-notificaciones-inteligentes`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

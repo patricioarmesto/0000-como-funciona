@@ -1,7 +1,7 @@
 # ¿Cómo funciona WhatsApp?
 
 > Ejercicio 0378 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Comunicaciones** | Repo: `como-funciona/0378-whatsapp`
+> Nivel: **Medio** | Track: **Comunicaciones** | Repo: `patricioarmesto/0378-whatsapp`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0378-whatsapp`
+- **Repo:** `patricioarmesto/0378-whatsapp`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

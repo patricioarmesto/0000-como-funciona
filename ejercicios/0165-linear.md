@@ -1,7 +1,7 @@
 # ¿Cómo funciona Linear?
 
 > Ejercicio 0165 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Productividad** | Repo: `como-funciona/0165-linear`
+> Nivel: **Inicial** | Track: **Productividad** | Repo: `patricioarmesto/0165-linear`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0165-linear`
+- **Repo:** `patricioarmesto/0165-linear`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

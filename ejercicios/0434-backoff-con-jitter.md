@@ -1,7 +1,7 @@
 # ¿Cómo funciona Backoff con jitter?
 
 > Ejercicio 0434 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `como-funciona/0434-backoff-con-jitter`
+> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `patricioarmesto/0434-backoff-con-jitter`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0434-backoff-con-jitter`
+- **Repo:** `patricioarmesto/0434-backoff-con-jitter`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

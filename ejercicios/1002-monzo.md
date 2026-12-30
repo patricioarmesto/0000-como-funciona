@@ -1,7 +1,7 @@
 # ¿Cómo funciona Monzo?
 
 > Ejercicio 1002 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Fintech** | Repo: `como-funciona/1002-monzo`
+> Nivel: **Medio** | Track: **Fintech** | Repo: `patricioarmesto/1002-monzo`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/1002-monzo`
+- **Repo:** `patricioarmesto/1002-monzo`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

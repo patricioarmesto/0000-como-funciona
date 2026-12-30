@@ -1,7 +1,7 @@
 # Integrador: Mercado de pedidos y entradas
 
 > Ejercicio 0656 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0656-integrador-mercado-de-pedidos-y-entradas`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0656-integrador-mercado-de-pedidos-y-entradas`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0656-integrador-mercado-de-pedidos-y-entradas`
+- **Repo:** `patricioarmesto/0656-integrador-mercado-de-pedidos-y-entradas`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

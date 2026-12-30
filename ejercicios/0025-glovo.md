@@ -1,7 +1,7 @@
 # ¿Cómo funciona Glovo?
 
 > Ejercicio 0025 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Delivery** | Repo: `como-funciona/0025-glovo`
+> Nivel: **Inicial** | Track: **Delivery** | Repo: `patricioarmesto/0025-glovo`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0025-glovo`
+- **Repo:** `patricioarmesto/0025-glovo`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

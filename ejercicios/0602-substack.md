@@ -1,7 +1,7 @@
 # ¿Cómo funciona Substack?
 
 > Ejercicio 0602 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Contenido** | Repo: `como-funciona/0602-substack`
+> Nivel: **Medio** | Track: **Contenido** | Repo: `patricioarmesto/0602-substack`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0602-substack`
+- **Repo:** `patricioarmesto/0602-substack`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

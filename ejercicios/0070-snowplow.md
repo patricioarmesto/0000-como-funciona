@@ -1,7 +1,7 @@
 # ¿Cómo funciona Snowplow?
 
 > Ejercicio 0070 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Analytics** | Repo: `como-funciona/0070-snowplow`
+> Nivel: **Medio** | Track: **Analytics** | Repo: `patricioarmesto/0070-snowplow`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0070-snowplow`
+- **Repo:** `patricioarmesto/0070-snowplow`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

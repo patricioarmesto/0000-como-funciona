@@ -1,7 +1,7 @@
 # Integrador: Conservatorio en línea
 
 > Ejercicio 0572 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0572-integrador-conservatorio-en-linea`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0572-integrador-conservatorio-en-linea`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0572-integrador-conservatorio-en-linea`
+- **Repo:** `patricioarmesto/0572-integrador-conservatorio-en-linea`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

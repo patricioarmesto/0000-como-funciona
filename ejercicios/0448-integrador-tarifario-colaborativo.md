@@ -1,7 +1,7 @@
 # Integrador: Tarifario colaborativo
 
 > Ejercicio 0448 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0448-integrador-tarifario-colaborativo`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0448-integrador-tarifario-colaborativo`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0448-integrador-tarifario-colaborativo`
+- **Repo:** `patricioarmesto/0448-integrador-tarifario-colaborativo`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

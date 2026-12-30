@@ -1,7 +1,7 @@
 # ¿Cómo funciona Pocket?
 
 > Ejercicio 0713 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Contenido** | Repo: `como-funciona/0713-pocket`
+> Nivel: **Inicial** | Track: **Contenido** | Repo: `patricioarmesto/0713-pocket`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0713-pocket`
+- **Repo:** `patricioarmesto/0713-pocket`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

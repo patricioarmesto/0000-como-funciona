@@ -1,7 +1,7 @@
 # ¿Cómo funciona Vault?
 
 > Ejercicio 0214 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Seguridad / Secretos** | Repo: `como-funciona/0214-vault`
+> Nivel: **Medio** | Track: **Seguridad / Secretos** | Repo: `patricioarmesto/0214-vault`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0214-vault`
+- **Repo:** `patricioarmesto/0214-vault`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

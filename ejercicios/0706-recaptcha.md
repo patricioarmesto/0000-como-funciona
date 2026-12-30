@@ -1,7 +1,7 @@
 # ¿Cómo funciona reCAPTCHA?
 
 > Ejercicio 0706 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Seguridad** | Repo: `como-funciona/0706-recaptcha`
+> Nivel: **Medio** | Track: **Seguridad** | Repo: `patricioarmesto/0706-recaptcha`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0706-recaptcha`
+- **Repo:** `patricioarmesto/0706-recaptcha`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Meetup?
 
 > Ejercicio 0405 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Eventos** | Repo: `como-funciona/0405-meetup`
+> Nivel: **Inicial** | Track: **Eventos** | Repo: `patricioarmesto/0405-meetup`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0405-meetup`
+- **Repo:** `patricioarmesto/0405-meetup`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

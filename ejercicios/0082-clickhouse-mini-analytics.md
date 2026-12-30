@@ -1,7 +1,7 @@
 # ¿Cómo funciona Mini Google Analytics con ClickHouse?
 
 > Ejercicio 0082 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Analytics / ClickHouse** | Repo: `como-funciona/0082-clickhouse-mini-analytics`
+> Nivel: **Medio** | Track: **Analytics / ClickHouse** | Repo: `patricioarmesto/0082-clickhouse-mini-analytics`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0082-clickhouse-mini-analytics`
+- **Repo:** `patricioarmesto/0082-clickhouse-mini-analytics`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Bandcamp?
 
 > Ejercicio 0909 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Audio** | Repo: `como-funciona/0909-bandcamp`
+> Nivel: **Inicial** | Track: **Audio** | Repo: `patricioarmesto/0909-bandcamp`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0909-bandcamp`
+- **Repo:** `patricioarmesto/0909-bandcamp`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

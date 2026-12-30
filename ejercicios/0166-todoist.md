@@ -1,7 +1,7 @@
 # ¿Cómo funciona Todoist?
 
 > Ejercicio 0166 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Productividad** | Repo: `como-funciona/0166-todoist`
+> Nivel: **Medio** | Track: **Productividad** | Repo: `patricioarmesto/0166-todoist`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0166-todoist`
+- **Repo:** `patricioarmesto/0166-todoist`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

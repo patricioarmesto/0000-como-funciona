@@ -1,7 +1,7 @@
 # Integrador: Boletos con precio móvil
 
 > Ejercicio 0560 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0560-integrador-boletos-con-precio-movil`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0560-integrador-boletos-con-precio-movil`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0560-integrador-boletos-con-precio-movil`
+- **Repo:** `patricioarmesto/0560-integrador-boletos-con-precio-movil`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

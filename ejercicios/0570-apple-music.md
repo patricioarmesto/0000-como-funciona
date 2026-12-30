@@ -1,7 +1,7 @@
 # ¿Cómo funciona Apple Music?
 
 > Ejercicio 0570 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Audio** | Repo: `como-funciona/0570-apple-music`
+> Nivel: **Medio** | Track: **Audio** | Repo: `patricioarmesto/0570-apple-music`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0570-apple-music`
+- **Repo:** `patricioarmesto/0570-apple-music`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

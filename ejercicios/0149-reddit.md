@@ -1,7 +1,7 @@
 # ¿Cómo funciona Reddit?
 
 > Ejercicio 0149 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Social** | Repo: `como-funciona/0149-reddit`
+> Nivel: **Inicial** | Track: **Social** | Repo: `patricioarmesto/0149-reddit`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0149-reddit`
+- **Repo:** `patricioarmesto/0149-reddit`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

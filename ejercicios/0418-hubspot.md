@@ -1,7 +1,7 @@
 # ¿Cómo funciona HubSpot?
 
 > Ejercicio 0418 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **CRM** | Repo: `como-funciona/0418-hubspot`
+> Nivel: **Medio** | Track: **CRM** | Repo: `patricioarmesto/0418-hubspot`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0418-hubspot`
+- **Repo:** `patricioarmesto/0418-hubspot`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

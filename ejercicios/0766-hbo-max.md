@@ -1,7 +1,7 @@
 # ¿Cómo funciona HBO Max?
 
 > Ejercicio 0766 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Video** | Repo: `como-funciona/0766-hbo-max`
+> Nivel: **Medio** | Track: **Video** | Repo: `patricioarmesto/0766-hbo-max`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0766-hbo-max`
+- **Repo:** `patricioarmesto/0766-hbo-max`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Tableau?
 
 > Ejercicio 0670 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **BI / Reportes** | Repo: `como-funciona/0670-tableau`
+> Nivel: **Medio** | Track: **BI / Reportes** | Repo: `patricioarmesto/0670-tableau`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0670-tableau`
+- **Repo:** `patricioarmesto/0670-tableau`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

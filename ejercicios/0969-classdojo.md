@@ -1,7 +1,7 @@
 # ¿Cómo funciona ClassDojo?
 
 > Ejercicio 0969 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Educación** | Repo: `como-funciona/0969-classdojo`
+> Nivel: **Inicial** | Track: **Educación** | Repo: `patricioarmesto/0969-classdojo`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0969-classdojo`
+- **Repo:** `patricioarmesto/0969-classdojo`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

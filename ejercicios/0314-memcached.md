@@ -1,7 +1,7 @@
 # ¿Cómo funciona Memcached?
 
 > Ejercicio 0314 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Cache** | Repo: `como-funciona/0314-memcached`
+> Nivel: **Medio** | Track: **Cache** | Repo: `patricioarmesto/0314-memcached`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0314-memcached`
+- **Repo:** `patricioarmesto/0314-memcached`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Funnels con ClickHouse?
 
 > Ejercicio 0089 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Analytics / ClickHouse** | Repo: `como-funciona/0089-clickhouse-funnels`
+> Nivel: **Inicial** | Track: **Analytics / ClickHouse** | Repo: `patricioarmesto/0089-clickhouse-funnels`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0089-clickhouse-funnels`
+- **Repo:** `patricioarmesto/0089-clickhouse-funnels`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

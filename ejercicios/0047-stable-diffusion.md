@@ -1,7 +1,7 @@
 # ¿Cómo funciona Stable Diffusion?
 
 > Ejercicio 0047 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **IA / Imagen** | Repo: `como-funciona/0047-stable-diffusion`
+> Nivel: **Avanzado** | Track: **IA / Imagen** | Repo: `patricioarmesto/0047-stable-diffusion`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0047-stable-diffusion`
+- **Repo:** `patricioarmesto/0047-stable-diffusion`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

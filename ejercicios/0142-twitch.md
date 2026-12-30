@@ -1,7 +1,7 @@
 # ¿Cómo funciona Twitch?
 
 > Ejercicio 0142 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Video / Streaming** | Repo: `como-funciona/0142-twitch`
+> Nivel: **Medio** | Track: **Video / Streaming** | Repo: `patricioarmesto/0142-twitch`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0142-twitch`
+- **Repo:** `patricioarmesto/0142-twitch`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

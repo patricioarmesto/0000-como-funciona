@@ -1,7 +1,7 @@
 # ¿Cómo funciona Merkle trees?
 
 > Ejercicio 0867 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/0867-merkle-trees`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `patricioarmesto/0867-merkle-trees`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0867-merkle-trees`
+- **Repo:** `patricioarmesto/0867-merkle-trees`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

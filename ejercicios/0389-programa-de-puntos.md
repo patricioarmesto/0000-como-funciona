@@ -1,7 +1,7 @@
 # ¿Cómo funciona Programa de puntos?
 
 > Ejercicio 0389 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0389-programa-de-puntos`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `patricioarmesto/0389-programa-de-puntos`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0389-programa-de-puntos`
+- **Repo:** `patricioarmesto/0389-programa-de-puntos`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

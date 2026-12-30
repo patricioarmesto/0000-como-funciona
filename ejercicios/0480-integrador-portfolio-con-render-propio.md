@@ -1,7 +1,7 @@
 # Integrador: Portfolio con render propio
 
 > Ejercicio 0480 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0480-integrador-portfolio-con-render-propio`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0480-integrador-portfolio-con-render-propio`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0480-integrador-portfolio-con-render-propio`
+- **Repo:** `patricioarmesto/0480-integrador-portfolio-con-render-propio`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

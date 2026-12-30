@@ -1,7 +1,7 @@
 # ¿Cómo funciona Supabase?
 
 > Ejercicio 0186 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / Backend** | Repo: `como-funciona/0186-supabase`
+> Nivel: **Medio** | Track: **Platform / Backend** | Repo: `patricioarmesto/0186-supabase`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0186-supabase`
+- **Repo:** `patricioarmesto/0186-supabase`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

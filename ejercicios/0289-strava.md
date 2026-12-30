@@ -1,7 +1,7 @@
 # ¿Cómo funciona Strava?
 
 > Ejercicio 0289 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Fitness** | Repo: `como-funciona/0289-strava`
+> Nivel: **Inicial** | Track: **Fitness** | Repo: `patricioarmesto/0289-strava`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0289-strava`
+- **Repo:** `patricioarmesto/0289-strava`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

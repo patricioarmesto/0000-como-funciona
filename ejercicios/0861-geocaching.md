@@ -1,7 +1,7 @@
 # ¿Cómo funciona Geocaching?
 
 > Ejercicio 0861 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Juegos** | Repo: `como-funciona/0861-geocaching`
+> Nivel: **Inicial** | Track: **Juegos** | Repo: `patricioarmesto/0861-geocaching`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0861-geocaching`
+- **Repo:** `patricioarmesto/0861-geocaching`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

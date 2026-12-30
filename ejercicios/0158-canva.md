@@ -1,7 +1,7 @@
 # ¿Cómo funciona Canva?
 
 > Ejercicio 0158 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Diseño** | Repo: `como-funciona/0158-canva`
+> Nivel: **Medio** | Track: **Diseño** | Repo: `patricioarmesto/0158-canva`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0158-canva`
+- **Repo:** `patricioarmesto/0158-canva`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

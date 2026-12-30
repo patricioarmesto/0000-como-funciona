@@ -1,7 +1,7 @@
 # ¿Cómo funciona PedidosYa?
 
 > Ejercicio 0019 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Delivery** | Repo: `como-funciona/0019-pedidosya`
+> Nivel: **Avanzado** | Track: **Delivery** | Repo: `patricioarmesto/0019-pedidosya`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0019-pedidosya`
+- **Repo:** `patricioarmesto/0019-pedidosya`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

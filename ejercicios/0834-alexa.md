@@ -1,7 +1,7 @@
 # ¿Cómo funciona Alexa?
 
 > Ejercicio 0834 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IoT** | Repo: `como-funciona/0834-alexa`
+> Nivel: **Medio** | Track: **IoT** | Repo: `patricioarmesto/0834-alexa`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0834-alexa`
+- **Repo:** `patricioarmesto/0834-alexa`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

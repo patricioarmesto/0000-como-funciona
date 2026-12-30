@@ -1,7 +1,7 @@
 # ¿Cómo funciona Rappi?
 
 > Ejercicio 0021 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Delivery** | Repo: `como-funciona/0021-rappi`
+> Nivel: **Inicial** | Track: **Delivery** | Repo: `patricioarmesto/0021-rappi`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0021-rappi`
+- **Repo:** `patricioarmesto/0021-rappi`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Prometheus?
 
 > Ejercicio 0078 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Observabilidad** | Repo: `como-funciona/0078-prometheus`
+> Nivel: **Medio** | Track: **Observabilidad** | Repo: `patricioarmesto/0078-prometheus`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0078-prometheus`
+- **Repo:** `patricioarmesto/0078-prometheus`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

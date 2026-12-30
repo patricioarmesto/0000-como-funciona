@@ -1,7 +1,7 @@
 # ¿Cómo funciona Monitoreo de Uptime?
 
 > Ejercicio 0375 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0375-patron-029-monitoreo-de-uptime`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `patricioarmesto/0375-patron-029-monitoreo-de-uptime`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0375-patron-029-monitoreo-de-uptime`
+- **Repo:** `patricioarmesto/0375-patron-029-monitoreo-de-uptime`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

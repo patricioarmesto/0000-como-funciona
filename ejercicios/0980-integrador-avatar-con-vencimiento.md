@@ -1,7 +1,7 @@
 # Integrador: Avatar con vencimiento
 
 > Ejercicio 0980 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0980-integrador-avatar-con-vencimiento`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0980-integrador-avatar-con-vencimiento`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0980-integrador-avatar-con-vencimiento`
+- **Repo:** `patricioarmesto/0980-integrador-avatar-con-vencimiento`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

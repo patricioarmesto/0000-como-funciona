@@ -1,7 +1,7 @@
 # ¿Cómo funciona MyHeritage?
 
 > Ejercicio 0989 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Contenido** | Repo: `como-funciona/0989-myheritage`
+> Nivel: **Inicial** | Track: **Contenido** | Repo: `patricioarmesto/0989-myheritage`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0989-myheritage`
+- **Repo:** `patricioarmesto/0989-myheritage`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

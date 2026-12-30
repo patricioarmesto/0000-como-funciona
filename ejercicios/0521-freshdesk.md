@@ -1,7 +1,7 @@
 # ¿Cómo funciona Freshdesk?
 
 > Ejercicio 0521 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Soporte** | Repo: `como-funciona/0521-freshdesk`
+> Nivel: **Inicial** | Track: **Soporte** | Repo: `patricioarmesto/0521-freshdesk`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0521-freshdesk`
+- **Repo:** `patricioarmesto/0521-freshdesk`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

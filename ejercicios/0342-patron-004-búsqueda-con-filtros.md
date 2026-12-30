@@ -1,7 +1,7 @@
 # ¿Cómo funciona Búsqueda con Filtros?
 
 > Ejercicio 0342 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `como-funciona/0342-patron-004-búsqueda-con-filtros`
+> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `patricioarmesto/0342-patron-004-búsqueda-con-filtros`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0342-patron-004-búsqueda-con-filtros`
+- **Repo:** `patricioarmesto/0342-patron-004-búsqueda-con-filtros`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

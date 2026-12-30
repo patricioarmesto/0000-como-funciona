@@ -1,7 +1,7 @@
 # ¿Cómo funciona Have I Been Pwned?
 
 > Ejercicio 1009 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Seguridad** | Repo: `como-funciona/1009-have-i-been-pwned`
+> Nivel: **Inicial** | Track: **Seguridad** | Repo: `patricioarmesto/1009-have-i-been-pwned`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/1009-have-i-been-pwned`
+- **Repo:** `patricioarmesto/1009-have-i-been-pwned`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

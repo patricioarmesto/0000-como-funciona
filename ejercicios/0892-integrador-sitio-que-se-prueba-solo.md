@@ -1,7 +1,7 @@
 # Integrador: Sitio que se prueba solo
 
 > Ejercicio 0892 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0892-integrador-sitio-que-se-prueba-solo`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0892-integrador-sitio-que-se-prueba-solo`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0892-integrador-sitio-que-se-prueba-solo`
+- **Repo:** `patricioarmesto/0892-integrador-sitio-que-se-prueba-solo`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

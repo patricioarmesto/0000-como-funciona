@@ -1,7 +1,7 @@
 # Integrador: Hilos que nacen de una discusión
 
 > Ejercicio 0152 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0152-integrador-hilos-multired`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0152-integrador-hilos-multired`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0152-integrador-hilos-multired`
+- **Repo:** `patricioarmesto/0152-integrador-hilos-multired`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

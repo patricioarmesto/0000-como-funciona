@@ -1,7 +1,7 @@
 # ¿Cómo funciona Remitly?
 
 > Ejercicio 0914 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Pagos** | Repo: `como-funciona/0914-remitly`
+> Nivel: **Medio** | Track: **Pagos** | Repo: `patricioarmesto/0914-remitly`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0914-remitly`
+- **Repo:** `patricioarmesto/0914-remitly`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

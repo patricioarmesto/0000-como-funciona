@@ -1,7 +1,7 @@
 # ¿Cómo funciona DocuSign?
 
 > Ejercicio 0938 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Documentos** | Repo: `como-funciona/0938-docusign`
+> Nivel: **Medio** | Track: **Documentos** | Repo: `patricioarmesto/0938-docusign`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0938-docusign`
+- **Repo:** `patricioarmesto/0938-docusign`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

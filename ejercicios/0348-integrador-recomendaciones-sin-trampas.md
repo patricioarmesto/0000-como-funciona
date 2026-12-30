@@ -1,7 +1,7 @@
 # Integrador: Recomendaciones sin trampas
 
 > Ejercicio 0348 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0348-integrador-recomendaciones-sin-trampas`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0348-integrador-recomendaciones-sin-trampas`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0348-integrador-recomendaciones-sin-trampas`
+- **Repo:** `patricioarmesto/0348-integrador-recomendaciones-sin-trampas`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona AWS Lambda?
 
 > Ejercicio 0935 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / Serverless** | Repo: `como-funciona/0935-aws-lambda`
+> Nivel: **Avanzado** | Track: **Platform / Serverless** | Repo: `patricioarmesto/0935-aws-lambda`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0935-aws-lambda`
+- **Repo:** `patricioarmesto/0935-aws-lambda`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

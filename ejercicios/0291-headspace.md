@@ -1,7 +1,7 @@
 # ¿Cómo funciona Headspace?
 
 > Ejercicio 0291 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Salud / Meditación** | Repo: `como-funciona/0291-headspace`
+> Nivel: **Avanzado** | Track: **Salud / Meditación** | Repo: `patricioarmesto/0291-headspace`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0291-headspace`
+- **Repo:** `patricioarmesto/0291-headspace`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

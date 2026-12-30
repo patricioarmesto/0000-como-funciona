@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google Sheets?
 
 > Ejercicio 0169 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Colaboración** | Repo: `como-funciona/0169-google-sheets`
+> Nivel: **Inicial** | Track: **Colaboración** | Repo: `patricioarmesto/0169-google-sheets`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0169-google-sheets`
+- **Repo:** `patricioarmesto/0169-google-sheets`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Greenhouse?
 
 > Ejercicio 0853 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Recursos Humanos** | Repo: `como-funciona/0853-greenhouse`
+> Nivel: **Inicial** | Track: **Recursos Humanos** | Repo: `patricioarmesto/0853-greenhouse`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0853-greenhouse`
+- **Repo:** `patricioarmesto/0853-greenhouse`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

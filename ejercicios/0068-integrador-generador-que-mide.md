@@ -1,7 +1,7 @@
 # Integrador: Generador de apps que se mide solo
 
 > Ejercicio 0068 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0068-integrador-generador-que-mide`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0068-integrador-generador-que-mide`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0068-integrador-generador-que-mide`
+- **Repo:** `patricioarmesto/0068-integrador-generador-que-mide`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

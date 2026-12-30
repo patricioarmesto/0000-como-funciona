@@ -1,7 +1,7 @@
 # ¿Cómo funciona Resumen Automático?
 
 > Ejercicio 0350 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `como-funciona/0350-patron-010-resumen-automático`
+> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `patricioarmesto/0350-patron-010-resumen-automático`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0350-patron-010-resumen-automático`
+- **Repo:** `patricioarmesto/0350-patron-010-resumen-automático`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Reparto con precio y stock
 
 > Ejercicio 0360 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0360-integrador-reparto-con-precio-y-stock`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0360-integrador-reparto-con-precio-y-stock`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0360-integrador-reparto-con-precio-y-stock`
+- **Repo:** `patricioarmesto/0360-integrador-reparto-con-precio-y-stock`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

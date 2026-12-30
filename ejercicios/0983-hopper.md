@@ -1,7 +1,7 @@
 # ¿Cómo funciona Hopper?
 
 > Ejercicio 0983 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Viajes** | Repo: `como-funciona/0983-hopper`
+> Nivel: **Avanzado** | Track: **Viajes** | Repo: `patricioarmesto/0983-hopper`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0983-hopper`
+- **Repo:** `patricioarmesto/0983-hopper`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

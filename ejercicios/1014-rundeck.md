@@ -1,7 +1,7 @@
 # ¿Cómo funciona Rundeck?
 
 > Ejercicio 1014 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / DevTools** | Repo: `como-funciona/1014-rundeck`
+> Nivel: **Medio** | Track: **Platform / DevTools** | Repo: `patricioarmesto/1014-rundeck`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/1014-rundeck`
+- **Repo:** `patricioarmesto/1014-rundeck`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

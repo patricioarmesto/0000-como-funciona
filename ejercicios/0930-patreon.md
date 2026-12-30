@@ -1,7 +1,7 @@
 # ¿Cómo funciona Patreon?
 
 > Ejercicio 0930 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Pagos** | Repo: `como-funciona/0930-patreon`
+> Nivel: **Medio** | Track: **Pagos** | Repo: `patricioarmesto/0930-patreon`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0930-patreon`
+- **Repo:** `patricioarmesto/0930-patreon`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

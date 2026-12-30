@@ -1,7 +1,7 @@
 # ¿Cómo funciona Akamai?
 
 > Ejercicio 0747 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Redes / CDN** | Repo: `como-funciona/0747-akamai`
+> Nivel: **Avanzado** | Track: **Redes / CDN** | Repo: `patricioarmesto/0747-akamai`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0747-akamai`
+- **Repo:** `patricioarmesto/0747-akamai`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

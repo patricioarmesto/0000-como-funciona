@@ -1,7 +1,7 @@
 # ¿Cómo funciona ClassPass?
 
 > Ejercicio 0413 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Reservas** | Repo: `como-funciona/0413-classpass`
+> Nivel: **Inicial** | Track: **Reservas** | Repo: `patricioarmesto/0413-classpass`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0413-classpass`
+- **Repo:** `patricioarmesto/0413-classpass`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

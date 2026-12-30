@@ -1,7 +1,7 @@
 # ¿Cómo funciona Perplexity?
 
 > Ejercicio 0041 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **IA / RAG** | Repo: `como-funciona/0041-perplexity`
+> Nivel: **Inicial** | Track: **IA / RAG** | Repo: `patricioarmesto/0041-perplexity`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0041-perplexity`
+- **Repo:** `patricioarmesto/0041-perplexity`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

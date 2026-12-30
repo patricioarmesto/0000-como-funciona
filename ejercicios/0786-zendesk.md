@@ -1,7 +1,7 @@
 # ¿Cómo funciona Zendesk?
 
 > Ejercicio 0786 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Soporte** | Repo: `como-funciona/0786-zendesk`
+> Nivel: **Medio** | Track: **Soporte** | Repo: `patricioarmesto/0786-zendesk`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0786-zendesk`
+- **Repo:** `patricioarmesto/0786-zendesk`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

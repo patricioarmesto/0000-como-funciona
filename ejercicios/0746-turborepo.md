@@ -1,7 +1,7 @@
 # ¿Cómo funciona Turborepo?
 
 > Ejercicio 0746 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / DevTools** | Repo: `como-funciona/0746-turborepo`
+> Nivel: **Medio** | Track: **Platform / DevTools** | Repo: `patricioarmesto/0746-turborepo`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0746-turborepo`
+- **Repo:** `patricioarmesto/0746-turborepo`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

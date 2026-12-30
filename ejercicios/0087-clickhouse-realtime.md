@@ -1,7 +1,7 @@
 # ¿Cómo funciona Dashboard Realtime con ClickHouse?
 
 > Ejercicio 0087 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Analytics / ClickHouse** | Repo: `como-funciona/0087-clickhouse-realtime`
+> Nivel: **Avanzado** | Track: **Analytics / ClickHouse** | Repo: `patricioarmesto/0087-clickhouse-realtime`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0087-clickhouse-realtime`
+- **Repo:** `patricioarmesto/0087-clickhouse-realtime`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona FoundationDB?
 
 > Ejercicio 0879 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Sistemas Distribuidos** | Repo: `como-funciona/0879-foundationdb`
+> Nivel: **Avanzado** | Track: **Sistemas Distribuidos** | Repo: `patricioarmesto/0879-foundationdb`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0879-foundationdb`
+- **Repo:** `patricioarmesto/0879-foundationdb`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

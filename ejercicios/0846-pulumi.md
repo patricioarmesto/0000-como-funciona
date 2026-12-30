@@ -1,7 +1,7 @@
 # ¿Cómo funciona Pulumi?
 
 > Ejercicio 0846 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / Infraestructura** | Repo: `como-funciona/0846-pulumi`
+> Nivel: **Medio** | Track: **Platform / Infraestructura** | Repo: `patricioarmesto/0846-pulumi`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0846-pulumi`
+- **Repo:** `patricioarmesto/0846-pulumi`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

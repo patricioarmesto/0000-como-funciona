@@ -1,7 +1,7 @@
 # ¿Cómo funciona Basecamp?
 
 > Ejercicio 0721 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Productividad** | Repo: `como-funciona/0721-basecamp`
+> Nivel: **Inicial** | Track: **Productividad** | Repo: `patricioarmesto/0721-basecamp`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0721-basecamp`
+- **Repo:** `patricioarmesto/0721-basecamp`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

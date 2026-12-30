@@ -1,7 +1,7 @@
 # ¿Cómo funciona HackerRank?
 
 > Ejercicio 0630 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Educación** | Repo: `como-funciona/0630-hackerrank`
+> Nivel: **Medio** | Track: **Educación** | Repo: `patricioarmesto/0630-hackerrank`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0630-hackerrank`
+- **Repo:** `patricioarmesto/0630-hackerrank`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Snowflake?
 
 > Ejercicio 0427 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Datos / Warehouse** | Repo: `como-funciona/0427-snowflake`
+> Nivel: **Avanzado** | Track: **Datos / Warehouse** | Repo: `patricioarmesto/0427-snowflake`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0427-snowflake`
+- **Repo:** `patricioarmesto/0427-snowflake`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

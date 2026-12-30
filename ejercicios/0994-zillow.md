@@ -1,7 +1,7 @@
 # ¿Cómo funciona Zillow?
 
 > Ejercicio 0994 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Inmobiliario** | Repo: `como-funciona/0994-zillow`
+> Nivel: **Medio** | Track: **Inmobiliario** | Repo: `patricioarmesto/0994-zillow`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0994-zillow`
+- **Repo:** `patricioarmesto/0994-zillow`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

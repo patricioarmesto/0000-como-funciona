@@ -1,7 +1,7 @@
 # ¿Cómo funciona Salas de reunión?
 
 > Ejercicio 0945 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `como-funciona/0945-salas-de-reunion`
+> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `patricioarmesto/0945-salas-de-reunion`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0945-salas-de-reunion`
+- **Repo:** `patricioarmesto/0945-salas-de-reunion`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

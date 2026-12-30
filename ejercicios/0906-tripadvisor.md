@@ -1,7 +1,7 @@
 # ¿Cómo funciona Tripadvisor?
 
 > Ejercicio 0906 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Reseñas** | Repo: `como-funciona/0906-tripadvisor`
+> Nivel: **Medio** | Track: **Reseñas** | Repo: `patricioarmesto/0906-tripadvisor`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0906-tripadvisor`
+- **Repo:** `patricioarmesto/0906-tripadvisor`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

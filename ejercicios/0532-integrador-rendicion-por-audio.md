@@ -1,7 +1,7 @@
 # Integrador: Rendición por audio
 
 > Ejercicio 0532 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0532-integrador-rendicion-por-audio`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0532-integrador-rendicion-por-audio`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0532-integrador-rendicion-por-audio`
+- **Repo:** `patricioarmesto/0532-integrador-rendicion-por-audio`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

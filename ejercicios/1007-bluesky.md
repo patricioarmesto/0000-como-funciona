@@ -1,7 +1,7 @@
 # ¿Cómo funciona Bluesky?
 
 > Ejercicio 1007 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Social** | Repo: `como-funciona/1007-bluesky`
+> Nivel: **Avanzado** | Track: **Social** | Repo: `patricioarmesto/1007-bluesky`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/1007-bluesky`
+- **Repo:** `patricioarmesto/1007-bluesky`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

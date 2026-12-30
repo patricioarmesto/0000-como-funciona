@@ -1,7 +1,7 @@
 # ¿Cómo funciona Bazel?
 
 > Ejercicio 0999 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / DevTools** | Repo: `como-funciona/0999-bazel`
+> Nivel: **Avanzado** | Track: **Platform / DevTools** | Repo: `patricioarmesto/0999-bazel`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0999-bazel`
+- **Repo:** `patricioarmesto/0999-bazel`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

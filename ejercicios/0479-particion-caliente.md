@@ -1,7 +1,7 @@
 # ¿Cómo funciona Partición caliente?
 
 > Ejercicio 0479 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0479-particion-caliente`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `patricioarmesto/0479-particion-caliente`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0479-particion-caliente`
+- **Repo:** `patricioarmesto/0479-particion-caliente`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

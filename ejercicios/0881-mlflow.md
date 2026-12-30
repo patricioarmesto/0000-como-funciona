@@ -1,7 +1,7 @@
 # ¿Cómo funciona MLflow?
 
 > Ejercicio 0881 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **IA / Plataforma** | Repo: `como-funciona/0881-mlflow`
+> Nivel: **Inicial** | Track: **IA / Plataforma** | Repo: `patricioarmesto/0881-mlflow`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0881-mlflow`
+- **Repo:** `patricioarmesto/0881-mlflow`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Kubecost?
 
 > Ejercicio 0246 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Costos / FinOps** | Repo: `como-funciona/0246-finops-kubecost`
+> Nivel: **Medio** | Track: **Costos / FinOps** | Repo: `patricioarmesto/0246-finops-kubecost`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0246-finops-kubecost`
+- **Repo:** `patricioarmesto/0246-finops-kubecost`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Máquina expendedora?
 
 > Ejercicio 0673 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `como-funciona/0673-maquina-expendedora`
+> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `patricioarmesto/0673-maquina-expendedora`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0673-maquina-expendedora`
+- **Repo:** `patricioarmesto/0673-maquina-expendedora`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

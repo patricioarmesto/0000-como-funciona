@@ -1,7 +1,7 @@
 # ¿Cómo funciona Slack?
 
 > Ejercicio 0010 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Comunicaciones** | Repo: `como-funciona/0010-slack`
+> Nivel: **Medio** | Track: **Comunicaciones** | Repo: `patricioarmesto/0010-slack`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0010-slack`
+- **Repo:** `patricioarmesto/0010-slack`
 - **Índice general:** `../README.md`
 - **Estado:** Terminado

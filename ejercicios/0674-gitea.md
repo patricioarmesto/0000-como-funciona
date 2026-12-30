@@ -1,7 +1,7 @@
 # ¿Cómo funciona Gitea?
 
 > Ejercicio 0674 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / DevTools** | Repo: `como-funciona/0674-gitea`
+> Nivel: **Medio** | Track: **Platform / DevTools** | Repo: `patricioarmesto/0674-gitea`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0674-gitea`
+- **Repo:** `patricioarmesto/0674-gitea`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

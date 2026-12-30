@@ -1,7 +1,7 @@
 # ¿Cómo funciona ElevenLabs?
 
 > Ejercicio 0049 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **IA / Voz** | Repo: `como-funciona/0049-elevenlabs`
+> Nivel: **Inicial** | Track: **IA / Voz** | Repo: `patricioarmesto/0049-elevenlabs`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0049-elevenlabs`
+- **Repo:** `patricioarmesto/0049-elevenlabs`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Fauna?
 
 > Ejercicio 0695 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `como-funciona/0695-fauna`
+> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `patricioarmesto/0695-fauna`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0695-fauna`
+- **Repo:** `patricioarmesto/0695-fauna`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

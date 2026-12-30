@@ -1,7 +1,7 @@
 # ¿Cómo funciona UptimeRobot?
 
 > Ejercicio 0549 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Observabilidad** | Repo: `como-funciona/0549-uptimerobot`
+> Nivel: **Inicial** | Track: **Observabilidad** | Repo: `patricioarmesto/0549-uptimerobot`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0549-uptimerobot`
+- **Repo:** `patricioarmesto/0549-uptimerobot`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

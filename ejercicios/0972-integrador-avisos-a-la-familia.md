@@ -1,7 +1,7 @@
 # Integrador: Avisos a la familia
 
 > Ejercicio 0972 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0972-integrador-avisos-a-la-familia`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0972-integrador-avisos-a-la-familia`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0972-integrador-avisos-a-la-familia`
+- **Repo:** `patricioarmesto/0972-integrador-avisos-a-la-familia`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

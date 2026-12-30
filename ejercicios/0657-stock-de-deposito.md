@@ -1,7 +1,7 @@
 # ¿Cómo funciona Stock de depósito?
 
 > Ejercicio 0657 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `como-funciona/0657-stock-de-deposito`
+> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `patricioarmesto/0657-stock-de-deposito`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0657-stock-de-deposito`
+- **Repo:** `patricioarmesto/0657-stock-de-deposito`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

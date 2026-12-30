@@ -1,7 +1,7 @@
 # ¿Cómo funciona Ids ordenables?
 
 > Ejercicio 0614 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `como-funciona/0614-ids-ordenables`
+> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `patricioarmesto/0614-ids-ordenables`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0614-ids-ordenables`
+- **Repo:** `patricioarmesto/0614-ids-ordenables`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

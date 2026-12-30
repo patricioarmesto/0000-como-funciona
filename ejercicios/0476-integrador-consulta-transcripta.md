@@ -1,7 +1,7 @@
 # Integrador: Consulta transcripta
 
 > Ejercicio 0476 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0476-integrador-consulta-transcripta`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0476-integrador-consulta-transcripta`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0476-integrador-consulta-transcripta`
+- **Repo:** `patricioarmesto/0476-integrador-consulta-transcripta`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

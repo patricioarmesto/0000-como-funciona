@@ -1,7 +1,7 @@
 # ¿Cómo funciona Códigos QR dinámicos?
 
 > Ejercicio 1013 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/1013-codigos-qr-dinamicos`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `patricioarmesto/1013-codigos-qr-dinamicos`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/1013-codigos-qr-dinamicos`
+- **Repo:** `patricioarmesto/1013-codigos-qr-dinamicos`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

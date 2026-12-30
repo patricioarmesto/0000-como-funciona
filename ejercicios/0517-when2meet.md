@@ -1,7 +1,7 @@
 # ¿Cómo funciona When2meet?
 
 > Ejercicio 0517 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Productividad** | Repo: `como-funciona/0517-when2meet`
+> Nivel: **Inicial** | Track: **Productividad** | Repo: `patricioarmesto/0517-when2meet`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0517-when2meet`
+- **Repo:** `patricioarmesto/0517-when2meet`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

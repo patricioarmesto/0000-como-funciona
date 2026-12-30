@@ -1,7 +1,7 @@
 # ¿Cómo funciona Git por dentro?
 
 > Ejercicio 0651 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / DevTools** | Repo: `como-funciona/0651-git-por-dentro`
+> Nivel: **Avanzado** | Track: **Platform / DevTools** | Repo: `patricioarmesto/0651-git-por-dentro`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0651-git-por-dentro`
+- **Repo:** `patricioarmesto/0651-git-por-dentro`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Honeycomb?
 
 > Ejercicio 0467 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Observabilidad** | Repo: `como-funciona/0467-honeycomb`
+> Nivel: **Avanzado** | Track: **Observabilidad** | Repo: `patricioarmesto/0467-honeycomb`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0467-honeycomb`
+- **Repo:** `patricioarmesto/0467-honeycomb`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

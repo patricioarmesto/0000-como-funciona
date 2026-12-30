@@ -1,7 +1,7 @@
 # ¿Cómo funciona Habitica?
 
 > Ejercicio 1001 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Salud** | Repo: `como-funciona/1001-habitica`
+> Nivel: **Inicial** | Track: **Salud** | Repo: `patricioarmesto/1001-habitica`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/1001-habitica`
+- **Repo:** `patricioarmesto/1001-habitica`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

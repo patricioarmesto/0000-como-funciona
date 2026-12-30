@@ -1,7 +1,7 @@
 # ¿Cómo funciona Alertas Inteligentes?
 
 > Ejercicio 0374 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `como-funciona/0374-patron-028-alertas-inteligentes`
+> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `patricioarmesto/0374-patron-028-alertas-inteligentes`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0374-patron-028-alertas-inteligentes`
+- **Repo:** `patricioarmesto/0374-patron-028-alertas-inteligentes`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

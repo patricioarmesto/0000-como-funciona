@@ -1,7 +1,7 @@
 # ¿Cómo funciona Optimizador de consultas?
 
 > Ejercicio 0875 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/0875-optimizador-de-consultas`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `patricioarmesto/0875-optimizador-de-consultas`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0875-optimizador-de-consultas`
+- **Repo:** `patricioarmesto/0875-optimizador-de-consultas`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

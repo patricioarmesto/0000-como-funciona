@@ -1,7 +1,7 @@
 # Integrador: Puente entre tres mensajerías
 
 > Ejercicio 0112 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0112-integrador-puente-mensajeria`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0112-integrador-puente-mensajeria`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0112-integrador-puente-mensajeria`
+- **Repo:** `patricioarmesto/0112-integrador-puente-mensajeria`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

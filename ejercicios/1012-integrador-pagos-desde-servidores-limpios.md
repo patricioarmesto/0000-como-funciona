@@ -1,7 +1,7 @@
 # Integrador: Pagos desde servidores limpios
 
 > Ejercicio 1012 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/1012-integrador-pagos-desde-servidores-limpios`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/1012-integrador-pagos-desde-servidores-limpios`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/1012-integrador-pagos-desde-servidores-limpios`
+- **Repo:** `patricioarmesto/1012-integrador-pagos-desde-servidores-limpios`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

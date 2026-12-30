@@ -1,7 +1,7 @@
 # ¿Cómo funciona Salesforce?
 
 > Ejercicio 0515 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **CRM** | Repo: `como-funciona/0515-salesforce`
+> Nivel: **Avanzado** | Track: **CRM** | Repo: `patricioarmesto/0515-salesforce`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0515-salesforce`
+- **Repo:** `patricioarmesto/0515-salesforce`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

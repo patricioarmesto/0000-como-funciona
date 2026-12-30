@@ -1,7 +1,7 @@
 # ¿Cómo funciona Dashboard FinOps?
 
 > Ejercicio 0241 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Costos / FinOps** | Repo: `como-funciona/0241-finops-dashboard`
+> Nivel: **Inicial** | Track: **Costos / FinOps** | Repo: `patricioarmesto/0241-finops-dashboard`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0241-finops-dashboard`
+- **Repo:** `patricioarmesto/0241-finops-dashboard`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

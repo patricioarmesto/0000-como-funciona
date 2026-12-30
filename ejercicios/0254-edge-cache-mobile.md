@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cache Móvil?
 
 > Ejercicio 0254 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Mobile / Offline / Edge** | Repo: `como-funciona/0254-edge-cache-mobile`
+> Nivel: **Medio** | Track: **Mobile / Offline / Edge** | Repo: `patricioarmesto/0254-edge-cache-mobile`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0254-edge-cache-mobile`
+- **Repo:** `patricioarmesto/0254-edge-cache-mobile`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

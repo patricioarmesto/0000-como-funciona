@@ -1,7 +1,7 @@
 # ¿Cómo funciona Sync con SQLite?
 
 > Ejercicio 0250 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Mobile / Offline / Edge** | Repo: `como-funciona/0250-sqlite-sync`
+> Nivel: **Medio** | Track: **Mobile / Offline / Edge** | Repo: `patricioarmesto/0250-sqlite-sync`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0250-sqlite-sync`
+- **Repo:** `patricioarmesto/0250-sqlite-sync`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Superhuman?
 
 > Ejercicio 0470 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Productividad** | Repo: `como-funciona/0470-superhuman`
+> Nivel: **Medio** | Track: **Productividad** | Repo: `patricioarmesto/0470-superhuman`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0470-superhuman`
+- **Repo:** `patricioarmesto/0470-superhuman`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

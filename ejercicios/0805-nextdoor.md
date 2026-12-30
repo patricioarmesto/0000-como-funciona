@@ -1,7 +1,7 @@
 # ¿Cómo funciona Nextdoor?
 
 > Ejercicio 0805 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Social** | Repo: `como-funciona/0805-nextdoor`
+> Nivel: **Inicial** | Track: **Social** | Repo: `patricioarmesto/0805-nextdoor`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0805-nextdoor`
+- **Repo:** `patricioarmesto/0805-nextdoor`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

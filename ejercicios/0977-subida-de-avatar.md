@@ -1,7 +1,7 @@
 # ¿Cómo funciona Subida de avatar?
 
 > Ejercicio 0977 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `como-funciona/0977-subida-de-avatar`
+> Nivel: **Inicial** | Track: **System Design / Seguridad** | Repo: `patricioarmesto/0977-subida-de-avatar`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0977-subida-de-avatar`
+- **Repo:** `patricioarmesto/0977-subida-de-avatar`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

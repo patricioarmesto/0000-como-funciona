@@ -1,7 +1,7 @@
 # ¿Cómo funciona Expensify?
 
 > Ejercicio 0621 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Contabilidad** | Repo: `como-funciona/0621-expensify`
+> Nivel: **Inicial** | Track: **Contabilidad** | Repo: `patricioarmesto/0621-expensify`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0621-expensify`
+- **Repo:** `patricioarmesto/0621-expensify`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

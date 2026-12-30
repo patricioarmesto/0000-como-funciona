@@ -1,7 +1,7 @@
 # Integrador: Plataforma de eventos de producto
 
 > Ejercicio 0072 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0072-integrador-plataforma-eventos`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0072-integrador-plataforma-eventos`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0072-integrador-plataforma-eventos`
+- **Repo:** `patricioarmesto/0072-integrador-plataforma-eventos`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Mailinator?
 
 > Ejercicio 0525 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Comunicaciones** | Repo: `como-funciona/0525-mailinator`
+> Nivel: **Inicial** | Track: **Comunicaciones** | Repo: `patricioarmesto/0525-mailinator`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0525-mailinator`
+- **Repo:** `patricioarmesto/0525-mailinator`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

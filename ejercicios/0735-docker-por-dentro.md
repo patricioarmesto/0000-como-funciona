@@ -1,7 +1,7 @@
 # ¿Cómo funciona Docker por dentro?
 
 > Ejercicio 0735 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / Deploy** | Repo: `como-funciona/0735-docker-por-dentro`
+> Nivel: **Avanzado** | Track: **Platform / Deploy** | Repo: `patricioarmesto/0735-docker-por-dentro`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0735-docker-por-dentro`
+- **Repo:** `patricioarmesto/0735-docker-por-dentro`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Delete GDPR / Derecho al Olvido?
 
 > Ejercicio 0221 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Privacidad / GDPR** | Repo: `como-funciona/0221-gdpr-delete`
+> Nivel: **Inicial** | Track: **Privacidad / GDPR** | Repo: `patricioarmesto/0221-gdpr-delete`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0221-gdpr-delete`
+- **Repo:** `patricioarmesto/0221-gdpr-delete`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

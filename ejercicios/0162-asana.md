@@ -1,7 +1,7 @@
 # ¿Cómo funciona Asana?
 
 > Ejercicio 0162 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Productividad** | Repo: `como-funciona/0162-asana`
+> Nivel: **Medio** | Track: **Productividad** | Repo: `patricioarmesto/0162-asana`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0162-asana`
+- **Repo:** `patricioarmesto/0162-asana`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

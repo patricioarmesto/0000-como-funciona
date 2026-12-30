@@ -1,7 +1,7 @@
 # ¿Cómo funciona Quadtree?
 
 > Ejercicio 0955 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/0955-quadtree`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `patricioarmesto/0955-quadtree`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0955-quadtree`
+- **Repo:** `patricioarmesto/0955-quadtree`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

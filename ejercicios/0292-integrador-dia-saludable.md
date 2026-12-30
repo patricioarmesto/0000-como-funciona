@@ -1,7 +1,7 @@
 # Integrador: Día saludable
 
 > Ejercicio 0292 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0292-integrador-dia-saludable`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0292-integrador-dia-saludable`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0292-integrador-dia-saludable`
+- **Repo:** `patricioarmesto/0292-integrador-dia-saludable`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

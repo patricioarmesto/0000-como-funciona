@@ -1,7 +1,7 @@
 # ¿Cómo funciona Reloj lógico híbrido?
 
 > Ejercicio 0595 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/0595-reloj-logico-hibrido`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `patricioarmesto/0595-reloj-logico-hibrido`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0595-reloj-logico-hibrido`
+- **Repo:** `patricioarmesto/0595-reloj-logico-hibrido`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

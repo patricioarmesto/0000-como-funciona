@@ -1,7 +1,7 @@
 # ¿Cómo funciona Feature Flags con LaunchDarkly?
 
 > Ejercicio 0201 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Platform / Feature Flags** | Repo: `como-funciona/0201-feature-flags`
+> Nivel: **Inicial** | Track: **Platform / Feature Flags** | Repo: `patricioarmesto/0201-feature-flags`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0201-feature-flags`
+- **Repo:** `patricioarmesto/0201-feature-flags`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

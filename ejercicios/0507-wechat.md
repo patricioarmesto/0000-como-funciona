@@ -1,7 +1,7 @@
 # ¿Cómo funciona WeChat?
 
 > Ejercicio 0507 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Comunicaciones** | Repo: `como-funciona/0507-wechat`
+> Nivel: **Avanzado** | Track: **Comunicaciones** | Repo: `patricioarmesto/0507-wechat`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0507-wechat`
+- **Repo:** `patricioarmesto/0507-wechat`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

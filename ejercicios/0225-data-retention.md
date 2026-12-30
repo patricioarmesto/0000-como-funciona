@@ -1,7 +1,7 @@
 # ¿Cómo funciona Retención de Datos?
 
 > Ejercicio 0225 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Privacidad / GDPR** | Repo: `como-funciona/0225-data-retention`
+> Nivel: **Inicial** | Track: **Privacidad / GDPR** | Repo: `patricioarmesto/0225-data-retention`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0225-data-retention`
+- **Repo:** `patricioarmesto/0225-data-retention`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

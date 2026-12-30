@@ -1,7 +1,7 @@
 # Integrador: Remesas con cripto
 
 > Ejercicio 0040 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0040-integrador-remesas-cripto`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0040-integrador-remesas-cripto`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0040-integrador-remesas-cripto`
+- **Repo:** `patricioarmesto/0040-integrador-remesas-cripto`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Archivos en dos nubes
 
 > Ejercicio 0320 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0320-integrador-archivos-dos-nubes`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0320-integrador-archivos-dos-nubes`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0320-integrador-archivos-dos-nubes`
+- **Repo:** `patricioarmesto/0320-integrador-archivos-dos-nubes`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

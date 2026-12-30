@@ -1,7 +1,7 @@
 # ¿Cómo funciona BigQuery?
 
 > Ejercicio 0591 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Datos / Warehouse** | Repo: `como-funciona/0591-bigquery`
+> Nivel: **Avanzado** | Track: **Datos / Warehouse** | Repo: `patricioarmesto/0591-bigquery`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0591-bigquery`
+- **Repo:** `patricioarmesto/0591-bigquery`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

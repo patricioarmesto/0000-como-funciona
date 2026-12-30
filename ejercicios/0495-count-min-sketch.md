@@ -1,7 +1,7 @@
 # ¿Cómo funciona Count-min sketch?
 
 > Ejercicio 0495 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0495-count-min-sketch`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `patricioarmesto/0495-count-min-sketch`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0495-count-min-sketch`
+- **Repo:** `patricioarmesto/0495-count-min-sketch`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

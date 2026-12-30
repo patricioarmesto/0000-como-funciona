@@ -1,7 +1,7 @@
 # Integrador: Portfolio de freelancers
 
 > Ejercicio 1020 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/1020-integrador-portfolio-de-freelancers`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/1020-integrador-portfolio-de-freelancers`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/1020-integrador-portfolio-de-freelancers`
+- **Repo:** `patricioarmesto/1020-integrador-portfolio-de-freelancers`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Bicicletas con caja en tiendas
 
 > Ejercicio 0568 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0568-integrador-bicicletas-con-caja-en-tiendas`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0568-integrador-bicicletas-con-caja-en-tiendas`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0568-integrador-bicicletas-con-caja-en-tiendas`
+- **Repo:** `patricioarmesto/0568-integrador-bicicletas-con-caja-en-tiendas`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

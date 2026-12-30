@@ -1,7 +1,7 @@
 # ¿Cómo funciona Excalidraw?
 
 > Ejercicio 0450 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Productividad** | Repo: `como-funciona/0450-excalidraw`
+> Nivel: **Medio** | Track: **Productividad** | Repo: `patricioarmesto/0450-excalidraw`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0450-excalidraw`
+- **Repo:** `patricioarmesto/0450-excalidraw`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

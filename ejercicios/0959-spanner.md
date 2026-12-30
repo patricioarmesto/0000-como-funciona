@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google Spanner?
 
 > Ejercicio 0959 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `como-funciona/0959-spanner`
+> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `patricioarmesto/0959-spanner`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0959-spanner`
+- **Repo:** `patricioarmesto/0959-spanner`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

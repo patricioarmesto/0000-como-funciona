@@ -1,7 +1,7 @@
 # ¿Cómo funciona Kahoot?
 
 > Ejercicio 0402 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Juegos** | Repo: `como-funciona/0402-kahoot`
+> Nivel: **Medio** | Track: **Juegos** | Repo: `patricioarmesto/0402-kahoot`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0402-kahoot`
+- **Repo:** `patricioarmesto/0402-kahoot`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

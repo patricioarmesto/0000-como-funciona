@@ -1,7 +1,7 @@
 # ¿Cómo funciona Rate Limiter?
 
 > Ejercicio 0114 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Paralelismo / Concurrencia** | Repo: `como-funciona/0114-concurrency-rate-limiter`
+> Nivel: **Medio** | Track: **Paralelismo / Concurrencia** | Repo: `patricioarmesto/0114-concurrency-rate-limiter`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0114-concurrency-rate-limiter`
+- **Repo:** `patricioarmesto/0114-concurrency-rate-limiter`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

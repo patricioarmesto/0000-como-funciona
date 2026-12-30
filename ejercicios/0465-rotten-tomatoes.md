@@ -1,7 +1,7 @@
 # ¿Cómo funciona Rotten Tomatoes?
 
 > Ejercicio 0465 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Reseñas** | Repo: `como-funciona/0465-rotten-tomatoes`
+> Nivel: **Inicial** | Track: **Reseñas** | Repo: `patricioarmesto/0465-rotten-tomatoes`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0465-rotten-tomatoes`
+- **Repo:** `patricioarmesto/0465-rotten-tomatoes`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

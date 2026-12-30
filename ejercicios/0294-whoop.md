@@ -1,7 +1,7 @@
 # ¿Cómo funciona Whoop?
 
 > Ejercicio 0294 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Salud / Wearables** | Repo: `como-funciona/0294-whoop`
+> Nivel: **Medio** | Track: **Salud / Wearables** | Repo: `patricioarmesto/0294-whoop`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0294-whoop`
+- **Repo:** `patricioarmesto/0294-whoop`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Elasticsearch?
 
 > Ejercicio 0306 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Búsqueda** | Repo: `como-funciona/0306-elasticsearch`
+> Nivel: **Medio** | Track: **Búsqueda** | Repo: `patricioarmesto/0306-elasticsearch`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0306-elasticsearch`
+- **Repo:** `patricioarmesto/0306-elasticsearch`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

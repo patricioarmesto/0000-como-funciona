@@ -1,7 +1,7 @@
 # ¿Cómo funciona Playwright E2E?
 
 > Ejercicio 0231 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Testing / E2E** | Repo: `como-funciona/0231-playwright`
+> Nivel: **Avanzado** | Track: **Testing / E2E** | Repo: `patricioarmesto/0231-playwright`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0231-playwright`
+- **Repo:** `patricioarmesto/0231-playwright`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

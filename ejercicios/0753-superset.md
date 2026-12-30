@@ -1,7 +1,7 @@
 # ¿Cómo funciona Apache Superset?
 
 > Ejercicio 0753 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **BI / Reportes** | Repo: `como-funciona/0753-superset`
+> Nivel: **Inicial** | Track: **BI / Reportes** | Repo: `patricioarmesto/0753-superset`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0753-superset`
+- **Repo:** `patricioarmesto/0753-superset`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

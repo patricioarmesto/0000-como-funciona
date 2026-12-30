@@ -1,7 +1,7 @@
 # ¿Cómo funciona Pingdom?
 
 > Ejercicio 0781 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Observabilidad** | Repo: `como-funciona/0781-pingdom`
+> Nivel: **Inicial** | Track: **Observabilidad** | Repo: `patricioarmesto/0781-pingdom`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0781-pingdom`
+- **Repo:** `patricioarmesto/0781-pingdom`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

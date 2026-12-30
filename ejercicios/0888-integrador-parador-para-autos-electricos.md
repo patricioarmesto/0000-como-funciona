@@ -1,7 +1,7 @@
 # Integrador: Parador para autos eléctricos
 
 > Ejercicio 0888 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0888-integrador-parador-para-autos-electricos`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0888-integrador-parador-para-autos-electricos`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0888-integrador-parador-para-autos-electricos`
+- **Repo:** `patricioarmesto/0888-integrador-parador-para-autos-electricos`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

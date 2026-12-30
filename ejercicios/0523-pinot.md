@@ -1,7 +1,7 @@
 # ¿Cómo funciona Apache Pinot?
 
 > Ejercicio 0523 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Analytics** | Repo: `como-funciona/0523-pinot`
+> Nivel: **Avanzado** | Track: **Analytics** | Repo: `patricioarmesto/0523-pinot`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0523-pinot`
+- **Repo:** `patricioarmesto/0523-pinot`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Casa que se puede deshacer
 
 > Ejercicio 0836 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0836-integrador-casa-que-se-puede-deshacer`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0836-integrador-casa-que-se-puede-deshacer`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0836-integrador-casa-que-se-puede-deshacer`
+- **Repo:** `patricioarmesto/0836-integrador-casa-que-se-puede-deshacer`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

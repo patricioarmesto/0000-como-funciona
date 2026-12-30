@@ -1,7 +1,7 @@
 # ¿Cómo funciona Netlify?
 
 > Ejercicio 0181 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Platform / Deploy** | Repo: `como-funciona/0181-netlify`
+> Nivel: **Inicial** | Track: **Platform / Deploy** | Repo: `patricioarmesto/0181-netlify`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0181-netlify`
+- **Repo:** `patricioarmesto/0181-netlify`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

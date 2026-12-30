@@ -1,7 +1,7 @@
 # Integrador: Cineclub de empresa
 
 > Ejercicio 0740 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0740-integrador-cineclub-de-empresa`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0740-integrador-cineclub-de-empresa`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0740-integrador-cineclub-de-empresa`
+- **Repo:** `patricioarmesto/0740-integrador-cineclub-de-empresa`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

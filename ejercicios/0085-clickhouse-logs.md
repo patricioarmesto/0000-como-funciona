@@ -1,7 +1,7 @@
 # ¿Cómo funciona Logs con ClickHouse?
 
 > Ejercicio 0085 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Analytics / ClickHouse** | Repo: `como-funciona/0085-clickhouse-logs`
+> Nivel: **Inicial** | Track: **Analytics / ClickHouse** | Repo: `patricioarmesto/0085-clickhouse-logs`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0085-clickhouse-logs`
+- **Repo:** `patricioarmesto/0085-clickhouse-logs`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

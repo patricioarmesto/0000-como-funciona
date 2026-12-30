@@ -1,7 +1,7 @@
 # ¿Cómo funciona Backfill en vivo?
 
 > Ejercicio 0791 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0791-backfill-en-vivo`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `patricioarmesto/0791-backfill-en-vivo`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0791-backfill-en-vivo`
+- **Repo:** `patricioarmesto/0791-backfill-en-vivo`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

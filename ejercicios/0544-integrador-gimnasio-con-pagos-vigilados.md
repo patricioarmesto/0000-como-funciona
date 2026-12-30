@@ -1,7 +1,7 @@
 # Integrador: Gimnasio con pagos vigilados
 
 > Ejercicio 0544 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0544-integrador-gimnasio-con-pagos-vigilados`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0544-integrador-gimnasio-con-pagos-vigilados`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0544-integrador-gimnasio-con-pagos-vigilados`
+- **Repo:** `patricioarmesto/0544-integrador-gimnasio-con-pagos-vigilados`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

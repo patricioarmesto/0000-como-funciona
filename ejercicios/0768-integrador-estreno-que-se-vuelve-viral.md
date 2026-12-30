@@ -1,7 +1,7 @@
 # Integrador: Estreno que se vuelve viral
 
 > Ejercicio 0768 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0768-integrador-estreno-que-se-vuelve-viral`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0768-integrador-estreno-que-se-vuelve-viral`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0768-integrador-estreno-que-se-vuelve-viral`
+- **Repo:** `patricioarmesto/0768-integrador-estreno-que-se-vuelve-viral`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

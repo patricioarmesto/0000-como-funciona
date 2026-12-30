@@ -1,7 +1,7 @@
 # ¿Cómo funciona CoreDNS?
 
 > Ejercicio 0547 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Redes / DNS** | Repo: `como-funciona/0547-coredns`
+> Nivel: **Avanzado** | Track: **Redes / DNS** | Repo: `patricioarmesto/0547-coredns`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0547-coredns`
+- **Repo:** `patricioarmesto/0547-coredns`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

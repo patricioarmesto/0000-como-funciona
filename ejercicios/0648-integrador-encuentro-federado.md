@@ -1,7 +1,7 @@
 # Integrador: Encuentro federado
 
 > Ejercicio 0648 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0648-integrador-encuentro-federado`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0648-integrador-encuentro-federado`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0648-integrador-encuentro-federado`
+- **Repo:** `patricioarmesto/0648-integrador-encuentro-federado`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

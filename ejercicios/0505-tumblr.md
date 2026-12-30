@@ -1,7 +1,7 @@
 # ¿Cómo funciona Tumblr?
 
 > Ejercicio 0505 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Social** | Repo: `como-funciona/0505-tumblr`
+> Nivel: **Inicial** | Track: **Social** | Repo: `patricioarmesto/0505-tumblr`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0505-tumblr`
+- **Repo:** `patricioarmesto/0505-tumblr`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

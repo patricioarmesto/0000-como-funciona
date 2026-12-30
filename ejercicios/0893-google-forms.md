@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google Forms?
 
 > Ejercicio 0893 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Formularios** | Repo: `como-funciona/0893-google-forms`
+> Nivel: **Inicial** | Track: **Formularios** | Repo: `patricioarmesto/0893-google-forms`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0893-google-forms`
+- **Repo:** `patricioarmesto/0893-google-forms`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

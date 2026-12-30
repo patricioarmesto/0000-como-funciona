@@ -1,7 +1,7 @@
 # ¿Cómo funciona Proton Mail?
 
 > Ejercicio 0779 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Privacidad** | Repo: `como-funciona/0779-proton-mail`
+> Nivel: **Avanzado** | Track: **Privacidad** | Repo: `patricioarmesto/0779-proton-mail`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0779-proton-mail`
+- **Repo:** `patricioarmesto/0779-proton-mail`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

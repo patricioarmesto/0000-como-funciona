@@ -1,7 +1,7 @@
 # ¿Cómo funciona Western Union?
 
 > Ejercicio 0566 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Pagos** | Repo: `como-funciona/0566-western-union`
+> Nivel: **Medio** | Track: **Pagos** | Repo: `patricioarmesto/0566-western-union`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0566-western-union`
+- **Repo:** `patricioarmesto/0566-western-union`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

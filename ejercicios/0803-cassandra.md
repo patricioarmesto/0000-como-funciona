@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cassandra?
 
 > Ejercicio 0803 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `como-funciona/0803-cassandra`
+> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `patricioarmesto/0803-cassandra`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0803-cassandra`
+- **Repo:** `patricioarmesto/0803-cassandra`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

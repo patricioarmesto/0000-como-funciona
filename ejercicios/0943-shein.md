@@ -1,7 +1,7 @@
 # ¿Cómo funciona SHEIN?
 
 > Ejercicio 0943 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **E-commerce** | Repo: `como-funciona/0943-shein`
+> Nivel: **Avanzado** | Track: **E-commerce** | Repo: `patricioarmesto/0943-shein`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0943-shein`
+- **Repo:** `patricioarmesto/0943-shein`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

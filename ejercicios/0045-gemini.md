@@ -1,7 +1,7 @@
 # ¿Cómo funciona Gemini?
 
 > Ejercicio 0045 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **IA / Agentes** | Repo: `como-funciona/0045-gemini`
+> Nivel: **Inicial** | Track: **IA / Agentes** | Repo: `patricioarmesto/0045-gemini`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0045-gemini`
+- **Repo:** `patricioarmesto/0045-gemini`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

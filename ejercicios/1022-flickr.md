@@ -1,7 +1,7 @@
 # ¿Cómo funciona Flickr?
 
 > Ejercicio 1022 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Imágenes** | Repo: `como-funciona/1022-flickr`
+> Nivel: **Medio** | Track: **Imágenes** | Repo: `patricioarmesto/1022-flickr`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/1022-flickr`
+- **Repo:** `patricioarmesto/1022-flickr`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

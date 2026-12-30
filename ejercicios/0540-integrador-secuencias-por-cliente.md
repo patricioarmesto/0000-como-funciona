@@ -1,7 +1,7 @@
 # Integrador: Secuencias por cliente
 
 > Ejercicio 0540 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0540-integrador-secuencias-por-cliente`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0540-integrador-secuencias-por-cliente`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0540-integrador-secuencias-por-cliente`
+- **Repo:** `patricioarmesto/0540-integrador-secuencias-por-cliente`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

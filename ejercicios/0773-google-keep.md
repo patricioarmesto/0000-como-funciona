@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google Keep?
 
 > Ejercicio 0773 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Productividad** | Repo: `como-funciona/0773-google-keep`
+> Nivel: **Inicial** | Track: **Productividad** | Repo: `patricioarmesto/0773-google-keep`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0773-google-keep`
+- **Repo:** `patricioarmesto/0773-google-keep`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

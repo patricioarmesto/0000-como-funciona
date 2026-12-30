@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google Classroom?
 
 > Ejercicio 0569 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Educación** | Repo: `como-funciona/0569-google-classroom`
+> Nivel: **Inicial** | Track: **Educación** | Repo: `patricioarmesto/0569-google-classroom`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0569-google-classroom`
+- **Repo:** `patricioarmesto/0569-google-classroom`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Databricks?
 
 > Ejercicio 0655 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Datos / Warehouse** | Repo: `como-funciona/0655-databricks`
+> Nivel: **Avanzado** | Track: **Datos / Warehouse** | Repo: `patricioarmesto/0655-databricks`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0655-databricks`
+- **Repo:** `patricioarmesto/0655-databricks`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

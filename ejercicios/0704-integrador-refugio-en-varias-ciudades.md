@@ -1,7 +1,7 @@
 # Integrador: Refugio en varias ciudades
 
 > Ejercicio 0704 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0704-integrador-refugio-en-varias-ciudades`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0704-integrador-refugio-en-varias-ciudades`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0704-integrador-refugio-en-varias-ciudades`
+- **Repo:** `patricioarmesto/0704-integrador-refugio-en-varias-ciudades`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

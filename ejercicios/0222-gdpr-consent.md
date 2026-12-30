@@ -1,7 +1,7 @@
 # ¿Cómo funciona Consentimiento GDPR?
 
 > Ejercicio 0222 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Privacidad / GDPR** | Repo: `como-funciona/0222-gdpr-consent`
+> Nivel: **Medio** | Track: **Privacidad / GDPR** | Repo: `patricioarmesto/0222-gdpr-consent`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0222-gdpr-consent`
+- **Repo:** `patricioarmesto/0222-gdpr-consent`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

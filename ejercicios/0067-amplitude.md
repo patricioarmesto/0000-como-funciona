@@ -1,7 +1,7 @@
 # ¿Cómo funciona Amplitude?
 
 > Ejercicio 0067 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Analytics** | Repo: `como-funciona/0067-amplitude`
+> Nivel: **Avanzado** | Track: **Analytics** | Repo: `patricioarmesto/0067-amplitude`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0067-amplitude`
+- **Repo:** `patricioarmesto/0067-amplitude`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

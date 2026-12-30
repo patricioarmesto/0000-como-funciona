@@ -1,7 +1,7 @@
 # ¿Cómo funciona Split?
 
 > Ejercicio 0203 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / Feature Flags** | Repo: `como-funciona/0203-split`
+> Nivel: **Avanzado** | Track: **Platform / Feature Flags** | Repo: `patricioarmesto/0203-split`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0203-split`
+- **Repo:** `patricioarmesto/0203-split`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

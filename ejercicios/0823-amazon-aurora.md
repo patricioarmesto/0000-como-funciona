@@ -1,7 +1,7 @@
 # ¿Cómo funciona Amazon Aurora?
 
 > Ejercicio 0823 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `como-funciona/0823-amazon-aurora`
+> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `patricioarmesto/0823-amazon-aurora`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0823-amazon-aurora`
+- **Repo:** `patricioarmesto/0823-amazon-aurora`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Encuesta nacional
 
 > Ejercicio 0584 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0584-integrador-encuesta-nacional`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0584-integrador-encuesta-nacional`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0584-integrador-encuesta-nacional`
+- **Repo:** `patricioarmesto/0584-integrador-encuesta-nacional`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

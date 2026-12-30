@@ -1,7 +1,7 @@
 # ¿Cómo funciona LangChain?
 
 > Ejercicio 0051 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **IA / Agentes** | Repo: `como-funciona/0051-langchain`
+> Nivel: **Avanzado** | Track: **IA / Agentes** | Repo: `patricioarmesto/0051-langchain`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0051-langchain`
+- **Repo:** `patricioarmesto/0051-langchain`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

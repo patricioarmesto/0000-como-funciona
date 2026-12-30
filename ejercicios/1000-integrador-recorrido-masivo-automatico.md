@@ -1,7 +1,7 @@
 # Integrador: Recorrido masivo automático
 
 > Ejercicio 1000 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/1000-integrador-recorrido-masivo-automatico`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/1000-integrador-recorrido-masivo-automatico`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/1000-integrador-recorrido-masivo-automatico`
+- **Repo:** `patricioarmesto/1000-integrador-recorrido-masivo-automatico`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Jenkins?
 
 > Ejercicio 0194 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / CI-CD** | Repo: `como-funciona/0194-jenkins`
+> Nivel: **Medio** | Track: **Platform / CI-CD** | Repo: `patricioarmesto/0194-jenkins`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0194-jenkins`
+- **Repo:** `patricioarmesto/0194-jenkins`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

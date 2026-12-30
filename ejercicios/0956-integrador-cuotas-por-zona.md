@@ -1,7 +1,7 @@
 # Integrador: Cuotas por zona
 
 > Ejercicio 0956 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0956-integrador-cuotas-por-zona`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0956-integrador-cuotas-por-zona`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0956-integrador-cuotas-por-zona`
+- **Repo:** `patricioarmesto/0956-integrador-cuotas-por-zona`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

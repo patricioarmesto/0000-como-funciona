@@ -1,7 +1,7 @@
 # ¿Cómo funciona Chargebee?
 
 > Ejercicio 0726 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Facturación** | Repo: `como-funciona/0726-chargebee`
+> Nivel: **Medio** | Track: **Facturación** | Repo: `patricioarmesto/0726-chargebee`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0726-chargebee`
+- **Repo:** `patricioarmesto/0726-chargebee`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

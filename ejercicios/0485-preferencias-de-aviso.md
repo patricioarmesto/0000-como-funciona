@@ -1,7 +1,7 @@
 # ¿Cómo funciona Preferencias de aviso?
 
 > Ejercicio 0485 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0485-preferencias-de-aviso`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `patricioarmesto/0485-preferencias-de-aviso`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0485-preferencias-de-aviso`
+- **Repo:** `patricioarmesto/0485-preferencias-de-aviso`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

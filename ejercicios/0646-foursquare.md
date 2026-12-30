@@ -1,7 +1,7 @@
 # ¿Cómo funciona Foursquare?
 
 > Ejercicio 0646 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Social** | Repo: `como-funciona/0646-foursquare`
+> Nivel: **Medio** | Track: **Social** | Repo: `patricioarmesto/0646-foursquare`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0646-foursquare`
+- **Repo:** `patricioarmesto/0646-foursquare`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

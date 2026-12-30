@@ -1,7 +1,7 @@
 # Integrador: Un stream en dos plataformas
 
 > Ejercicio 0108 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0108-integrador-streams-dos-plataformas`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0108-integrador-streams-dos-plataformas`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0108-integrador-streams-dos-plataformas`
+- **Repo:** `patricioarmesto/0108-integrador-streams-dos-plataformas`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

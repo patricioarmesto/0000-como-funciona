@@ -1,7 +1,7 @@
 # ¿Cómo funciona CodeSandbox?
 
 > Ejercicio 0575 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / DevTools** | Repo: `como-funciona/0575-codesandbox`
+> Nivel: **Avanzado** | Track: **Platform / DevTools** | Repo: `patricioarmesto/0575-codesandbox`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0575-codesandbox`
+- **Repo:** `patricioarmesto/0575-codesandbox`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Instacart?
 
 > Ejercicio 0798 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Delivery** | Repo: `como-funciona/0798-instacart`
+> Nivel: **Medio** | Track: **Delivery** | Repo: `patricioarmesto/0798-instacart`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0798-instacart`
+- **Repo:** `patricioarmesto/0798-instacart`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

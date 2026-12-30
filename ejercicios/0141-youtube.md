@@ -1,7 +1,7 @@
 # ¿Cómo funciona YouTube?
 
 > Ejercicio 0141 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Video** | Repo: `como-funciona/0141-youtube`
+> Nivel: **Inicial** | Track: **Video** | Repo: `patricioarmesto/0141-youtube`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0141-youtube`
+- **Repo:** `patricioarmesto/0141-youtube`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

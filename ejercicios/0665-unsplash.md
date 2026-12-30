@@ -1,7 +1,7 @@
 # ¿Cómo funciona Unsplash?
 
 > Ejercicio 0665 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Imágenes** | Repo: `como-funciona/0665-unsplash`
+> Nivel: **Inicial** | Track: **Imágenes** | Repo: `patricioarmesto/0665-unsplash`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0665-unsplash`
+- **Repo:** `patricioarmesto/0665-unsplash`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

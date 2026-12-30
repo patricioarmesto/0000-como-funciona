@@ -1,7 +1,7 @@
 # ¿Cómo funciona Nomad?
 
 > Ejercicio 0531 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / Deploy** | Repo: `como-funciona/0531-nomad`
+> Nivel: **Avanzado** | Track: **Platform / Deploy** | Repo: `patricioarmesto/0531-nomad`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0531-nomad`
+- **Repo:** `patricioarmesto/0531-nomad`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

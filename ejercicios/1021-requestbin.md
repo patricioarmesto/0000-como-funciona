@@ -1,7 +1,7 @@
 # ¿Cómo funciona RequestBin?
 
 > Ejercicio 1021 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Platform / DevTools** | Repo: `como-funciona/1021-requestbin`
+> Nivel: **Inicial** | Track: **Platform / DevTools** | Repo: `patricioarmesto/1021-requestbin`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/1021-requestbin`
+- **Repo:** `patricioarmesto/1021-requestbin`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

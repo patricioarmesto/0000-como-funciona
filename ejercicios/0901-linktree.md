@@ -1,7 +1,7 @@
 # ¿Cómo funciona Linktree?
 
 > Ejercicio 0901 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Contenido** | Repo: `como-funciona/0901-linktree`
+> Nivel: **Inicial** | Track: **Contenido** | Repo: `patricioarmesto/0901-linktree`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0901-linktree`
+- **Repo:** `patricioarmesto/0901-linktree`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

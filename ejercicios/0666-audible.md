@@ -1,7 +1,7 @@
 # ¿Cómo funciona Audible?
 
 > Ejercicio 0666 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Audio** | Repo: `como-funciona/0666-audible`
+> Nivel: **Medio** | Track: **Audio** | Repo: `patricioarmesto/0666-audible`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0666-audible`
+- **Repo:** `patricioarmesto/0666-audible`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

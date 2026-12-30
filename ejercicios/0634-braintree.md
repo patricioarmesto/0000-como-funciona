@@ -1,7 +1,7 @@
 # ¿Cómo funciona Braintree?
 
 > Ejercicio 0634 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Pagos** | Repo: `como-funciona/0634-braintree`
+> Nivel: **Medio** | Track: **Pagos** | Repo: `patricioarmesto/0634-braintree`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0634-braintree`
+- **Repo:** `patricioarmesto/0634-braintree`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

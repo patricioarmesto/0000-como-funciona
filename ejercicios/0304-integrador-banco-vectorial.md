@@ -1,7 +1,7 @@
 # Integrador: Banco de pruebas vectorial
 
 > Ejercicio 0304 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0304-integrador-banco-vectorial`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0304-integrador-banco-vectorial`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0304-integrador-banco-vectorial`
+- **Repo:** `patricioarmesto/0304-integrador-banco-vectorial`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona iNaturalist?
 
 > Ejercicio 0733 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Educación** | Repo: `como-funciona/0733-inaturalist`
+> Nivel: **Inicial** | Track: **Educación** | Repo: `patricioarmesto/0733-inaturalist`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0733-inaturalist`
+- **Repo:** `patricioarmesto/0733-inaturalist`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

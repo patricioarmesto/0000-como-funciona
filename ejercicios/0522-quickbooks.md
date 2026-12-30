@@ -1,7 +1,7 @@
 # ¿Cómo funciona QuickBooks?
 
 > Ejercicio 0522 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Contabilidad** | Repo: `como-funciona/0522-quickbooks`
+> Nivel: **Medio** | Track: **Contabilidad** | Repo: `patricioarmesto/0522-quickbooks`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0522-quickbooks`
+- **Repo:** `patricioarmesto/0522-quickbooks`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

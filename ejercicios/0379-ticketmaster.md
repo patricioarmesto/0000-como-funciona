@@ -1,7 +1,7 @@
 # ¿Cómo funciona Ticketmaster?
 
 > Ejercicio 0379 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Eventos** | Repo: `como-funciona/0379-ticketmaster`
+> Nivel: **Avanzado** | Track: **Eventos** | Repo: `patricioarmesto/0379-ticketmaster`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0379-ticketmaster`
+- **Repo:** `patricioarmesto/0379-ticketmaster`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Viático de trabajo
 
 > Ejercicio 0688 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0688-integrador-viatico-de-trabajo`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0688-integrador-viatico-de-trabajo`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0688-integrador-viatico-de-trabajo`
+- **Repo:** `patricioarmesto/0688-integrador-viatico-de-trabajo`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

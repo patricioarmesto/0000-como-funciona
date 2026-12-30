@@ -1,7 +1,7 @@
 # ¿Cómo funciona Tinder?
 
 > Ejercicio 0382 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Social** | Repo: `como-funciona/0382-tinder`
+> Nivel: **Medio** | Track: **Social** | Repo: `patricioarmesto/0382-tinder`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0382-tinder`
+- **Repo:** `patricioarmesto/0382-tinder`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

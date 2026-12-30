@@ -1,7 +1,7 @@
 # ¿Cómo funciona Vitess?
 
 > Ejercicio 0322 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Bases de Datos** | Repo: `como-funciona/0322-vitess`
+> Nivel: **Medio** | Track: **Bases de Datos** | Repo: `patricioarmesto/0322-vitess`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0322-vitess`
+- **Repo:** `patricioarmesto/0322-vitess`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Firebase?
 
 > Ejercicio 0187 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / Backend** | Repo: `como-funciona/0187-firebase`
+> Nivel: **Avanzado** | Track: **Platform / Backend** | Repo: `patricioarmesto/0187-firebase`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0187-firebase`
+- **Repo:** `patricioarmesto/0187-firebase`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

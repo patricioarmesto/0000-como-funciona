@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google Pay?
 
 > Ejercicio 0491 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Pagos** | Repo: `como-funciona/0491-google-pay`
+> Nivel: **Avanzado** | Track: **Pagos** | Repo: `patricioarmesto/0491-google-pay`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0491-google-pay`
+- **Repo:** `patricioarmesto/0491-google-pay`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

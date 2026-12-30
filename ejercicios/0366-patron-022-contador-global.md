@@ -1,7 +1,7 @@
 # ¿Cómo funciona Contador Global?
 
 > Ejercicio 0366 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `como-funciona/0366-patron-022-contador-global`
+> Nivel: **Medio** | Track: **System Design / Datos** | Repo: `patricioarmesto/0366-patron-022-contador-global`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0366-patron-022-contador-global`
+- **Repo:** `patricioarmesto/0366-patron-022-contador-global`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

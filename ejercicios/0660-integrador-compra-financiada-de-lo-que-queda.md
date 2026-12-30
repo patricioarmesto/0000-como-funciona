@@ -1,7 +1,7 @@
 # Integrador: Compra financiada de lo que queda
 
 > Ejercicio 0660 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0660-integrador-compra-financiada-de-lo-que-queda`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0660-integrador-compra-financiada-de-lo-que-queda`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0660-integrador-compra-financiada-de-lo-que-queda`
+- **Repo:** `patricioarmesto/0660-integrador-compra-financiada-de-lo-que-queda`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

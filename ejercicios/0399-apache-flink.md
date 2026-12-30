@@ -1,7 +1,7 @@
 # ¿Cómo funciona Apache Flink?
 
 > Ejercicio 0399 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Streams / Eventos** | Repo: `como-funciona/0399-apache-flink`
+> Nivel: **Avanzado** | Track: **Streams / Eventos** | Repo: `patricioarmesto/0399-apache-flink`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0399-apache-flink`
+- **Repo:** `patricioarmesto/0399-apache-flink`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

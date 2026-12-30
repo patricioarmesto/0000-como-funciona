@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google Photos?
 
 > Ejercicio 0827 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Imágenes** | Repo: `como-funciona/0827-google-photos`
+> Nivel: **Avanzado** | Track: **Imágenes** | Repo: `patricioarmesto/0827-google-photos`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0827-google-photos`
+- **Repo:** `patricioarmesto/0827-google-photos`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

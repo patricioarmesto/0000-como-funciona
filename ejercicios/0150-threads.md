@@ -1,7 +1,7 @@
 # ¿Cómo funciona Threads?
 
 > Ejercicio 0150 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Social** | Repo: `como-funciona/0150-threads`
+> Nivel: **Medio** | Track: **Social** | Repo: `patricioarmesto/0150-threads`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0150-threads`
+- **Repo:** `patricioarmesto/0150-threads`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

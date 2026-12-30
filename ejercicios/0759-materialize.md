@@ -1,7 +1,7 @@
 # ¿Cómo funciona Materialize?
 
 > Ejercicio 0759 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Datos / Pipelines** | Repo: `como-funciona/0759-materialize`
+> Nivel: **Avanzado** | Track: **Datos / Pipelines** | Repo: `patricioarmesto/0759-materialize`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0759-materialize`
+- **Repo:** `patricioarmesto/0759-materialize`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

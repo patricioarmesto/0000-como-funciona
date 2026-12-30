@@ -1,7 +1,7 @@
 # ¿Cómo funciona Sigstore?
 
 > Ejercicio 0635 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Seguridad** | Repo: `como-funciona/0635-sigstore`
+> Nivel: **Avanzado** | Track: **Seguridad** | Repo: `patricioarmesto/0635-sigstore`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0635-sigstore`
+- **Repo:** `patricioarmesto/0635-sigstore`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

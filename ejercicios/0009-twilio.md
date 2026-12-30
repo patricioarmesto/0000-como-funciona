@@ -1,7 +1,7 @@
 # ¿Cómo funciona Twilio?
 
 > Ejercicio 0009 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Comunicaciones** | Repo: `como-funciona/0009-twilio`
+> Nivel: **Inicial** | Track: **Comunicaciones** | Repo: `patricioarmesto/0009-twilio`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0009-twilio`
+- **Repo:** `patricioarmesto/0009-twilio`
 - **Índice general:** `../README.md`
 - **Estado:** Terminado

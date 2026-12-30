@@ -1,7 +1,7 @@
 # Integrador: Ejemplos que se despliegan
 
 > Ejercicio 0796 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0796-integrador-ejemplos-que-se-despliegan`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0796-integrador-ejemplos-que-se-despliegan`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0796-integrador-ejemplos-que-se-despliegan`
+- **Repo:** `patricioarmesto/0796-integrador-ejemplos-que-se-despliegan`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

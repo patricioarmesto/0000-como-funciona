@@ -1,7 +1,7 @@
 # ¿Cómo funciona Splitwise?
 
 > Ejercicio 0381 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Fintech** | Repo: `como-funciona/0381-splitwise`
+> Nivel: **Inicial** | Track: **Fintech** | Repo: `patricioarmesto/0381-splitwise`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0381-splitwise`
+- **Repo:** `patricioarmesto/0381-splitwise`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

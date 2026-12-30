@@ -1,7 +1,7 @@
 # ¿Cómo funciona Expedia?
 
 > Ejercicio 0271 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Viajes** | Repo: `como-funciona/0271-expedia`
+> Nivel: **Avanzado** | Track: **Viajes** | Repo: `patricioarmesto/0271-expedia`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0271-expedia`
+- **Repo:** `patricioarmesto/0271-expedia`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

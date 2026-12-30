@@ -1,7 +1,7 @@
 # ¿Cómo funciona HAProxy?
 
 > Ejercicio 0718 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Redes / Proxy** | Repo: `como-funciona/0718-haproxy`
+> Nivel: **Medio** | Track: **Redes / Proxy** | Repo: `patricioarmesto/0718-haproxy`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0718-haproxy`
+- **Repo:** `patricioarmesto/0718-haproxy`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

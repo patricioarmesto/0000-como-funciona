@@ -1,7 +1,7 @@
 # ¿Cómo funciona DeepL?
 
 > Ejercicio 0642 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / Texto** | Repo: `como-funciona/0642-deepl`
+> Nivel: **Medio** | Track: **IA / Texto** | Repo: `patricioarmesto/0642-deepl`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0642-deepl`
+- **Repo:** `patricioarmesto/0642-deepl`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

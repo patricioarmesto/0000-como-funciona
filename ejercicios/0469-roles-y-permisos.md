@@ -1,7 +1,7 @@
 # ¿Cómo funciona Roles y permisos?
 
 > Ejercicio 0469 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0469-roles-y-permisos`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `patricioarmesto/0469-roles-y-permisos`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0469-roles-y-permisos`
+- **Repo:** `patricioarmesto/0469-roles-y-permisos`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

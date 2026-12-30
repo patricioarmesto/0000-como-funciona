@@ -1,7 +1,7 @@
 # ¿Cómo funciona MapReduce?
 
 > Ejercicio 0923 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Datos / Pipelines** | Repo: `como-funciona/0923-mapreduce`
+> Nivel: **Avanzado** | Track: **Datos / Pipelines** | Repo: `patricioarmesto/0923-mapreduce`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0923-mapreduce`
+- **Repo:** `patricioarmesto/0923-mapreduce`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

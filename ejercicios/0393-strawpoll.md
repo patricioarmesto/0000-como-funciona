@@ -1,7 +1,7 @@
 # ¿Cómo funciona StrawPoll?
 
 > Ejercicio 0393 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Formularios** | Repo: `como-funciona/0393-strawpoll`
+> Nivel: **Inicial** | Track: **Formularios** | Repo: `patricioarmesto/0393-strawpoll`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0393-strawpoll`
+- **Repo:** `patricioarmesto/0393-strawpoll`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

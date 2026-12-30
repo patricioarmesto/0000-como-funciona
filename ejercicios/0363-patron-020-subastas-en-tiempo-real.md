@@ -1,7 +1,7 @@
 # ¿Cómo funciona Subastas en Tiempo Real?
 
 > Ejercicio 0363 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/0363-patron-020-subastas-en-tiempo-real`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `patricioarmesto/0363-patron-020-subastas-en-tiempo-real`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0363-patron-020-subastas-en-tiempo-real`
+- **Repo:** `patricioarmesto/0363-patron-020-subastas-en-tiempo-real`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

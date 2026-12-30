@@ -1,7 +1,7 @@
 # ¿Cómo funciona Tesla Supercharger?
 
 > Ejercicio 0886 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IoT** | Repo: `como-funciona/0886-tesla-supercharger`
+> Nivel: **Medio** | Track: **IoT** | Repo: `patricioarmesto/0886-tesla-supercharger`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0886-tesla-supercharger`
+- **Repo:** `patricioarmesto/0886-tesla-supercharger`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

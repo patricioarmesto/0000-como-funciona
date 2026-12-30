@@ -1,7 +1,7 @@
 # ¿Cómo funciona Craigslist?
 
 > Ejercicio 0553 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **E-commerce** | Repo: `como-funciona/0553-craigslist`
+> Nivel: **Inicial** | Track: **E-commerce** | Repo: `patricioarmesto/0553-craigslist`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0553-craigslist`
+- **Repo:** `patricioarmesto/0553-craigslist`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

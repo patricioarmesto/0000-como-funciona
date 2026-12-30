@@ -1,7 +1,7 @@
 # ¿Cómo funciona Buildkite?
 
 > Ejercicio 0478 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Platform / CI-CD** | Repo: `como-funciona/0478-buildkite`
+> Nivel: **Medio** | Track: **Platform / CI-CD** | Repo: `patricioarmesto/0478-buildkite`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0478-buildkite`
+- **Repo:** `patricioarmesto/0478-buildkite`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Desafío por suscripción
 
 > Ejercicio 0604 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0604-integrador-desafio-por-suscripcion`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0604-integrador-desafio-por-suscripcion`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0604-integrador-desafio-por-suscripcion`
+- **Repo:** `patricioarmesto/0604-integrador-desafio-por-suscripcion`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

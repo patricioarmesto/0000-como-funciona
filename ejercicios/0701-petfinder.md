@@ -1,7 +1,7 @@
 # ¿Cómo funciona Petfinder?
 
 > Ejercicio 0701 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Servicios** | Repo: `como-funciona/0701-petfinder`
+> Nivel: **Inicial** | Track: **Servicios** | Repo: `patricioarmesto/0701-petfinder`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0701-petfinder`
+- **Repo:** `patricioarmesto/0701-petfinder`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

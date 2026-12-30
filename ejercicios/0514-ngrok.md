@@ -1,7 +1,7 @@
 # ¿Cómo funciona ngrok?
 
 > Ejercicio 0514 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Redes / Proxy** | Repo: `como-funciona/0514-ngrok`
+> Nivel: **Medio** | Track: **Redes / Proxy** | Repo: `patricioarmesto/0514-ngrok`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0514-ngrok`
+- **Repo:** `patricioarmesto/0514-ngrok`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

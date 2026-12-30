@@ -1,7 +1,7 @@
 # ¿Cómo funciona Cash App?
 
 > Ejercicio 0494 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Pagos** | Repo: `como-funciona/0494-cash-app`
+> Nivel: **Medio** | Track: **Pagos** | Repo: `patricioarmesto/0494-cash-app`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0494-cash-app`
+- **Repo:** `patricioarmesto/0494-cash-app`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Chaos Monkey?
 
 > Ejercicio 0227 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Testing / Chaos** | Repo: `como-funciona/0227-chaos-monkey`
+> Nivel: **Avanzado** | Track: **Testing / Chaos** | Repo: `patricioarmesto/0227-chaos-monkey`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0227-chaos-monkey`
+- **Repo:** `patricioarmesto/0227-chaos-monkey`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

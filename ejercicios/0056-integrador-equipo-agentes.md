@@ -1,7 +1,7 @@
 # Integrador: Equipo de agentes
 
 > Ejercicio 0056 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0056-integrador-equipo-agentes`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0056-integrador-equipo-agentes`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0056-integrador-equipo-agentes`
+- **Repo:** `patricioarmesto/0056-integrador-equipo-agentes`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Typefully?
 
 > Ejercicio 0151 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Social / Herramientas** | Repo: `como-funciona/0151-typefully`
+> Nivel: **Avanzado** | Track: **Social / Herramientas** | Repo: `patricioarmesto/0151-typefully`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0151-typefully`
+- **Repo:** `patricioarmesto/0151-typefully`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

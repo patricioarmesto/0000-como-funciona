@@ -1,7 +1,7 @@
 # Integrador: Cocina industrial planificada
 
 > Ejercicio 0988 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0988-integrador-cocina-industrial-planificada`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0988-integrador-cocina-industrial-planificada`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0988-integrador-cocina-industrial-planificada`
+- **Repo:** `patricioarmesto/0988-integrador-cocina-industrial-planificada`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

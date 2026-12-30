@@ -1,7 +1,7 @@
 # ¿Cómo funciona GitLab CI?
 
 > Ejercicio 0191 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Platform / CI-CD** | Repo: `como-funciona/0191-gitlab-ci`
+> Nivel: **Avanzado** | Track: **Platform / CI-CD** | Repo: `patricioarmesto/0191-gitlab-ci`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0191-gitlab-ci`
+- **Repo:** `patricioarmesto/0191-gitlab-ci`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

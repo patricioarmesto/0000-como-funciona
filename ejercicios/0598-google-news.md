@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google News?
 
 > Ejercicio 0598 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Contenido** | Repo: `como-funciona/0598-google-news`
+> Nivel: **Medio** | Track: **Contenido** | Repo: `patricioarmesto/0598-google-news`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0598-google-news`
+- **Repo:** `patricioarmesto/0598-google-news`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

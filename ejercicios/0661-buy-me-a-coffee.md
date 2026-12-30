@@ -1,7 +1,7 @@
 # ¿Cómo funciona Buy Me a Coffee?
 
 > Ejercicio 0661 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Pagos** | Repo: `como-funciona/0661-buy-me-a-coffee`
+> Nivel: **Inicial** | Track: **Pagos** | Repo: `patricioarmesto/0661-buy-me-a-coffee`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0661-buy-me-a-coffee`
+- **Repo:** `patricioarmesto/0661-buy-me-a-coffee`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Adyen?
 
 > Ejercicio 0030 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Pagos** | Repo: `como-funciona/0030-adyen`
+> Nivel: **Medio** | Track: **Pagos** | Repo: `patricioarmesto/0030-adyen`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0030-adyen`
+- **Repo:** `patricioarmesto/0030-adyen`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

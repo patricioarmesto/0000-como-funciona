@@ -1,7 +1,7 @@
 # ¿Cómo funciona Rueda de timers?
 
 > Ejercicio 0979 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `como-funciona/0979-rueda-de-timers`
+> Nivel: **Avanzado** | Track: **System Design / Escalabilidad** | Repo: `patricioarmesto/0979-rueda-de-timers`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0979-rueda-de-timers`
+- **Repo:** `patricioarmesto/0979-rueda-de-timers`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

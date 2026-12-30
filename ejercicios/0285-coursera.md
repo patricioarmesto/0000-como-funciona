@@ -1,7 +1,7 @@
 # ¿Cómo funciona Coursera?
 
 > Ejercicio 0285 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Educación** | Repo: `como-funciona/0285-coursera`
+> Nivel: **Inicial** | Track: **Educación** | Repo: `patricioarmesto/0285-coursera`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0285-coursera`
+- **Repo:** `patricioarmesto/0285-coursera`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

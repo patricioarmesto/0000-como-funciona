@@ -1,7 +1,7 @@
 # ¿Cómo funciona Affirm?
 
 > Ejercicio 0658 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Fintech** | Repo: `como-funciona/0658-affirm`
+> Nivel: **Medio** | Track: **Fintech** | Repo: `patricioarmesto/0658-affirm`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0658-affirm`
+- **Repo:** `patricioarmesto/0658-affirm`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

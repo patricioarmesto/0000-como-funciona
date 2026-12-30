@@ -1,7 +1,7 @@
 # Integrador: Sueldo y licencias en el teléfono
 
 > Ejercicio 0496 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0496-integrador-sueldo-y-licencias-en-el-telefono`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0496-integrador-sueldo-y-licencias-en-el-telefono`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0496-integrador-sueldo-y-licencias-en-el-telefono`
+- **Repo:** `patricioarmesto/0496-integrador-sueldo-y-licencias-en-el-telefono`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

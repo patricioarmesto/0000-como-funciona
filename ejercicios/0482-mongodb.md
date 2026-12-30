@@ -1,7 +1,7 @@
 # ¿Cómo funciona MongoDB?
 
 > Ejercicio 0482 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Bases de Datos** | Repo: `como-funciona/0482-mongodb`
+> Nivel: **Medio** | Track: **Bases de Datos** | Repo: `patricioarmesto/0482-mongodb`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0482-mongodb`
+- **Repo:** `patricioarmesto/0482-mongodb`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

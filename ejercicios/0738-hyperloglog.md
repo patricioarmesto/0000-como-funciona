@@ -1,7 +1,7 @@
 # ¿Cómo funciona HyperLogLog?
 
 > Ejercicio 0738 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `como-funciona/0738-hyperloglog`
+> Nivel: **Medio** | Track: **System Design / Patrones** | Repo: `patricioarmesto/0738-hyperloglog`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0738-hyperloglog`
+- **Repo:** `patricioarmesto/0738-hyperloglog`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

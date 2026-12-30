@@ -1,7 +1,7 @@
 # ¿Cómo funciona Sesiones con ClickHouse?
 
 > Ejercicio 0090 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Analytics / ClickHouse** | Repo: `como-funciona/0090-clickhouse-sessions`
+> Nivel: **Medio** | Track: **Analytics / ClickHouse** | Repo: `patricioarmesto/0090-clickhouse-sessions`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0090-clickhouse-sessions`
+- **Repo:** `patricioarmesto/0090-clickhouse-sessions`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

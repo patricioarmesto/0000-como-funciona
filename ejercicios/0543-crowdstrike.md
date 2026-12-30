@@ -1,7 +1,7 @@
 # ¿Cómo funciona CrowdStrike?
 
 > Ejercicio 0543 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Seguridad** | Repo: `como-funciona/0543-crowdstrike`
+> Nivel: **Avanzado** | Track: **Seguridad** | Repo: `patricioarmesto/0543-crowdstrike`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0543-crowdstrike`
+- **Repo:** `patricioarmesto/0543-crowdstrike`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

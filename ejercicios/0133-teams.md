@@ -1,7 +1,7 @@
 # ¿Cómo funciona Microsoft Teams?
 
 > Ejercicio 0133 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Comunicaciones** | Repo: `como-funciona/0133-teams`
+> Nivel: **Inicial** | Track: **Comunicaciones** | Repo: `patricioarmesto/0133-teams`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0133-teams`
+- **Repo:** `patricioarmesto/0133-teams`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

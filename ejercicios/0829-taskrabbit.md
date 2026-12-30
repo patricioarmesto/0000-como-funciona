@@ -1,7 +1,7 @@
 # ¿Cómo funciona TaskRabbit?
 
 > Ejercicio 0829 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Servicios** | Repo: `como-funciona/0829-taskrabbit`
+> Nivel: **Inicial** | Track: **Servicios** | Repo: `patricioarmesto/0829-taskrabbit`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0829-taskrabbit`
+- **Repo:** `patricioarmesto/0829-taskrabbit`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

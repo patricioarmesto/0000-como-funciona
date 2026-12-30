@@ -1,7 +1,7 @@
 # ¿Cómo funciona Roblox?
 
 > Ejercicio 0278 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Juegos** | Repo: `como-funciona/0278-roblox`
+> Nivel: **Medio** | Track: **Juegos** | Repo: `patricioarmesto/0278-roblox`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0278-roblox`
+- **Repo:** `patricioarmesto/0278-roblox`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

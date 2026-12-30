@@ -1,7 +1,7 @@
 # ¿Cómo funciona Offline First con PWA?
 
 > Ejercicio 0249 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Mobile / Offline / Edge** | Repo: `como-funciona/0249-offline-first`
+> Nivel: **Inicial** | Track: **Mobile / Offline / Edge** | Repo: `patricioarmesto/0249-offline-first`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0249-offline-first`
+- **Repo:** `patricioarmesto/0249-offline-first`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

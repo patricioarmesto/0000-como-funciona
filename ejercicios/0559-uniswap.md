@@ -1,7 +1,7 @@
 # ¿Cómo funciona Uniswap?
 
 > Ejercicio 0559 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Fintech** | Repo: `como-funciona/0559-uniswap`
+> Nivel: **Avanzado** | Track: **Fintech** | Repo: `patricioarmesto/0559-uniswap`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0559-uniswap`
+- **Repo:** `patricioarmesto/0559-uniswap`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

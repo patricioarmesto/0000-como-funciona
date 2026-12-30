@@ -1,7 +1,7 @@
 # Integrador: Publicación paga y firmada
 
 > Ejercicio 0636 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0636-integrador-publicacion-paga-y-firmada`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0636-integrador-publicacion-paga-y-firmada`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0636-integrador-publicacion-paga-y-firmada`
+- **Repo:** `patricioarmesto/0636-integrador-publicacion-paga-y-firmada`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

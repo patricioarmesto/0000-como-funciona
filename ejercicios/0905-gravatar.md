@@ -1,7 +1,7 @@
 # ¿Cómo funciona Gravatar?
 
 > Ejercicio 0905 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Imágenes** | Repo: `como-funciona/0905-gravatar`
+> Nivel: **Inicial** | Track: **Imágenes** | Repo: `patricioarmesto/0905-gravatar`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0905-gravatar`
+- **Repo:** `patricioarmesto/0905-gravatar`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

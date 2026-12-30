@@ -1,7 +1,7 @@
 # ¿Cómo funciona Feature store?
 
 > Ejercicio 0563 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **IA / Datos** | Repo: `como-funciona/0563-feature-store`
+> Nivel: **Avanzado** | Track: **IA / Datos** | Repo: `patricioarmesto/0563-feature-store`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0563-feature-store`
+- **Repo:** `patricioarmesto/0563-feature-store`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

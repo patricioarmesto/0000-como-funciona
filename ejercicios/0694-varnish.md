@@ -1,7 +1,7 @@
 # ¿Cómo funciona Varnish?
 
 > Ejercicio 0694 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Redes / Proxy** | Repo: `como-funciona/0694-varnish`
+> Nivel: **Medio** | Track: **Redes / Proxy** | Repo: `patricioarmesto/0694-varnish`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0694-varnish`
+- **Repo:** `patricioarmesto/0694-varnish`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # Integrador: Pruebas para correos
 
 > Ejercicio 0576 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0576-integrador-pruebas-para-correos`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0576-integrador-pruebas-para-correos`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0576-integrador-pruebas-para-correos`
+- **Repo:** `patricioarmesto/0576-integrador-pruebas-para-correos`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

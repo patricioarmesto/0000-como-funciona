@@ -1,7 +1,7 @@
 # ¿Cómo funciona Letterboxd?
 
 > Ejercicio 0737 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Reseñas** | Repo: `como-funciona/0737-letterboxd`
+> Nivel: **Inicial** | Track: **Reseñas** | Repo: `patricioarmesto/0737-letterboxd`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0737-letterboxd`
+- **Repo:** `patricioarmesto/0737-letterboxd`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

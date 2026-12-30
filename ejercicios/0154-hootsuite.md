@@ -1,7 +1,7 @@
 # ¿Cómo funciona Hootsuite?
 
 > Ejercicio 0154 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Social / Herramientas** | Repo: `como-funciona/0154-hootsuite`
+> Nivel: **Medio** | Track: **Social / Herramientas** | Repo: `patricioarmesto/0154-hootsuite`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0154-hootsuite`
+- **Repo:** `patricioarmesto/0154-hootsuite`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

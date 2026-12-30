@@ -1,7 +1,7 @@
 # ¿Cómo funciona Hotjar?
 
 > Ejercicio 0074 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Analytics** | Repo: `como-funciona/0074-hotjar`
+> Nivel: **Medio** | Track: **Analytics** | Repo: `patricioarmesto/0074-hotjar`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0074-hotjar`
+- **Repo:** `patricioarmesto/0074-hotjar`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Hinted handoff?
 
 > Ejercicio 0807 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `como-funciona/0807-hinted-handoff`
+> Nivel: **Avanzado** | Track: **System Design / API** | Repo: `patricioarmesto/0807-hinted-handoff`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0807-hinted-handoff`
+- **Repo:** `patricioarmesto/0807-hinted-handoff`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

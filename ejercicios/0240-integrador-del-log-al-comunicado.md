@@ -1,7 +1,7 @@
 # Integrador: Del log al comunicado
 
 > Ejercicio 0240 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0240-integrador-del-log-al-comunicado`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0240-integrador-del-log-al-comunicado`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0240-integrador-del-log-al-comunicado`
+- **Repo:** `patricioarmesto/0240-integrador-del-log-al-comunicado`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

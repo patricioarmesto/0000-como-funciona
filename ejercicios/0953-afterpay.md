@@ -1,7 +1,7 @@
 # ¿Cómo funciona Afterpay?
 
 > Ejercicio 0953 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Fintech** | Repo: `como-funciona/0953-afterpay`
+> Nivel: **Inicial** | Track: **Fintech** | Repo: `patricioarmesto/0953-afterpay`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0953-afterpay`
+- **Repo:** `patricioarmesto/0953-afterpay`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

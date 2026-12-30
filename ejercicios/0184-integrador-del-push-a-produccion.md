@@ -1,7 +1,7 @@
 # Integrador: Del push a producción
 
 > Ejercicio 0184 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0184-integrador-del-push-a-produccion`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0184-integrador-del-push-a-produccion`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0184-integrador-del-push-a-produccion`
+- **Repo:** `patricioarmesto/0184-integrador-del-push-a-produccion`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

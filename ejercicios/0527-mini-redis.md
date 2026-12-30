@@ -1,7 +1,7 @@
 # ¿Cómo funciona Mini Redis?
 
 > Ejercicio 0527 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `como-funciona/0527-mini-redis`
+> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `patricioarmesto/0527-mini-redis`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0527-mini-redis`
+- **Repo:** `patricioarmesto/0527-mini-redis`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

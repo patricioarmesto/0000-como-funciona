@@ -1,7 +1,7 @@
 # ¿Cómo funciona Control de asistencia?
 
 > Ejercicio 0757 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0757-control-de-asistencia`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `patricioarmesto/0757-control-de-asistencia`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0757-control-de-asistencia`
+- **Repo:** `patricioarmesto/0757-control-de-asistencia`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

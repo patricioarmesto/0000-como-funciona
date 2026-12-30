@@ -1,7 +1,7 @@
 # ¿Cómo funciona Exportador de reportes?
 
 > Ejercicio 0453 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `como-funciona/0453-exportador-de-reportes`
+> Nivel: **Inicial** | Track: **System Design / Resiliencia** | Repo: `patricioarmesto/0453-exportador-de-reportes`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0453-exportador-de-reportes`
+- **Repo:** `patricioarmesto/0453-exportador-de-reportes`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

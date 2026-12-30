@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google Maps?
 
 > Ejercicio 0265 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Mapas** | Repo: `como-funciona/0265-google-maps`
+> Nivel: **Inicial** | Track: **Mapas** | Repo: `patricioarmesto/0265-google-maps`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0265-google-maps`
+- **Repo:** `patricioarmesto/0265-google-maps`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

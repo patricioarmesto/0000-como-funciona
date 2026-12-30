@@ -1,7 +1,7 @@
 # ¿Cómo funciona Consul?
 
 > Ejercicio 0534 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Sistemas Distribuidos** | Repo: `como-funciona/0534-consul`
+> Nivel: **Medio** | Track: **Sistemas Distribuidos** | Repo: `patricioarmesto/0534-consul`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0534-consul`
+- **Repo:** `patricioarmesto/0534-consul`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

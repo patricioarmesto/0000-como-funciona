@@ -1,7 +1,7 @@
 # Integrador: Feed que se reordena
 
 > Ejercicio 0344 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0344-integrador-feed-que-se-reordena`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0344-integrador-feed-que-se-reordena`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0344-integrador-feed-que-se-reordena`
+- **Repo:** `patricioarmesto/0344-integrador-feed-que-se-reordena`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

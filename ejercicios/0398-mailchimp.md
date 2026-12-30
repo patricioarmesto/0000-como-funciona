@@ -1,7 +1,7 @@
 # ¿Cómo funciona Mailchimp?
 
 > Ejercicio 0398 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Comunicaciones** | Repo: `como-funciona/0398-mailchimp`
+> Nivel: **Medio** | Track: **Comunicaciones** | Repo: `patricioarmesto/0398-mailchimp`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0398-mailchimp`
+- **Repo:** `patricioarmesto/0398-mailchimp`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

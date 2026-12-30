@@ -1,7 +1,7 @@
 # Integrador: Casamiento bien atendido
 
 > Ejercicio 0788 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0788-integrador-casamiento-bien-atendido`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0788-integrador-casamiento-bien-atendido`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0788-integrador-casamiento-bien-atendido`
+- **Repo:** `patricioarmesto/0788-integrador-casamiento-bien-atendido`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

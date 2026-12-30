@@ -1,7 +1,7 @@
 # ¿Cómo funciona Uber Eats?
 
 > Ejercicio 0023 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Delivery** | Repo: `como-funciona/0023-uber-eats`
+> Nivel: **Avanzado** | Track: **Delivery** | Repo: `patricioarmesto/0023-uber-eats`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0023-uber-eats`
+- **Repo:** `patricioarmesto/0023-uber-eats`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

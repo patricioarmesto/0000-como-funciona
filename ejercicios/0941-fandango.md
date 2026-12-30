@@ -1,7 +1,7 @@
 # ¿Cómo funciona Fandango?
 
 > Ejercicio 0941 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Eventos** | Repo: `como-funciona/0941-fandango`
+> Nivel: **Inicial** | Track: **Eventos** | Repo: `patricioarmesto/0941-fandango`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0941-fandango`
+- **Repo:** `patricioarmesto/0941-fandango`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

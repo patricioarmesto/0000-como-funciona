@@ -1,7 +1,7 @@
 # ¿Cómo funciona Snapchat?
 
 > Ejercicio 0578 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Social** | Repo: `como-funciona/0578-snapchat`
+> Nivel: **Medio** | Track: **Social** | Repo: `patricioarmesto/0578-snapchat`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0578-snapchat`
+- **Repo:** `patricioarmesto/0578-snapchat`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

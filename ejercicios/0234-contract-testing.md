@@ -1,7 +1,7 @@
 # ¿Cómo funciona Contract Testing con Pact?
 
 > Ejercicio 0234 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Testing / Contratos** | Repo: `como-funciona/0234-contract-testing`
+> Nivel: **Medio** | Track: **Testing / Contratos** | Repo: `patricioarmesto/0234-contract-testing`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0234-contract-testing`
+- **Repo:** `patricioarmesto/0234-contract-testing`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

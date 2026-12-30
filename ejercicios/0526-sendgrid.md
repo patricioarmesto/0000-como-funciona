@@ -1,7 +1,7 @@
 # ¿Cómo funciona SendGrid?
 
 > Ejercicio 0526 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Comunicaciones** | Repo: `como-funciona/0526-sendgrid`
+> Nivel: **Medio** | Track: **Comunicaciones** | Repo: `patricioarmesto/0526-sendgrid`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0526-sendgrid`
+- **Repo:** `patricioarmesto/0526-sendgrid`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

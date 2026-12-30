@@ -1,7 +1,7 @@
 # ¿Cómo funciona Overleaf?
 
 > Ejercicio 0707 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Documentos** | Repo: `como-funciona/0707-overleaf`
+> Nivel: **Avanzado** | Track: **Documentos** | Repo: `patricioarmesto/0707-overleaf`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0707-overleaf`
+- **Repo:** `patricioarmesto/0707-overleaf`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

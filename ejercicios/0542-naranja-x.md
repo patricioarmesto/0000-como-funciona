@@ -1,7 +1,7 @@
 # ¿Cómo funciona Naranja X?
 
 > Ejercicio 0542 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Fintech** | Repo: `como-funciona/0542-naranja-x`
+> Nivel: **Medio** | Track: **Fintech** | Repo: `patricioarmesto/0542-naranja-x`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0542-naranja-x`
+- **Repo:** `patricioarmesto/0542-naranja-x`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

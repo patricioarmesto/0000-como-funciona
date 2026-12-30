@@ -1,7 +1,7 @@
 # ¿Cómo funciona Búsqueda cifrada?
 
 > Ejercicio 1023 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Privacidad / GDPR** | Repo: `como-funciona/1023-busqueda-cifrada`
+> Nivel: **Avanzado** | Track: **Privacidad / GDPR** | Repo: `patricioarmesto/1023-busqueda-cifrada`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/1023-busqueda-cifrada`
+- **Repo:** `patricioarmesto/1023-busqueda-cifrada`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

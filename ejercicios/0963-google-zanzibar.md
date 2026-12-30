@@ -1,7 +1,7 @@
 # ¿Cómo funciona Google Zanzibar?
 
 > Ejercicio 0963 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Seguridad / Auth** | Repo: `como-funciona/0963-google-zanzibar`
+> Nivel: **Avanzado** | Track: **Seguridad / Auth** | Repo: `patricioarmesto/0963-google-zanzibar`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0963-google-zanzibar`
+- **Repo:** `patricioarmesto/0963-google-zanzibar`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

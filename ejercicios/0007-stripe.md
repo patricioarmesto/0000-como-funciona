@@ -1,7 +1,7 @@
 # ¿Cómo funciona Stripe?
 
 > Ejercicio 0007 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Pagos** | Repo: `como-funciona/0007-stripe`
+> Nivel: **Avanzado** | Track: **Pagos** | Repo: `patricioarmesto/0007-stripe`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0007-stripe`
+- **Repo:** `patricioarmesto/0007-stripe`
 - **Índice general:** `../README.md`
 - **Estado:** Terminado

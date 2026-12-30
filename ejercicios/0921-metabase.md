@@ -1,7 +1,7 @@
 # ¿Cómo funciona Metabase?
 
 > Ejercicio 0921 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **BI / Reportes** | Repo: `como-funciona/0921-metabase`
+> Nivel: **Inicial** | Track: **BI / Reportes** | Repo: `patricioarmesto/0921-metabase`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0921-metabase`
+- **Repo:** `patricioarmesto/0921-metabase`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

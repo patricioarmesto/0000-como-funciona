@@ -1,7 +1,7 @@
 # ¿Cómo funciona Workday?
 
 > Ejercicio 0739 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Recursos Humanos** | Repo: `como-funciona/0739-workday`
+> Nivel: **Avanzado** | Track: **Recursos Humanos** | Repo: `patricioarmesto/0739-workday`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0739-workday`
+- **Repo:** `patricioarmesto/0739-workday`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

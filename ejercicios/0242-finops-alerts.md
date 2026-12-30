@@ -1,7 +1,7 @@
 # ¿Cómo funciona Alertas de Costo?
 
 > Ejercicio 0242 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Costos / FinOps** | Repo: `como-funciona/0242-finops-alerts`
+> Nivel: **Medio** | Track: **Costos / FinOps** | Repo: `patricioarmesto/0242-finops-alerts`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0242-finops-alerts`
+- **Repo:** `patricioarmesto/0242-finops-alerts`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

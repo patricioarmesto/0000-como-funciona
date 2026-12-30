@@ -1,7 +1,7 @@
 # ¿Cómo funciona Glassdoor?
 
 > Ejercicio 0926 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Empleo** | Repo: `como-funciona/0926-glassdoor`
+> Nivel: **Medio** | Track: **Empleo** | Repo: `patricioarmesto/0926-glassdoor`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0926-glassdoor`
+- **Repo:** `patricioarmesto/0926-glassdoor`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

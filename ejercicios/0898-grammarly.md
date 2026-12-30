@@ -1,7 +1,7 @@
 # ¿Cómo funciona Grammarly?
 
 > Ejercicio 0898 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **IA / Texto** | Repo: `como-funciona/0898-grammarly`
+> Nivel: **Medio** | Track: **IA / Texto** | Repo: `patricioarmesto/0898-grammarly`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0898-grammarly`
+- **Repo:** `patricioarmesto/0898-grammarly`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

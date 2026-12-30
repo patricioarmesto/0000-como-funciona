@@ -1,7 +1,7 @@
 # ¿Cómo funciona Harness?
 
 > Ejercicio 0055 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **IA / Harness Engineering** | Repo: `como-funciona/0055-harness`
+> Nivel: **Avanzado** | Track: **IA / Harness Engineering** | Repo: `patricioarmesto/0055-harness`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0055-harness`
+- **Repo:** `patricioarmesto/0055-harness`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

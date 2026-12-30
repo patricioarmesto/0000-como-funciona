@@ -1,7 +1,7 @@
 # ¿Cómo funciona Stack Overflow?
 
 > Ejercicio 0390 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Social** | Repo: `como-funciona/0390-stack-overflow`
+> Nivel: **Medio** | Track: **Social** | Repo: `patricioarmesto/0390-stack-overflow`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0390-stack-overflow`
+- **Repo:** `patricioarmesto/0390-stack-overflow`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

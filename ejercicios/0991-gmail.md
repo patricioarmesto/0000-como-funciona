@@ -1,7 +1,7 @@
 # ¿Cómo funciona Gmail?
 
 > Ejercicio 0991 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Comunicaciones** | Repo: `como-funciona/0991-gmail`
+> Nivel: **Avanzado** | Track: **Comunicaciones** | Repo: `patricioarmesto/0991-gmail`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0991-gmail`
+- **Repo:** `patricioarmesto/0991-gmail`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

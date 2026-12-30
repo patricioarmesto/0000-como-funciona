@@ -1,7 +1,7 @@
 # Integrador: Avisos que esperan
 
 > Ejercicio 0372 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0372-integrador-avisos-que-esperan`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0372-integrador-avisos-que-esperan`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0372-integrador-avisos-que-esperan`
+- **Repo:** `patricioarmesto/0372-integrador-avisos-que-esperan`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

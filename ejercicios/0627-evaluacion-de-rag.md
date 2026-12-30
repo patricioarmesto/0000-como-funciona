@@ -1,7 +1,7 @@
 # ¿Cómo funciona Evaluación de RAG?
 
 > Ejercicio 0627 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **IA / Agentes** | Repo: `como-funciona/0627-evaluacion-de-rag`
+> Nivel: **Avanzado** | Track: **IA / Agentes** | Repo: `patricioarmesto/0627-evaluacion-de-rag`
 
 ## Aprende construyendo
 
@@ -109,6 +109,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0627-evaluacion-de-rag`
+- **Repo:** `patricioarmesto/0627-evaluacion-de-rag`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

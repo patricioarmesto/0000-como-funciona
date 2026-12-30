@@ -1,7 +1,7 @@
 # ¿Cómo funciona Litestream?
 
 > Ejercicio 0699 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `como-funciona/0699-litestream`
+> Nivel: **Avanzado** | Track: **Bases de Datos** | Repo: `patricioarmesto/0699-litestream`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0699-litestream`
+- **Repo:** `patricioarmesto/0699-litestream`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

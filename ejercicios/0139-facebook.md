@@ -1,7 +1,7 @@
 # ¿Cómo funciona Facebook?
 
 > Ejercicio 0139 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Social** | Repo: `como-funciona/0139-facebook`
+> Nivel: **Avanzado** | Track: **Social** | Repo: `patricioarmesto/0139-facebook`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0139-facebook`
+- **Repo:** `patricioarmesto/0139-facebook`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

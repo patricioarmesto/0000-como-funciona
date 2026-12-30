@@ -1,7 +1,7 @@
 # ¿Cómo funciona Tiendanube?
 
 > Ejercicio 0489 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **E-commerce** | Repo: `como-funciona/0489-tiendanube`
+> Nivel: **Inicial** | Track: **E-commerce** | Repo: `patricioarmesto/0489-tiendanube`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0489-tiendanube`
+- **Repo:** `patricioarmesto/0489-tiendanube`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

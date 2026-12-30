@@ -1,7 +1,7 @@
 # Integrador: Archivo privado final
 
 > Ejercicio 1024 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/1024-integrador-archivo-privado-final`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/1024-integrador-archivo-privado-final`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/1024-integrador-archivo-privado-final`
+- **Repo:** `patricioarmesto/1024-integrador-archivo-privado-final`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Power BI?
 
 > Ejercicio 0990 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **BI / Reportes** | Repo: `como-funciona/0990-power-bi`
+> Nivel: **Medio** | Track: **BI / Reportes** | Repo: `patricioarmesto/0990-power-bi`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0990-power-bi`
+- **Repo:** `patricioarmesto/0990-power-bi`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

@@ -1,7 +1,7 @@
 # ¿Cómo funciona Trustpilot?
 
 > Ejercicio 0777 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Inicial** | Track: **Reseñas** | Repo: `como-funciona/0777-trustpilot`
+> Nivel: **Inicial** | Track: **Reseñas** | Repo: `patricioarmesto/0777-trustpilot`
 
 ## Aprende construyendo
 
@@ -110,6 +110,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0777-trustpilot`
+- **Repo:** `patricioarmesto/0777-trustpilot`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

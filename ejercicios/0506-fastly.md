@@ -1,7 +1,7 @@
 # ¿Cómo funciona Fastly?
 
 > Ejercicio 0506 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Medio** | Track: **Redes / CDN** | Repo: `como-funciona/0506-fastly`
+> Nivel: **Medio** | Track: **Redes / CDN** | Repo: `patricioarmesto/0506-fastly`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0506-fastly`
+- **Repo:** `patricioarmesto/0506-fastly`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

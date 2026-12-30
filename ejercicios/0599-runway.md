@@ -1,7 +1,7 @@
 # ¿Cómo funciona Runway?
 
 > Ejercicio 0599 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **IA / Multimedia** | Repo: `como-funciona/0599-runway`
+> Nivel: **Avanzado** | Track: **IA / Multimedia** | Repo: `patricioarmesto/0599-runway`
 
 ## Aprende construyendo
 
@@ -111,6 +111,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0599-runway`
+- **Repo:** `patricioarmesto/0599-runway`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

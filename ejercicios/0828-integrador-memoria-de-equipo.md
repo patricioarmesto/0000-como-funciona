@@ -1,7 +1,7 @@
 # Integrador: Memoria de equipo
 
 > Ejercicio 0828 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0828-integrador-memoria-de-equipo`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0828-integrador-memoria-de-equipo`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0828-integrador-memoria-de-equipo`
+- **Repo:** `patricioarmesto/0828-integrador-memoria-de-equipo`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

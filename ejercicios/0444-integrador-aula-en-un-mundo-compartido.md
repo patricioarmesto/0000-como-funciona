@@ -1,7 +1,7 @@
 # Integrador: Aula en un mundo compartido
 
 > Ejercicio 0444 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Integrador** | Repo: `como-funciona/0444-integrador-aula-en-un-mundo-compartido`
+> Nivel: **Avanzado** | Track: **Integrador** | Repo: `patricioarmesto/0444-integrador-aula-en-un-mundo-compartido`
 
 ## Aprende integrando
 
@@ -62,6 +62,6 @@ Se construye lo mínimo de cada parte para que la unión sea real. Quedan fuera 
 
 ## Repo
 
-- **Repo:** `como-funciona/0444-integrador-aula-en-un-mundo-compartido`
+- **Repo:** `patricioarmesto/0444-integrador-aula-en-un-mundo-compartido`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer

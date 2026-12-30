@@ -1,7 +1,7 @@
 # ¿Cómo funciona Sentry?
 
 > Ejercicio 0079 de 1024 del curso ¿Cómo funciona...?
-> Nivel: **Avanzado** | Track: **Observabilidad** | Repo: `como-funciona/0079-sentry`
+> Nivel: **Avanzado** | Track: **Observabilidad** | Repo: `patricioarmesto/0079-sentry`
 
 ## Aprende construyendo
 
@@ -112,6 +112,6 @@ Formato estándar de ADR en todos los ejercicios.
 
 ## Repo
 
-- **Repo:** `como-funciona/0079-sentry`
+- **Repo:** `patricioarmesto/0079-sentry`
 - **Índice general:** `../README.md`
 - **Estado:** Por hacer
