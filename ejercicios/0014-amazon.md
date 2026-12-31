@@ -11,7 +11,7 @@ Si terminás este ejercicio, entendés cómo funciona Amazon por dentro, no solo
 
 ## Qué vas a construir
 
-Un prototipo funcional de Amazon, con backend + frontend + infra, que puedas correr con un solo comando:
+Un mini Amazon con ofertas de varios vendedores, Buy Box, carrito y checkout, con backend + frontend + infra, que puedas correr con un solo comando:
 
 ```bash
 docker compose up
@@ -29,11 +29,12 @@ El caso que lo vende: el ejercicio está diseñado para que el caso difícil ocu
 
 ## Conceptos que ejercitás
 
-- Idempotency-Key
-- Reservas con Redis
-- Transacciones
-- Pagos
-- Orden y duplicados
+- Producto y oferta como cosas distintas
+- Buy Box guardada y recalculada por Kafka
+- Consistencia eventual
+- Búsqueda con un índice derivado
+- Carrito en Redis con TTL
+- Checkout transaccional sin sobreventa
 
 Cada concepto tiene un comentario didáctico en el código que explica **por qué** está hecho así, no solo **qué** hace.
 
@@ -62,14 +63,14 @@ Frontend React
    |
 API (Go)
    |
-Postgres + Redis + Kafka + ClickHouse / Qdrant según track
+Postgres + Redis + Elasticsearch + Kafka + ClickHouse
 ```
 
 Ver `README.md` del repo `0014-amazon` para el diagrama en texto completo de este ejercicio.
 
 ## Stack
 
-Go + React + Postgres + Redis + Kafka + ClickHouse + Docker Compose
+Go + React + Postgres + Redis + Elasticsearch + Kafka + ClickHouse + Docker Compose
 
 Solo tecnologías que están en `docker-compose.yml`. Sin tecnologías de más.
 
@@ -103,10 +104,11 @@ Si el ejercicio es sobre uno de esos patrones, ahí sí se implementa y se expli
 
 En el repo `0014-amazon`:
 
-- `docs/adr/0001-decision-principal.md`
-- `docs/adr/0002-decision-de-datos.md`
-- `docs/adr/0003-decision-de-flujo.md`
-- `docs/adr/0004-que-queda-fuera.md`
+- `docs/adr/ADR-001-producto-oferta-buy-box.md`
+- `docs/adr/ADR-002-carrito-redis-ttl.md`
+- `docs/adr/ADR-003-checkout-transaccional.md`
+- `docs/adr/ADR-004-elasticsearch-indice-derivado.md`
+- `docs/adr/ADR-005-buy-box-asincronica.md`
 
 Formato estándar de ADR en todos los ejercicios.
 
@@ -114,4 +116,4 @@ Formato estándar de ADR en todos los ejercicios.
 
 - **Repo:** `patricioarmesto/0014-amazon`
 - **Índice general:** `../README.md`
-- **Estado:** Por hacer
+- **Estado:** Terminado

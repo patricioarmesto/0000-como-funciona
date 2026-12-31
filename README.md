@@ -23,6 +23,7 @@ Repo 0000-indice — Guía. Empezá acá.
 | 0011 | [0011-zipline](https://github.com/patricioarmesto/0011-zipline) | [ficha](ejercicios/0011-zipline.md) | Terminado |
 | 0012 | [0012-integrador-drones-ops](https://github.com/patricioarmesto/0012-integrador-drones-ops) | [ficha](ejercicios/0012-integrador-drones-ops.md) | Terminado |
 | 0013 | [0013-mercadolibre](https://github.com/patricioarmesto/0013-mercadolibre) | [ficha](ejercicios/0013-mercadolibre.md) | Terminado |
+| 0014 | [0014-amazon](https://github.com/patricioarmesto/0014-amazon) | [ficha](ejercicios/0014-amazon.md) | Terminado |
 
 El resto de los ejercicios todavía no tiene repo.
 
